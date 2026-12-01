@@ -581,7 +581,7 @@ a.card:hover,.card:hover{border-color:var(--mid)}
 .about-tag p{font-family:var(--head);font-weight:800;font-size:clamp(1.6rem,4vw,2.75rem);line-height:1.2;color:#fff;max-width:22ch}
 @media (max-width:620px){.fc-facts{grid-template-columns:1fr}.about-tag{padding:var(--s7) var(--s5)}}
 
-/* brand lockup: logo + By Dallas Web Agency */
+/* brand lockup: logo + By Kove Marketing */
 .brand{display:flex;flex-direction:column;align-items:flex-start;flex:none}
 .brand .logo{padding-block:0}
 .header .brand .logo img{height:42px}
@@ -599,7 +599,7 @@ a.card:hover,.card:hover{border-color:var(--mid)}
 .form-hs .hs-form-frame{min-height:320px;margin-top:8px}
 .form-hs iframe{max-width:100%}
 
-/* brand lockup v2: bigger logo, "By Dallas Web Agency" to the right and quieter */
+/* brand lockup v2: bigger logo, "By Kove Marketing" to the right and quieter */
 .brand{flex-direction:row;align-items:flex-end;gap:10px}
 .header .brand .logo img{height:58px}
 .footer .brand .logo img{height:68px}
