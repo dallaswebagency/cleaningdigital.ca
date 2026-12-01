@@ -1141,3 +1141,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #DA
 .footer .f-phone{display:inline-flex;align-items:center;justify-content:center;gap:12px;white-space:nowrap;margin-top:14px;min-height:52px;padding:6px 6px 6px 22px;font-size:1rem}
 .footer .f-phone::after{width:40px;height:40px;background:#fff;color:var(--navy)}
 .footer .f-phone:hover{background:rgba(255,255,255,.12)}
+/* top utility bar: office location, phone, email */
+.topbar{background:var(--navy);color:#F5E7E9;font-size:.875rem;line-height:1.4}
+.tb-in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;min-height:40px;padding-block:8px}
+.tb-loc,.tb-links a{display:inline-flex;align-items:center;gap:8px}
+.tb-loc b{color:#fff;font-weight:600}
+.tb-loc svg,.tb-links svg{color:#F3B5BF;flex:none}
+.tb-links{display:flex;gap:24px;flex-wrap:wrap}
+.tb-links a{color:#fff;font-weight:600}
+.tb-links a:hover{color:#F3B5BF}
+.f-loc{display:flex;align-items:center;gap:8px;margin-top:12px}
+.f-loc svg{color:var(--accent);flex:none}
+.f-loc b{font-weight:600}
+@media(max-width:700px){.tb-in{justify-content:center}.tb-mail{display:none!important}.tb-links{gap:16px}}
