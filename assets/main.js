@@ -92,7 +92,7 @@ document.querySelectorAll('[data-mq-toggle]').forEach(function(b){
   new IntersectionObserver(function(es){es.forEach(function(e){visible=e.isIntersecting; if(visible&&!running) cycle(); if(!visible){clear();running=false;}})},{threshold:.3}).observe(wrap);
 })();
 
-/* random Trustpilot review: pop-up on every page + small frame on home */
+/* random client review: pop-up on every page + small frame on home */
 (function(){
   var R=window.CD_REVIEWS; if(!R||!R.length) return;
   var last=-1; try{last=parseInt(sessionStorage.getItem('cdRev'),10);if(isNaN(last))last=-1}catch(e){}
@@ -105,11 +105,9 @@ document.querySelectorAll('[data-mq-toggle]').forEach(function(b){
   var t=document.createElement('aside'); t.className='rev-pop'; t.setAttribute('role','status'); t.setAttribute('aria-live','polite');
   t.innerHTML='<button type="button" class="rp-x" aria-label="Close review">&times;</button>'+
     '<div class="rp-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>'+
-    '<p class="rp-t"></p><p class="rp-n"><b></b><span></span></p>'+
-    '<a class="rp-l" target="_blank" rel="noopener">Read on Trustpilot</a>';
+    '<p class="rp-t"></p><p class="rp-n"><b></b><span></span></p>';
   t.querySelector('.rp-t').textContent='“'+r.t+'”';
   t.querySelector('.rp-n b').textContent=r.n; t.querySelector('.rp-n span').textContent=r.c?(' · '+r.c):'';
-  t.querySelector('.rp-l').href=window.CD_TP;
   document.body.appendChild(t);
   var hide=function(){t.classList.remove('show'); setTimeout(function(){t.remove()},reduce?0:500)};
   t.querySelector('.rp-x').addEventListener('click',hide);
@@ -137,7 +135,7 @@ document.querySelectorAll('[data-mq-toggle]').forEach(function(b){
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a');if(!a)return;
     var h=a.getAttribute('href')||'';
-    if(h.indexOf('zcal.co')>-1){ev('book_discovery_call',{link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname})}
+    if(/zcal\.co|hbportal\.co/.test(h)){ev('book_discovery_call',{link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname})}
     else if(h.indexOf('mailto:')===0){ev('email_click',{page_path:location.pathname})}
     else if(h.indexOf('tel:')===0){ev('phone_click',{page_path:location.pathname})}
     else if(a.classList.contains('wk')){ev('portfolio_open',{link_text:(a.getAttribute('aria-label')||'').slice(0,60)})}
@@ -151,7 +149,7 @@ document.querySelectorAll('[data-mq-toggle]').forEach(function(b){
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a');if(!a)return;
     var h=a.getAttribute('href')||'';
-    if(h.indexOf('zcal.co')>-1)ev('book_discovery_call',{link_text:(a.textContent||'').trim().slice(0,40),page_path:location.pathname});
+    if(/zcal\.co|hbportal\.co/.test(h))ev('book_discovery_call',{link_text:(a.textContent||'').trim().slice(0,40),page_path:location.pathname});
     else if(h.indexOf('mailto:')===0)ev('email_click',{page_path:location.pathname});
     else if(h.indexOf('tel:')===0)ev('phone_click',{page_path:location.pathname});
   });
