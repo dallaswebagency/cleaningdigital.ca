@@ -1184,3 +1184,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #DA
 }
 .dd.mega .mg-col a{line-height:1.35;padding:9px 12px}
 .dd.mega .mg-col a small{margin-top:3px}
+/* author box with photo */
+.author-box.ab-photo{display:flex;gap:24px;align-items:center}
+.ab-img{flex:none;width:104px;height:104px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 4px #fff,0 10px 24px -12px rgba(31,20,22,.5)}
+.ab-img img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+@media(max-width:600px){.author-box.ab-photo{flex-direction:column;align-items:flex-start;gap:16px}.ab-img{width:88px;height:88px}}
