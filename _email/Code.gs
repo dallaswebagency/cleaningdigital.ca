@@ -1,9 +1,10 @@
 /**
  * CleaningDigital pricing-plan form mailer (Google Apps Script).
  *
- * Runs inside karen@cleaningdigital.ca's Google Workspace account and sends:
+ * Runs inside nakul@cleanningdigital.com's Google Workspace account and sends:
  *   1. an admin email to Karen (cc Nakul) with the customer's details and plan
- *   2. a confirmation email to the customer
+ *   2. a confirmation email to the customer (replies go to Karen)
+ *   3. a new Lead in Zoho CRM (Script Property ZOHO_FORM, see README)
  * Optional: logs every inquiry to a Google Sheet (set SHEET_ID).
  *
  * Setup (once, about 5 minutes) is in _email/README.md.
@@ -59,6 +60,7 @@ function doPost(e) {
       sh.appendRow([new Date(), lead.name, lead.email, lead.phone, lead.website, lead.items.map(function (i) { return i.name + (i.qty > 1 ? ' x' + i.qty : '') + ' (' + i.price + ')'; }).join('\n'),
         lead.oneTime, lead.monthly, lead.quoted, lead.message, lead.page]);
     }
+    try { zohoLead_(lead); } catch (zerr) { console.error('Zoho: ' + zerr); }
     return json_({ ok: true });
   } catch (err) {
     console.error(err);
@@ -73,6 +75,27 @@ function sendTest() {
   var lead = sampleLead_(); lead.email = me;
   GmailApp.sendEmail(me, '[TEST] New plan inquiry: ' + lead.name, adminText(lead), { htmlBody: adminHtml(lead), name: CFG.FROM_NAME + ' Website' });
   GmailApp.sendEmail(me, '[TEST] We have your plan, ' + firstName_(lead.name) + ' | CleaningDigital', customerText(lead), { htmlBody: customerHtml(lead), name: 'Karen at ' + CFG.FROM_NAME });
+}
+
+/* ---------- Zoho CRM (web-to-lead) ----------
+ * Script Property ZOHO_FORM = {"url":"https://crm.zohocloud.ca/crm/WebToLeadForm","hidden":{"xnQsjsdp":"..","xmIwtLD":"..","actionType":"TGVhZHM=","zc_gad":""}}
+ * copied from the hidden inputs of the Zoho web form's embed code. */
+function zohoLead_(lead) {
+  var raw = PropertiesService.getScriptProperties().getProperty('ZOHO_FORM');
+  if (!raw) return;
+  var f = JSON.parse(raw), parts = String(lead.name).split(/\s+/);
+  var last = parts.length > 1 ? parts.pop() : parts[0], first = parts.length && parts[0] !== last ? parts.join(' ') : '';
+  var plan = lead.items.map(function (i) { return '- ' + i.name + (i.qty > 1 ? ' x' + i.qty : '') + ': ' + i.price; }).join('\n');
+  var desc = 'Plan from pricing page:\n' + plan +
+    '\n\nOne-time: ' + (lead.oneTime || '-') + '\nMonthly: ' + (lead.monthly || '-') + '\nFirst payment: ' + (lead.firstPayment || '-') +
+    (lead.quoted ? '\nItems on quote: ' + lead.quoted : '') + (lead.message ? '\n\nMessage:\n' + lead.message : '') + '\n\nPage: ' + lead.page;
+  var p = {};
+  Object.keys(f.hidden || {}).forEach(function (k) { p[k] = f.hidden[k]; });
+  p['First Name'] = first; p['Last Name'] = last; p['Email'] = lead.email; p['Phone'] = lead.phone;
+  p['Website'] = lead.website; p['Description'] = desc.slice(0, 31000);
+  p['Lead Source'] = 'Website pricing page';
+  var r = UrlFetchApp.fetch(f.url, { method: 'post', payload: p, followRedirects: false, muteHttpExceptions: true });
+  console.log('Zoho ' + r.getResponseCode());
 }
 
 /* ---------- helpers ---------- */
