@@ -1,6 +1,8 @@
 /* CleaningDigital pricing: "Build your plan" cart + inquiry form (pricing.html only) */
 (function(){
-  var FORM_TO='https://formsubmit.co/karen@cleaningdigital.ca', FORM_CC='nakul@dallaswebagency.us', THANKS='https://cleaningdigital.ca/thank-you.html';
+  /* MAILER: Google Apps Script web app URL (see _email/README.md). Until it is set, the form falls back to FormSubmit in the background. */
+  var MAILER='';
+  var FORM_TO='https://formsubmit.co/ajax/karen@cleaningdigital.ca', FORM_CC='nakul@dallaswebagency.us', THANKS='thank-you.html';
   var KEY='cdPlan';
   /* g: group (only one item per group), once: one-time price, mo: monthly price, q: quantity allowed, por: price on request */
   var C={
@@ -65,7 +67,7 @@
 
   /* drawer */
   var dr=document.createElement('div');dr.className='pc-drawer';dr.setAttribute('role','dialog');dr.setAttribute('aria-modal','true');dr.setAttribute('aria-label','Your plan');dr.hidden=true;
-  dr.innerHTML='<div class="pc-scrim" data-close></div><div class="pc-panel"><div class="pc-head"><div><span class="pc-k">Build your plan</span><h2>Your plan</h2></div><button type="button" class="pc-x" data-close aria-label="Close">&times;</button></div><div class="pc-body"><div class="pc-items"></div><div class="pc-totals"></div><div class="pc-sugg"></div><form class="pc-form" method="POST" action="'+FORM_TO+'" novalidate><input type="hidden" name="_subject" value=""><input type="hidden" name="_cc" value="'+FORM_CC+'"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="'+THANKS+'"><input type="hidden" name="Selected plan" value=""><input type="hidden" name="One-time total" value=""><input type="hidden" name="Monthly total" value=""><input type="hidden" name="Quoted after call" value=""><input type="hidden" name="Page" value=""><h3>Send us your plan</h3><p class="pc-note">We will review it and get back to you with next steps. No payment is taken here.</p><div class="pc-grid"><label>Name<span>*</span><input name="Name" autocomplete="name" required></label><label>Email<span>*</span><input name="email" type="email" autocomplete="email" required></label><label>Phone number<span>*</span><input name="Phone" type="tel" autocomplete="tel" required></label><label>Website<input name="Website" type="text" inputmode="url" placeholder="yourcompany.ca (optional)"></label></div><label>Anything we should know?<textarea name="Message" rows="3" placeholder="Services, service areas, timing (optional)"></textarea></label><input type="text" name="_honey" class="pc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="pc-err" role="alert"></p><button type="submit" class="btn btn-primary btn-pill pc-send">Send my plan</button></form><div class="pc-done" hidden></div></div></div>';
+  dr.innerHTML='<div class="pc-scrim" data-close></div><div class="pc-panel"><div class="pc-head"><div><span class="pc-k">Build your plan</span><h2>Your plan</h2></div><button type="button" class="pc-x" data-close aria-label="Close">&times;</button></div><div class="pc-body"><div class="pc-items"></div><div class="pc-totals"></div><div class="pc-sugg"></div><form class="pc-form" novalidate><h3>Send us your plan</h3><p class="pc-note">We will review it and get back to you with next steps. No payment is taken here.</p><div class="pc-grid"><label>Name<span>*</span><input name="Name" autocomplete="name" required></label><label>Email<span>*</span><input name="email" type="email" autocomplete="email" required></label><label>Phone number<span>*</span><input name="Phone" type="tel" autocomplete="tel" required></label><label>Website<input name="Website" type="text" inputmode="url" placeholder="yourcompany.ca (optional)"></label></div><label>Anything we should know?<textarea name="Message" rows="3" placeholder="Services, service areas, timing (optional)"></textarea></label><input type="text" name="_honey" class="pc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="pc-err" role="alert"></p><button type="submit" class="btn btn-primary btn-pill pc-send">Send my plan</button></form><div class="pc-done" hidden></div></div></div>';
   document.body.appendChild(dr);
   dr.addEventListener('click',function(e){
     var t=e.target;
@@ -111,26 +113,36 @@
 
   var form=dr.querySelector('.pc-form');
   form.addEventListener('submit',function(e){
+    e.preventDefault();
     var f=form.elements, err=form.querySelector('.pc-err');err.textContent='';
     var name=f['Name'].value.trim(),email=f['email'].value.trim(),phone=f['Phone'].value.trim();
-    if(!name||!email||!phone){e.preventDefault();err.textContent='Please add your name, email and phone number.';return}
-    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){e.preventDefault();err.textContent='Please check your email address.';return}
-    if(f['_honey'].value){e.preventDefault();return}
-    if(!cart.length){e.preventDefault();err.textContent='Add at least one package or service first.';return}
-    var T=totals();
-    f['_subject'].value='New plan inquiry from cleaningdigital.ca: '+name;
-    f['Selected plan'].value=summary();
-    f['One-time total'].value=money(T.o)+' CAD';
-    f['Monthly total'].value=money(T.m)+' CAD/month';
-    f['Quoted after call'].value=T.por?String(T.por)+' item(s)':'-';
-    f['Page'].value=location.href;
-    if(!f['Website'].value.trim()) f['Website'].value='-';
-    if(!f['Message'].value.trim()) f['Message'].value='-';
-    try{sessionStorage.setItem('cdPlanSent',JSON.stringify({name:name,value:T.o+T.m,items:cart.map(function(it){var c=C[it.id];return c.n+(c.q?' x'+it.q:'')+': '+price(it)}),
+    if(!name||!email||!phone){err.textContent='Please add your name, email and phone number.';return}
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){err.textContent='Please check your email address.';return}
+    if(f['_honey'].value)return;
+    if(!cart.length){err.textContent='Add at least one package or service first.';return}
+    var T=totals(), btn=form.querySelector('.pc-send'); btn.disabled=true; btn.textContent='Sending...';
+    var website=f['Website'].value.trim(), message=f['Message'].value.trim();
+    var items=cart.map(function(it){var c=C[it.id];return {name:c.n,qty:it.q||1,price:price(it),type:c.por?'quote':(c.once&&c.mo?'both':(c.mo?'monthly':'one-time'))}});
+    var payload={name:name,email:email,phone:phone,website:website,message:message,items:items,
+      oneTime:money(T.o),monthly:money(T.m)+'/month',firstPayment:money(T.o+T.m),quoted:T.por,page:location.href,_honey:''};
+    try{sessionStorage.setItem('cdPlanSent',JSON.stringify({name:name,value:T.o+T.m,items:items.map(function(i){return i.name+(i.qty>1?' x'+i.qty:'')+': '+i.price}),
       totals:'One-time '+money(T.o)+' + '+money(T.m)+'/month'+(T.por?' + '+T.por+' quoted after call':'')+' (CAD, before tax)'}))}catch(x){}
     ev('begin_checkout',{currency:'CAD',value:T.o+T.m});
-    var btn=form.querySelector('.pc-send');btn.textContent='Sending...';
-    setTimeout(function(){btn.disabled=true},0);
+    var req;
+    if(MAILER){
+      req=fetch(MAILER,{method:'POST',body:JSON.stringify(payload)}).then(function(r){return r.json()}).then(function(j){if(!j||!j.ok)throw new Error((j&&j.error)||'send failed')});
+    }else{
+      var fd={_subject:'New plan inquiry from cleaningdigital.ca: '+name,_cc:FORM_CC,_template:'table',_captcha:'false',
+        Name:name,email:email,Phone:phone,Website:website||'-',Message:message||'-','Selected plan':summary(),
+        'One-time total':money(T.o)+' CAD','Monthly total':money(T.m)+' CAD/month','Quoted after call':T.por?String(T.por)+' item(s)':'-',Page:location.href};
+      req=fetch(FORM_TO,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(fd)}).then(function(r){return r.json().catch(function(){return {}})}).then(function(j){if(String(j.success)==='false')throw new Error(j.message||'send failed')});
+    }
+    req.then(function(){ location.href=THANKS; })
+      .catch(function(){
+        btn.disabled=false;btn.textContent='Send my plan';
+        var body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\nPhone: '+phone+'\nWebsite: '+(website||'-')+'\n\nMy plan:\n'+summary()+'\n\nOne-time: '+money(T.o)+'\nMonthly: '+money(T.m)+'/month\n\n'+message);
+        err.innerHTML='Sorry, that did not send. <a href="mailto:karen@cleaningdigital.ca?cc='+FORM_CC+'&subject='+encodeURIComponent('My CleaningDigital plan')+'&body='+body+'">Email your plan to us instead</a> or call +1 (709) 728-4669.';
+      });
   });
 
   document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-add]');if(!b)return;e.preventDefault();var id=b.getAttribute('data-add');if(has(id)&&!C[id].q){openDrawer();return}add(id);});
