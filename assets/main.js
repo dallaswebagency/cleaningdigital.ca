@@ -136,7 +136,7 @@ document.querySelectorAll('[data-mq-toggle]').forEach(function(b){
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a');if(!a)return;
     var h=a.getAttribute('href')||'';
-    if(/zcal\.co|hbportal\.co/.test(h)){ev('book_discovery_call',{link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname})}
+    if(/zcal\.co|hbportal\.co|bookmenow\.info/.test(h)){ev('book_discovery_call',{link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname})}
     else if(h.indexOf('mailto:')===0){ev('email_click',{page_path:location.pathname})}
     else if(h.indexOf('tel:')===0){ev('phone_click',{page_path:location.pathname})}
     else if(a.classList.contains('wk')){ev('portfolio_open',{link_text:(a.getAttribute('aria-label')||'').slice(0,60)})}
@@ -150,7 +150,7 @@ document.querySelectorAll('[data-mq-toggle]').forEach(function(b){
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a');if(!a)return;
     var h=a.getAttribute('href')||'';
-    if(/zcal\.co|hbportal\.co/.test(h))ev('book_discovery_call',{link_text:(a.textContent||'').trim().slice(0,40),page_path:location.pathname});
+    if(/zcal\.co|hbportal\.co|bookmenow\.info/.test(h))ev('book_discovery_call',{link_text:(a.textContent||'').trim().slice(0,40),page_path:location.pathname});
     else if(h.indexOf('mailto:')===0)ev('email_click',{page_path:location.pathname});
     else if(h.indexOf('tel:')===0)ev('phone_click',{page_path:location.pathname});
   });
