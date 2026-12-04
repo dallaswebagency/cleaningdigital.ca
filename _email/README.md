@@ -33,7 +33,8 @@ Google Workspace accounts can send about 1,500 emails a day through Apps Script,
 - Web app URL is set as MAILER in assets/plan-cart.js. After editing the code, use Deploy > Manage deployments > Edit > New version so the same URL keeps working.
 
 ## Vendasta CRM (live)
-- Kove Business App > Automations > "Website pricing form to CRM lead": trigger "A webhook is received", then "Create a contact" (Lead, source "Website pricing form", tag "Pricing plan inquiry", details in Message). Add follow-up steps after the contact step.
+- Kove Business App > Automations > "Website pricing form to CRM lead": trigger "A webhook is received", then "Create a contact" (Lead; Original source and Tags come from the payload: pricing form = "Website pricing form" / "Pricing plan inquiry", contact page = "Website contact form" / "Contact form inquiry"; details in Message). Add follow-up steps after the contact step.
+- Forms that use this script: pricing.html (assets/plan-cart.js, form "plan") and contact.html (assets/contact-form.js, form "contact"). Both send admin email to karen@ with cc nakul@dallaswebagency.us.
 - The webhook URL is stored in the Apps Script project as Script Property VENDASTA_WEBHOOK (not in this public repo). Run testVendasta() in the editor to send a test contact.
 
 ## Zoho CRM (optional, not used)

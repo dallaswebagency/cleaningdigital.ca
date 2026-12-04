@@ -1323,3 +1323,25 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #DA
 .pc-toast.show{opacity:1;transform:translate(-50%,0)}
 @media (max-width:520px){.pc-grid{grid-template-columns:1fr}.pc-body{padding:4px 16px 28px}.pc-head{padding:16px}}
 @media (prefers-reduced-motion:reduce){.pc-bar,.pc-panel,.pc-scrim,.pc-toast{transition:none}}
+
+/* contact page form (sends to Apps Script mailer + Vendasta CRM) */
+.cf-sec{background:var(--tint);padding-block:72px}
+.cf-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start}
+.cf-side h2{margin:10px 0 12px}
+.cf-points{margin-top:22px;display:grid;gap:12px}
+.cf-points li{position:relative;padding-left:32px;font-weight:500;color:var(--ink)}
+.cf-points li:before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+.cf-form{background:#fff;border:1px solid #EAD9DC;border-radius:18px;padding:28px;box-shadow:0 18px 40px -24px rgba(31,20,22,.35)}
+.cf-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cf-form label{display:block;font-size:.875rem;font-weight:600;color:var(--ink);margin-bottom:14px}
+.cf-form label span{color:var(--accent);margin-left:2px}
+.cf-form input,.cf-form textarea,.cf-form select{display:block;width:100%;margin-top:6px;border:1px solid #D9CBCE;border-radius:10px;padding:12px 13px;font:inherit;font-weight:400;font-size:.9375rem;background:#fff;color:var(--ink)}
+.cf-form textarea{resize:vertical;min-height:120px}
+.cf-form input:focus,.cf-form textarea:focus,.cf-form select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.cf-form [aria-invalid=true]{border-color:#B00020}
+.cf-err{color:#B00020;font-size:.875rem;min-height:1em;margin:0 0 10px}.cf-err a{color:#B00020;font-weight:600}
+.cf-btn{width:100%;justify-content:center}
+.cf-btn[disabled]{opacity:.7;cursor:wait}
+.cf-small{font-size:.8125rem;color:var(--muted);text-align:center;margin-top:10px}
+@media (max-width:900px){.cf-wrap{grid-template-columns:1fr;gap:28px}.cf-sec{padding-block:56px}}
+@media (max-width:560px){.cf-row{grid-template-columns:1fr;gap:0}.cf-form{padding:20px}}
