@@ -15,10 +15,13 @@ var CFG = {
   SHEET_ID: '',               // optional: Google Sheet ID to log leads
   SITE: 'https://cleaningdigital.ca/',
   LOGO: 'https://cleaningdigital.ca/assets/logo.png',
+  LOGO_WHITE: 'https://cleaningdigital.ca/assets/logo-white.png',
+  ASSETS: 'https://cleaningdigital.ca/assets/email/',
   PHONE: '+1 (709) 728-4669',
   PHONE_TEL: '+17097284669',
   EMAIL: 'karen@cleaningdigital.ca',
   ADDRESS: 'Cochrane, Alberta, Canada',
+  ADDRESS_SHORT: 'Cochrane, Alberta',
   BOOK: 'https://cleaningdigital.ca/book-a-call.html',
   LINKEDIN: 'https://www.linkedin.com/company/cleaning-digital/'
 };
@@ -84,7 +87,7 @@ var C = { red: '#C8102E', redDk: '#8E0B21', ink: '#1F1416', text: '#3A2C2F', mut
 var FONT = "font-family:Inter,'Segoe UI',Helvetica,Arial,sans-serif;";
 
 function layout_(preheader, inner) {
-  return '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>CleaningDigital</title></head>' +
+  return '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>CleaningDigital</title><style>@media only screen and (max-width:480px){.fcell{display:block!important;width:100%!important;padding:0 0 20px!important}.fcell img{margin:0 auto!important}}</style></head>' +
     '<body style="margin:0;padding:0;background:' + C.bg + ';' + FONT + '">' +
     '<div style="display:none;max-height:0;overflow:hidden;opacity:0">' + esc_(preheader) + '</div>' +
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:' + C.bg + '"><tr><td align="center" style="padding:28px 12px">' +
@@ -97,14 +100,34 @@ function layout_(preheader, inner) {
     '</tr></table></td></tr>' +
     inner +
     // footer
-    '<tr><td style="background:' + C.ink + ';padding:26px 32px;' + FONT + 'color:#E9CDD2;font-size:13px;line-height:1.7">' +
-    '<div style="font-size:15px;font-weight:700;color:#ffffff;margin-bottom:6px">CleaningDigital <span style="font-weight:400;color:#F3B5BF">by Kove Marketing</span></div>' +
-    '<div>Office location: ' + esc_(CFG.ADDRESS) + '</div>' +
-    '<div>Phone: <a href="tel:' + CFG.PHONE_TEL + '" style="color:#ffffff;text-decoration:none">' + CFG.PHONE + '</a> &nbsp;|&nbsp; Email: <a href="mailto:' + CFG.EMAIL + '" style="color:#ffffff;text-decoration:none">' + CFG.EMAIL + '</a></div>' +
-    '<div style="margin-top:10px"><a href="' + CFG.SITE + '" style="color:#F3B5BF;text-decoration:none;font-weight:600">cleaningdigital.ca</a> &nbsp;&middot;&nbsp; <a href="' + CFG.LINKEDIN + '" style="color:#F3B5BF;text-decoration:none;font-weight:600">LinkedIn</a> &nbsp;&middot;&nbsp; <a href="' + CFG.BOOK + '" style="color:#F3B5BF;text-decoration:none;font-weight:600">Book a free call</a></div>' +
+    '<tr><td style="background:' + C.ink + ';padding:34px 28px 30px" align="center">' +
+    '<a href="' + CFG.SITE + '"><img src="' + CFG.LOGO_WHITE + '" width="170" alt="CleaningDigital" style="display:block;width:170px;height:auto;border:0;margin:0 auto"></a>' +
+    '<div style="' + FONT + 'font-size:13px;line-height:1.6;color:#E9CDD2;margin:12px auto 0;max-width:380px">Websites, local SEO and Google Ads for cleaning companies across Canada.</div>' +
+    '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:24px"><tr>' +
+    footCell_('pin', 'Office', esc_(CFG.ADDRESS_SHORT), '') +
+    footCell_('phone', 'Call us', CFG.PHONE, 'tel:' + CFG.PHONE_TEL) +
+    footCell_('mail', 'Email us', CFG.EMAIL, 'mailto:' + CFG.EMAIL) +
+    '</tr></table>' +
+    '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:24px"><tr><td style="border-top:1px solid rgba(255,255,255,.14);font-size:0;line-height:0">&nbsp;</td></tr></table>' +
+    '<div style="margin-top:18px">' +
+    footLink_(CFG.SITE, 'Website') + footLink_(CFG.SITE + 'pricing.html', 'Pricing') + footLink_(CFG.BOOK, 'Book a free call') +
+    '<a href="' + CFG.LINKEDIN + '" style="display:inline-block;vertical-align:middle;margin:4px 6px"><img src="' + CFG.ASSETS + 'ico-linkedin.png" width="30" height="30" alt="LinkedIn" style="display:block;border:0;width:30px;height:30px"></a>' +
+    '</div>' +
+    '<div style="' + FONT + 'font-size:12px;line-height:1.6;color:#B89BA1;margin-top:16px">CleaningDigital by Kove Marketing &middot; Google Partner &middot; Meta Business Partner</div>' +
     '</td></tr></table>' +
-    '<div style="' + FONT + 'font-size:11px;color:' + C.muted + ';padding:14px 20px;max-width:560px;line-height:1.5">Google Partner &middot; Meta Business Partner. Prices are in CAD and before tax. No payment was taken.</div>' +
+    '<div style="' + FONT + 'font-size:11px;color:' + C.muted + ';padding:14px 20px;max-width:560px;line-height:1.5;text-align:center">You are receiving this email because a plan was sent from cleaningdigital.ca. Prices are in CAD and before tax. No payment was taken.</div>' +
     '</td></tr></table></body></html>';
+}
+
+function footCell_(icon, label, value, link) {
+  var v = link ? '<a href="' + link + '" style="color:#ffffff;text-decoration:none">' + value + '</a>' : value;
+  return '<td class="fcell" width="33%" align="center" valign="top" style="padding:0 6px">' +
+    '<img src="' + CFG.ASSETS + 'ico-' + icon + '.png" width="36" height="36" alt="" style="display:block;margin:0 auto;border:0;width:36px;height:36px">' +
+    '<div style="' + FONT + 'font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#F3B5BF;margin-top:10px">' + label + '</div>' +
+    '<div style="' + FONT + 'font-size:13px;line-height:1.5;color:#ffffff;margin-top:4px;word-break:break-word">' + v + '</div></td>';
+}
+function footLink_(href, label) {
+  return '<a href="' + href + '" style="display:inline-block;vertical-align:middle;' + FONT + 'font-size:13px;font-weight:600;color:#ffffff;text-decoration:none;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:7px 14px;margin:4px 4px">' + label + '</a>';
 }
 
 function btn_(href, label, primary) {
