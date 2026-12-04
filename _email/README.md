@@ -32,7 +32,11 @@ Google Workspace accounts can send about 1,500 emails a day through Apps Script,
 - Script project "CleaningDigital Plan Form Mailer" in nakul@cleanningdigital.com's Apps Script.
 - Web app URL is set as MAILER in assets/plan-cart.js. After editing the code, use Deploy > Manage deployments > Edit > New version so the same URL keeps working.
 
-## Zoho CRM (Canada data centre)
+## Vendasta CRM (live)
+- Kove Business App > Automations > "Website pricing form to CRM lead": trigger "A webhook is received", then "Create a contact" (Lead, source "Website pricing form", tag "Pricing plan inquiry", details in Message). Add follow-up steps after the contact step.
+- The webhook URL is stored in the Apps Script project as Script Property VENDASTA_WEBHOOK (not in this public repo). Run testVendasta() in the editor to send a test contact.
+
+## Zoho CRM (optional, not used)
 1. Karen signs up at zoho.com/crm with karen@cleaningdigital.ca from Canada (account lands in the Canada data centre, crm.zohocloud.ca), then invites nakul@cleanningdigital.com as a user.
 2. In Zoho CRM: Settings > Webforms > Leads > Create form with First Name, Last Name, Email, Phone, Website, Description, Lead Source. Copy the hidden inputs from its embed code (xnQsjsdp, xmIwtLD, actionType, zc_gad).
 3. In the Apps Script project: Project Settings > Script Properties > add ZOHO_FORM with

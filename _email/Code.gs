@@ -4,7 +4,8 @@
  * Runs inside nakul@cleanningdigital.com's Google Workspace account and sends:
  *   1. an admin email to Karen (cc Nakul) with the customer's details and plan
  *   2. a confirmation email to the customer (replies go to Karen)
- *   3. a new Lead in Zoho CRM (Script Property ZOHO_FORM, see README)
+ *   3. a new contact in the Vendasta CRM (Script Property VENDASTA_WEBHOOK, see README)
+ *   4. optional: a Lead in Zoho CRM (Script Property ZOHO_FORM)
  * Optional: logs every inquiry to a Google Sheet (set SHEET_ID).
  *
  * Setup (once, about 5 minutes) is in _email/README.md.
@@ -60,6 +61,7 @@ function doPost(e) {
       sh.appendRow([new Date(), lead.name, lead.email, lead.phone, lead.website, lead.items.map(function (i) { return i.name + (i.qty > 1 ? ' x' + i.qty : '') + ' (' + i.price + ')'; }).join('\n'),
         lead.oneTime, lead.monthly, lead.quoted, lead.message, lead.page]);
     }
+    try { vendastaLead_(lead); } catch (verr) { console.error('Vendasta: ' + verr); }
     try { zohoLead_(lead); } catch (zerr) { console.error('Zoho: ' + zerr); }
     return json_({ ok: true });
   } catch (err) {
@@ -76,6 +78,32 @@ function sendTest() {
   GmailApp.sendEmail(me, '[TEST] New plan inquiry: ' + lead.name, adminText(lead), { htmlBody: adminHtml(lead), name: CFG.FROM_NAME + ' Website' });
   GmailApp.sendEmail(me, '[TEST] We have your plan, ' + firstName_(lead.name) + ' | CleaningDigital', customerText(lead), { htmlBody: customerHtml(lead), name: 'Karen at ' + CFG.FROM_NAME });
 }
+
+/* ---------- Vendasta CRM (automation webhook) ----------
+ * Script Property VENDASTA_WEBHOOK = the "A webhook is received" URL of the
+ * "Website pricing form to CRM lead" automation in the Kove Business App. Kept out of the repo on purpose. */
+function vendastaLead_(lead) {
+  var props = PropertiesService.getScriptProperties(), url = props.getProperty('VENDASTA_WEBHOOK');
+  if (!url) return;
+  var n = splitName_(lead.name);
+  var plan = lead.items.map(function (i) { return '- ' + i.name + (i.qty > 1 ? ' x' + i.qty : '') + ': ' + i.price; }).join('\n');
+  var details = 'Pricing plan inquiry from cleaningdigital.ca\n\n' +
+    'Website: ' + (lead.website || '-') + '\n\nPlan:\n' + (plan || '-') +
+    '\n\nOne-time: ' + (lead.oneTime || '-') + '\nMonthly: ' + (lead.monthly || '-') + '\nFirst payment: ' + (lead.firstPayment || '-') +
+    (lead.quoted ? '\nItems priced on request: ' + lead.quoted : '') +
+    (lead.message ? '\n\nMessage:\n' + lead.message : '') + '\n\nSent: ' + lead.when;
+  var body = { account_id: props.getProperty('VENDASTA_ACCOUNT') || 'AG-7HL6VH65G2', first_name: n.first, last_name: n.last,
+    email: lead.email, phone: lead.phone, website: lead.website, details: details.slice(0, 9000) };
+  var r = UrlFetchApp.fetch(url, { method: 'post', contentType: 'application/json', payload: JSON.stringify(body), muteHttpExceptions: true });
+  console.log('Vendasta ' + r.getResponseCode() + ' ' + r.getContentText().slice(0, 200));
+}
+function splitName_(full) {
+  var parts = String(full || '').trim().split(/\s+/);
+  return parts.length > 1 ? { first: parts.slice(0, -1).join(' '), last: parts[parts.length - 1] } : { first: parts[0] || '', last: '' };
+}
+
+/* Run from the editor to send a test contact to Vendasta (no emails). */
+function testVendasta() { var l = sampleLead_(); l.name = 'Test Webhook'; l.email = 'nakul@cleanningdigital.com'; vendastaLead_(l); }
 
 /* ---------- Zoho CRM (web-to-lead) ----------
  * Script Property ZOHO_FORM = {"url":"https://crm.zohocloud.ca/crm/WebToLeadForm","hidden":{"xnQsjsdp":"..","xmIwtLD":"..","actionType":"TGVhZHM=","zc_gad":""}}
