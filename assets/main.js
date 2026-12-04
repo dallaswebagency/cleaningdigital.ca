@@ -185,7 +185,7 @@ document.querySelectorAll('[data-mq-toggle]').forEach(function(b){
   function ev(n,p){try{if(window.gtag)window.gtag('event',n,p||{})}catch(e){}}
   var eb=(document.querySelector('.page-hero .eyebrow')||{}).textContent||'';
   var topic=/receptionist|chat|call/i.test(eb)?'ai':/ads|ppc/i.test(eb)?'ads':/ai search|geo|chatgpt/i.test(eb)?'aisearch':'web';
-  var BOOK='book-a-call.html', TEL='tel:+17097284669', TELT='+1 (709) 728-4669', MAIL='mailto:karen@cleaningdigital.ca';
+  var BOOK='book-a-call.html', TEL='tel:+15878125606', TELT='+1 (587) 812-5606', MAIL='mailto:karen@cleaningdigital.ca';
   var faces='<span class="bc-faces" aria-hidden="true"><img src="assets/karen-fennell-co-founder-cleaning-company-marketing-calgary.webp" alt="" width="44" height="44" loading="lazy"><img src="assets/nakul-chandra.webp" alt="" width="44" height="44" loading="lazy"></span>';
   var mid={
     ai:['Want every call, text and chat answered?','We set up AI receptionists, missed call text-back and one shared inbox for cleaning companies, using your real services and service areas.','ai-receptionist-for-cleaning-companies.html','See the AI receptionist'],

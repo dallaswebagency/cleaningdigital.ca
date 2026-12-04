@@ -141,7 +141,7 @@
       .catch(function(){
         btn.disabled=false;btn.textContent='Send my plan';
         var body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\nPhone: '+phone+'\nWebsite: '+(website||'-')+'\n\nMy plan:\n'+summary()+'\n\nOne-time: '+money(T.o)+'\nMonthly: '+money(T.m)+'/month\n\n'+message);
-        err.innerHTML='Sorry, that did not send. <a href="mailto:karen@cleaningdigital.ca?cc='+FORM_CC+'&subject='+encodeURIComponent('My CleaningDigital plan')+'&body='+body+'">Email your plan to us instead</a> or call +1 (709) 728-4669.';
+        err.innerHTML='Sorry, that did not send. <a href="mailto:karen@cleaningdigital.ca?cc='+FORM_CC+'&subject='+encodeURIComponent('My CleaningDigital plan')+'&body='+body+'">Email your plan to us instead</a> or call +1 (587) 812-5606.';
       });
   });
 

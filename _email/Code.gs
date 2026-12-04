@@ -19,8 +19,8 @@ var CFG = {
   LOGO: 'https://cleaningdigital.ca/assets/logo.png',
   LOGO_WHITE: 'https://cleaningdigital.ca/assets/logo-white.png',
   ASSETS: 'https://cleaningdigital.ca/assets/email/',
-  PHONE: '+1 (709) 728-4669',
-  PHONE_TEL: '+17097284669',
+  PHONE: '+1 (587) 812-5606',
+  PHONE_TEL: '+15878125606',
   EMAIL: 'karen@cleaningdigital.ca',
   ADDRESS: 'Cochrane, Alberta, Canada',
   ADDRESS_SHORT: 'Cochrane, Alberta',
@@ -163,7 +163,7 @@ function layout_(preheader, inner, note) {
     '<div style="' + FONT + 'font-size:13px;line-height:1.6;color:#E9CDD2;margin:12px auto 0;max-width:380px">Websites, local SEO and Google Ads for cleaning companies across Canada.</div>' +
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:24px"><tr>' +
     footCell_('pin', 'Office', esc_(CFG.ADDRESS_SHORT), '') +
-    footCell_('phone', 'Call us', CFG.PHONE, 'tel:' + CFG.PHONE_TEL) +
+    footCell_('phone', 'Call or text', CFG.PHONE, 'tel:' + CFG.PHONE_TEL) +
     footCell_('mail', 'Email us', CFG.EMAIL, 'mailto:' + CFG.EMAIL) +
     '</tr></table>' +
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:24px"><tr><td style="border-top:1px solid rgba(255,255,255,.14);font-size:0;line-height:0">&nbsp;</td></tr></table>' +
@@ -276,7 +276,7 @@ function customerHtml(lead) {
     '<div style="' + FONT + 'font-size:18px;font-weight:700;color:#ffffff">Want to talk sooner?</div>' +
     '<div style="' + FONT + 'font-size:14px;line-height:1.55;color:#E9CDD2;margin:6px 0 14px">Pick a time that suits you, or call us directly.</div>' +
     btn_(CFG.BOOK, 'Book a free call', true) +
-    '<a href="tel:' + CFG.PHONE_TEL + '" style="display:inline-block;' + FONT + 'font-size:15px;font-weight:700;text-decoration:none;border-radius:999px;padding:13px 22px;margin:0 6px 8px 0;color:#ffffff;border:1px solid rgba(255,255,255,.5)">Call ' + CFG.PHONE + '</a>' +
+    '<a href="tel:' + CFG.PHONE_TEL + '" style="display:inline-block;' + FONT + 'font-size:15px;font-weight:700;text-decoration:none;border-radius:999px;padding:13px 22px;margin:0 6px 8px 0;color:#ffffff;border:1px solid rgba(255,255,255,.5)">Call or text ' + CFG.PHONE + '</a>' +
     '</td></tr></table>' +
     p_(isC ? 'Want to add something? Just reply to this email.' : 'Questions about your plan? Just reply to this email.', 'font-size:14px;color:' + C.muted) +
     '</td></tr>';
@@ -285,11 +285,11 @@ function customerHtml(lead) {
 function customerText(lead) {
   if (lead.form === 'contact') return 'Thanks, ' + firstName_(lead.name) + '. We got your message.\n\nKaren or Nakul will read it and reply, usually within one business day.' +
     (lead.message ? '\n\nYour message:\n' + lead.message : '') +
-    '\n\nWant to talk sooner? Book a free call: ' + CFG.BOOK + ' or call ' + CFG.PHONE + '.\n\nCleaningDigital by Kove Marketing\n' + CFG.ADDRESS + '\n' + CFG.EMAIL + '\n' + CFG.SITE;
+    '\n\nWant to talk sooner? Book a free call: ' + CFG.BOOK + ' or call or text ' + CFG.PHONE + '.\n\nCleaningDigital by Kove Marketing\n' + CFG.ADDRESS + '\n' + CFG.EMAIL + '\n' + CFG.SITE;
   return 'Thanks, ' + firstName_(lead.name) + '. We have your plan.\n\nKaren or Nakul will review it and get back to you with next steps, usually within one business day.\n\nYour plan:\n' +
     lead.items.map(function (i) { return '- ' + i.name + (i.qty > 1 ? ' x' + i.qty : '') + ': ' + i.price; }).join('\n') +
     '\n\nOne-time: ' + lead.oneTime + '\nMonthly: ' + lead.monthly + '\nFirst payment: ' + lead.firstPayment +
-    '\n\nWant to talk sooner? Book a free call: ' + CFG.BOOK + ' or call ' + CFG.PHONE + '.\n\nCleaningDigital by Kove Marketing\n' + CFG.ADDRESS + '\n' + CFG.EMAIL + '\n' + CFG.SITE;
+    '\n\nWant to talk sooner? Book a free call: ' + CFG.BOOK + ' or call or text ' + CFG.PHONE + '.\n\nCleaningDigital by Kove Marketing\n' + CFG.ADDRESS + '\n' + CFG.EMAIL + '\n' + CFG.SITE;
 }
 
 function sampleLead_() {
