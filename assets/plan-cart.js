@@ -78,7 +78,7 @@
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!dr.hidden)closeDrawer()});
   var lastFocus=null;
-  function openDrawer(){lastFocus=document.activeElement;dr.hidden=false;document.documentElement.classList.add('pc-lock');requestAnimationFrame(function(){dr.classList.add('open')});var x=dr.querySelector('.pc-x');x&&x.focus();ev('view_cart',{currency:'CAD',value:totals().o});}
+  function openDrawer(){if(tEl)tEl.classList.remove('show');lastFocus=document.activeElement;dr.hidden=false;document.documentElement.classList.add('pc-lock');requestAnimationFrame(function(){dr.classList.add('open')});var x=dr.querySelector('.pc-x');x&&x.focus();ev('view_cart',{currency:'CAD',value:totals().o});}
   function closeDrawer(){dr.classList.remove('open');document.documentElement.classList.remove('pc-lock');setTimeout(function(){dr.hidden=true},300);if(lastFocus&&lastFocus.focus)lastFocus.focus();}
 
   var tEl=null,tT=null;

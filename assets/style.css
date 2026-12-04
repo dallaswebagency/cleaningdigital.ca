@@ -1345,3 +1345,27 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #DA
 .cf-small{font-size:.8125rem;color:var(--muted);text-align:center;margin-top:10px}
 @media (max-width:900px){.cf-wrap{grid-template-columns:1fr;gap:28px}.cf-sec{padding-block:56px}}
 @media (max-width:560px){.cf-row{grid-template-columns:1fr;gap:0}.cf-form{padding:20px}}
+/* mobile: 16px fields stop iPhone zooming into the form; consistent select arrow */
+.cf-form select{-webkit-appearance:none;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") right 14px center/14px no-repeat;padding-right:40px}
+@media (max-width:760px){
+  .cf-form input,.cf-form textarea,.cf-form select,.pc-form input,.pc-form textarea{font-size:16px}
+  .cf-side{text-align:left}
+  .cf-form{border-radius:16px}
+  .cf-small{font-size:.75rem}
+}
+/* pricing cart on phones: tidy two-line bar, toast above it (not under the header) */
+.pc-toast{z-index:120}
+@media (max-width:640px){
+  .pc-bar{left:12px;right:80px;bottom:14px;gap:10px;padding:8px 8px 8px 10px;border-radius:16px}
+  .pc-bar-t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.8125rem;line-height:1.35}
+  .pc-bar-t b{display:block;margin:0}
+  .pc-bar-btn{flex:none;height:40px;padding:0 14px!important;font-size:.8125rem}
+  .pc-bar-btn:after,.pc-bar-btn .arr{display:none}
+  .pc-toast{top:auto;bottom:86px;transform:translate(-50%,16px);width:max-content;text-align:center}
+  .pc-toast.show{transform:translate(-50%,0)}
+}
+@media (max-width:640px){
+  .pc-bar .pc-bar-btn{width:auto!important;min-width:0;flex:0 0 auto}
+  .pc-bar-ic{width:34px;height:34px}
+}
+.pc-toast{border:1px solid rgba(255,255,255,.18);box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}

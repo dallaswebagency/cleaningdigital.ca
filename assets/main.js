@@ -111,11 +111,13 @@ document.querySelectorAll('[data-mq-toggle]').forEach(function(b){
   t.querySelector('.rp-t').textContent='“'+r.t+'”';
   t.querySelector('.rp-n b').textContent=r.n; t.querySelector('.rp-n span').textContent=r.c?(' · '+r.c):'';
   if(isPost) return; /* blog posts show the book-a-call popup instead */
+  if(document.querySelector('#contact-form,.pc-addons,.ty')) return; /* never cover a form or the thank-you page */
   document.body.appendChild(t);
   var hide=function(){t.classList.remove('show'); setTimeout(function(){t.remove()},reduce?0:500)};
   t.querySelector('.rp-x').addEventListener('click',hide);
   setTimeout(function(){t.classList.add('show')},reduce?300:3500);
   setTimeout(hide,reduce?15000:13000);
+  document.addEventListener('focusin',function(e){if(e.target.matches&&e.target.matches('input,textarea,select'))hide()});
 })();
 
 /* Inner page hero slideshow */
