@@ -96,6 +96,7 @@ document.querySelectorAll('[data-mq-toggle]').forEach(function(b){
 /* random client review: pop-up on every page + small frame on home */
 (function(){
   var R=window.CD_REVIEWS; if(!R||!R.length) return;
+  var isPost=document.querySelector('article.article')&&document.querySelector('.author-box');
   var last=-1; try{last=parseInt(sessionStorage.getItem('cdRev'),10);if(isNaN(last))last=-1}catch(e){}
   var i=Math.floor(Math.random()*R.length); if(R.length>1&&i===last) i=(i+1)%R.length;
   var j=(i+1+Math.floor(Math.random()*(R.length-1)))%R.length;
@@ -109,6 +110,7 @@ document.querySelectorAll('[data-mq-toggle]').forEach(function(b){
     '<p class="rp-t"></p><p class="rp-n"><b></b><span></span></p>';
   t.querySelector('.rp-t').textContent='“'+r.t+'”';
   t.querySelector('.rp-n b').textContent=r.n; t.querySelector('.rp-n span').textContent=r.c?(' · '+r.c):'';
+  if(isPost) return; /* blog posts show the book-a-call popup instead */
   document.body.appendChild(t);
   var hide=function(){t.classList.remove('show'); setTimeout(function(){t.remove()},reduce?0:500)};
   t.querySelector('.rp-x').addEventListener('click',hide);
@@ -171,4 +173,65 @@ document.querySelectorAll('[data-mq-toggle]').forEach(function(b){
     if('IntersectionObserver' in window){new IntersectionObserver(function(en){en[0].isIntersecting?start():stop()},{threshold:.4}).observe(box)}else start();
     if(reduce)box.setAttribute('data-paused','');
   });
+})();
+
+/* Blog posts only: 3 in-article CTAs + small "book a call" popup */
+(function(){
+  var art=document.querySelector('article.article');
+  if(!art||!document.querySelector('.author-box')) return;
+  document.documentElement.classList.add('is-post');
+  function ev(n,p){try{if(window.gtag)window.gtag('event',n,p||{})}catch(e){}}
+  var eb=(document.querySelector('.page-hero .eyebrow')||{}).textContent||'';
+  var topic=/receptionist|chat|call/i.test(eb)?'ai':/ads|ppc/i.test(eb)?'ads':/ai search|geo|chatgpt/i.test(eb)?'aisearch':'web';
+  var BOOK='book-a-call.html', TEL='tel:+17097284669', TELT='+1 (709) 728-4669', MAIL='mailto:karen@cleaningdigital.ca';
+  var faces='<span class="bc-faces" aria-hidden="true"><img src="assets/karen-fennell-co-founder-cleaning-company-marketing-calgary.webp" alt="" width="44" height="44" loading="lazy"><img src="assets/nakul-chandra.webp" alt="" width="44" height="44" loading="lazy"></span>';
+  var mid={
+    ai:['Want every call, text and chat answered?','We set up AI receptionists, missed call text-back and one shared inbox for cleaning companies, using your real services and service areas.','ai-receptionist-for-cleaning-companies.html','See the AI receptionist'],
+    ads:['Getting clicks but not enough bookings?','We run Google Ads for cleaning companies across Canada and fix the website and follow-up that turn clicks into jobs.','google-ads-for-cleaning-companies.html','See Google Ads for cleaners'],
+    aisearch:['Want your company recommended by AI search?','We help cleaning companies show up on Google, in AI Overviews and in tools like ChatGPT with clear, trustworthy information.','generative-engine-optimization-for-cleaning-companies.html','See our AI search services'],
+    web:['Want more cleaning jobs from Google?','We build websites, local SEO and Google Business Profiles for cleaning companies across Canada, so more searches turn into quote requests.','services.html','See our services']
+  }[topic];
+  var ctas=[
+    '<aside class="bl-ctab bc-1" data-bcta="1">'+faces+'<div class="bc-txt"><b>Not sure what to fix first?</b><span>Book a free call with Karen or Nakul. We will look at your website, Google profile and how you handle new enquiries, and tell you what we would change first.</span></div><div class="bc-btns"><a class="btn btn-primary btn-pill" href="'+BOOK+'">Book a free call</a></div></aside>',
+    '<aside class="bl-ctab bc-2" data-bcta="2"><div class="bc-txt"><span class="bc-k">How we can help</span><b>'+mid[0]+'</b><span>'+mid[1]+'</span></div><div class="bc-btns"><a class="btn btn-primary btn-pill" href="'+BOOK+'">Book a free call</a><a class="btn bc-ghost" href="'+mid[2]+'">'+mid[3]+'</a></div></aside>',
+    '<aside class="bl-ctab bc-3" data-bcta="3"><div class="bc-txt"><b>Talk to a real person, not a sales script.</b><span>Pick a time that suits you, or call us now. Free, no pressure, and you will leave with clear next steps for your cleaning company.</span></div><div class="bc-btns"><a class="btn btn-primary btn-pill" href="'+BOOK+'">Book a free call</a><a class="btn btn-ghost" href="'+TEL+'">Call '+TELT+'</a></div></aside>'
+  ];
+  var stop=art.querySelector('#faq');
+  var hs=[].slice.call(art.querySelectorAll(':scope > h2')).filter(function(h){
+    if(h.id==='faq') return false;
+    if(stop && (h.compareDocumentPosition(stop)&Node.DOCUMENT_POSITION_PRECEDING)) return false;
+    return true;
+  });
+  var n=hs.length, picks=[];
+  if(n>=4){picks=[Math.round(n*0.25),Math.round(n*0.5),Math.round(n*0.75)];}
+  else if(n>=2){picks=[1,n-1];}
+  var used={};
+  picks.forEach(function(ix,k){
+    ix=Math.max(1,Math.min(n-1,ix)); while(used[ix]&&ix<n-1) ix++; if(used[ix]) return; used[ix]=1;
+    hs[ix].insertAdjacentHTML('beforebegin',ctas[k]);
+  });
+  art.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.bl-ctab a'); if(a){ev('blog_cta_click',{cta:a.closest('.bl-ctab').getAttribute('data-bcta'),link_text:a.textContent.trim().slice(0,40),page_path:location.pathname});}});
+
+  /* popup */
+  var KEY='cdCallPop';
+  try{var until=parseInt(localStorage.getItem(KEY),10); if(until&&Date.now()<until) return; if(sessionStorage.getItem(KEY)) return;}catch(e){}
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var p=document.createElement('aside'); p.className='call-pop'; p.setAttribute('role','dialog'); p.setAttribute('aria-label','Book a free call');
+  p.innerHTML='<button type="button" class="cp-x" aria-label="Close">&times;</button>'+
+    '<div class="cp-top">'+faces+'<span class="cp-k"><i aria-hidden="true"></i>Free 1:1 call</span></div>'+
+    '<b class="cp-h">Want more booked cleaning jobs?</b>'+
+    '<p class="cp-p">Get a quick, honest plan for your website, Google profile and leads from Karen or Nakul.</p>'+
+    '<div class="cp-btns"><a class="btn btn-primary btn-pill" href="'+BOOK+'">Book a free call</a><a class="cp-tel" href="'+TEL+'">or call '+TELT+'</a></div>';
+  var shown=false;
+  function show(){ if(shown) return; shown=true; document.body.appendChild(p); try{sessionStorage.setItem(KEY,'1')}catch(e){}
+    requestAnimationFrame(function(){p.classList.add('show')}); ev('blog_popup_view',{page_path:location.pathname}); cleanup(); }
+  function hide(){ p.classList.remove('show'); setTimeout(function(){p.remove()},reduce?0:400);
+    try{localStorage.setItem(KEY,String(Date.now()+3*864e5))}catch(e){} }
+  p.querySelector('.cp-x').addEventListener('click',function(){hide(); ev('blog_popup_close',{page_path:location.pathname});});
+  p.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a'); if(a) ev('blog_popup_click',{link_text:a.textContent.trim().slice(0,40),page_path:location.pathname});});
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&shown) hide(); });
+  function onScroll(){ var h=document.documentElement; var pct=(h.scrollTop||document.body.scrollTop)/((h.scrollHeight-h.clientHeight)||1); if(pct>0.35) show(); }
+  var t=setTimeout(show,30000);
+  window.addEventListener('scroll',onScroll,{passive:true});
+  function cleanup(){ clearTimeout(t); window.removeEventListener('scroll',onScroll); }
 })();

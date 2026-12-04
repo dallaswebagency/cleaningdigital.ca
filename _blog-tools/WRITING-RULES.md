@@ -47,3 +47,6 @@ Condensed from Nakul's "AI Blog Writer for Cleaning Businesses" brief and the
 - seo_title 50-65 characters with the primary keyword near the start.
 - description 140-160 characters.
 - "seo" block: primary_keyword, secondary_keywords, search_intent, target_location, external_refs, social_caption.
+
+## CTAs and popup (automatic)
+- assets/main.js adds 3 CTA boxes between the H2 sections of every blog post and a small "book a free call" popup (after 35% scroll or 30 s, hidden for 3 days once closed). Do not add extra mid-article CTA boxes by hand; just keep the final CTA box.
