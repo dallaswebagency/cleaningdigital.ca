@@ -161,7 +161,7 @@ def build(slug):
         head = head.replace('</style>', SERIES_CSS + '</style>', 1)
 
     # hero
-    rest = re.sub(r'(<div class="crumbs"><a href="index.html">Home</a> / <a href="blog.html">Blog</a> / )[^<]*(</div>)',
+    rest = re.sub(r'(<div class="crumbs"><a href="(?:index\.html|/)">Home</a> / <a href="blog.html">Blog</a> / )[^<]*(</div>)',
                   lambda x: x.group(1) + et(m['category']) + x.group(2), rest, count=1)
     rest = re.sub(r'<span class="eyebrow">[^<]*</span><h1 style="max-width:24ch">.*?</h1>',
                   lambda x: f'<span class="eyebrow">{et(m["category"])}</span><h1 style="max-width:24ch">{et(title)}</h1>', rest, count=1, flags=re.S)
