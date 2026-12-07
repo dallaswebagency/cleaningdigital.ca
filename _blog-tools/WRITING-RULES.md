@@ -26,7 +26,7 @@ Condensed from Nakul's "AI Blog Writer for Cleaning Businesses" brief and the
 10. `.bl-final` "Final thoughts" then the dark CTA box (`.ai-cta.bl-cta`) with "Book a free call" (book-a-call.html) plus a link to the most relevant service page.
 
 ## Internal links (at least 6 per post)
-- The AI receptionist service page: ai-receptionist-for-cleaning-companies.html
+- The series service page (AI receptionist series: ai-receptionist-for-cleaning-companies.html; GEO series: generative-engine-optimization-for-cleaning-companies.html)
 - Earlier posts in the series (only ones already live) and older blog posts that fit.
 - Relevant service pages: google-ads-for-cleaning-companies.html, booking-system-for-cleaning-companies.html, web-design-for-cleaning-companies.html, local-seo-for-cleaning-companies.html, google-business-profile-for-cleaning-companies.html, meta-ads-for-cleaning-companies.html, cleaning-company-marketing-calgary-alberta.html, cleaning-company-marketing-canada.html
 - Only link to files that exist in the repo. build_post.py refuses keep_reading targets that are not live.

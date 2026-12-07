@@ -33,6 +33,14 @@ SERIES = {
         'service': 'ai-receptionist-for-cleaning-companies.html',
         'service_label': 'AI receptionist and lead chat service',
         'anchor': '<section class="faq-sec">',
+        'guides_lead': 'Practical guides for cleaning company owners on answering every call, text and chat.',
+    },
+    'geo': {
+        'title': 'More on AI search (GEO) for cleaning companies',
+        'service': 'generative-engine-optimization-for-cleaning-companies.html',
+        'service_label': 'Generative engine optimization (GEO) service',
+        'anchor': '<section class="faq-sec">',
+        'guides_lead': 'Practical guides for cleaning company owners on getting recommended by ChatGPT, Gemini, Perplexity, Copilot and Google AI answers.',
     },
 }
 ICON = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>'
@@ -231,7 +239,7 @@ def refresh_series(series):
     pubs = published(series)
     cards = ''.join(card(p['slug'] + '.html', p['title'], p['card_text']) for p in pubs[::-1][:6])
     sec = (f'<section id="guides" data-series="{series}"><div class="container"><div class="sec-head"><span class="eyebrow rv">Guides</span>'
-           f'<h2 class="rv">Learn more before you decide.</h2><p class="lead rv" style="margin-top:12px">Practical guides for cleaning company owners on answering every call, text and chat.</p></div>'
+           f'<h2 class="rv">Learn more before you decide.</h2><p class="lead rv" style="margin-top:12px">{et(cfg["guides_lead"])}</p></div>'
            f'<div class="grid g3">{cards}</div><div class="center rv" style="margin-top:32px"><a class="btn btn-ghost" href="blog.html">See all articles</a></div></div></section>')
     if f'<section id="guides" data-series="{series}">' in sp:
         sp = re.sub(r'<section id="guides" data-series="' + series + r'">.*?</section>', lambda x: sec, sp, flags=re.S)

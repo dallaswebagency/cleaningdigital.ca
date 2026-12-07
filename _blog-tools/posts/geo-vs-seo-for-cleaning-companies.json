@@ -1,0 +1,71 @@
+{
+  "slug": "geo-vs-seo-for-cleaning-companies",
+  "title": "GEO vs SEO for Cleaning Companies: What Changes When Customers Ask AI Who to Hire",
+  "seo_title": "GEO vs SEO for Cleaning Companies: What Changes With AI Search",
+  "description": "What generative engine optimization (GEO) means for Canadian cleaning companies, how it differs from SEO, what stays the same and the first five steps to take.",
+  "card_text": "Customers now ask ChatGPT, Gemini and Google's AI who to hire. Here is how GEO differs from SEO, what stays the same and where a cleaning company should start.",
+  "category": "AI Search",
+  "date": "2026-12-07",
+  "series": "geo",
+  "topic_no": 1,
+  "cover": {
+    "src": "assets/blog/geo-vs-seo-cover.webp",
+    "alt": "GEO vs SEO for cleaning companies: a customer asks an AI tool for a Calgary office cleaner and gets three company names back"
+  },
+  "seo": {
+    "primary_keyword": "generative engine optimization for cleaning companies",
+    "secondary_keywords": [
+      "GEO vs SEO",
+      "AI search for cleaning business",
+      "get recommended by ChatGPT",
+      "Google AI Overviews cleaning company",
+      "AI SEO for cleaning companies Canada",
+      "how AI tools choose local businesses",
+      "OAI-SearchBot robots.txt",
+      "cleaning company marketing Calgary"
+    ],
+    "search_intent": "Informational: Canadian cleaning company owners who have heard of GEO or AI search want to know what it is, how it differs from SEO and whether it is worth doing",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://developers.google.com/search/docs/appearance/ai-features",
+      "https://developers.openai.com/api/docs/bots",
+      "https://arxiv.org/abs/2311.09735"
+    ],
+    "social_caption": "Your customers are asking ChatGPT and Google's AI who to hire. Here is how GEO differs from SEO for Canadian cleaning companies, and the five steps to start with."
+  },
+  "faqs": [
+    [
+      "What does GEO stand for in marketing?",
+      "GEO stands for generative engine optimization. It means making your business easy for AI tools like ChatGPT, Gemini, Perplexity, Copilot and Google's AI Overviews to find, understand and recommend."
+    ],
+    [
+      "Is GEO replacing SEO for cleaning companies?",
+      "No. Google says its AI features run on the same core systems as regular Search, so SEO is still the foundation. GEO builds on it by making your facts clearer and earning trust on other sites. Our <a href=\"local-seo-for-cleaning-companies.html\">local SEO service</a> covers the foundation."
+    ],
+    [
+      "Do I need an llms.txt file to show up in AI answers?",
+      "Google says it does not use llms.txt or other AI-specific files for its AI features. It does no harm to have one, but it is not where a cleaning company should spend its time first."
+    ],
+    [
+      "Can you guarantee my cleaning company will be recommended by ChatGPT?",
+      "No, and you should be wary of anyone who does. AI tools change their answers between users and from day to day. What you can do is make your company easier to understand and trust, then track how often you are named over time."
+    ],
+    [
+      "Should I block AI bots from my cleaning website?",
+      "Blocking training crawlers like GPTBot is your choice and does not affect search. Blocking search crawlers like OAI-SearchBot or PerplexityBot will keep you out of those tools' search answers, so most local businesses should allow them."
+    ],
+    [
+      "How long does GEO take to show results?",
+      "Fixing your own website and listings can be done in a few weeks, but AI tools take time to pick up changes and earn trust in new mentions. Plan to review progress monthly over three to six months."
+    ],
+    [
+      "What is the difference between AI SEO and GEO?",
+      "The terms overlap and many people use them interchangeably. On our site, <a href=\"ai-seo-for-cleaning-companies.html\">AI SEO</a> focuses on making your own website clear for AI tools, while <a href=\"generative-engine-optimization-for-cleaning-companies.html\">GEO</a> also covers outside mentions, listings and tracking how often you are recommended."
+    ]
+  ],
+  "keep_reading": [
+    "how-to-list-your-cleaning-business-in-chatgpt.html",
+    "schema-markup-for-cleaning-companies.html"
+  ],
+  "published": true
+}

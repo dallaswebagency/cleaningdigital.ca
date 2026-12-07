@@ -1,0 +1,70 @@
+{
+  "slug": "check-if-ai-recommends-your-cleaning-company",
+  "title": "How to Check if AI Tools Recommend Your Cleaning Company: A 15-Minute Test",
+  "seo_title": "Does AI Recommend Your Cleaning Company? A 15-Minute Test",
+  "description": "A simple 15-minute test to see if ChatGPT, Gemini, Perplexity, Copilot and Google AI recommend your cleaning company, plus what to record and what to fix next.",
+  "card_text": "Five questions, five AI tools and one spreadsheet: a free monthly test that shows whether AI tools name your cleaning company, and what to fix if they do not.",
+  "category": "AI Search",
+  "date": "2026-12-07",
+  "series": "geo",
+  "topic_no": 2,
+  "cover": {
+    "src": "assets/blog/ai-visibility-test-cover.webp",
+    "alt": "15-minute AI visibility test for cleaning companies: checking whether ChatGPT, Gemini, Perplexity, Copilot and Google name your business"
+  },
+  "seo": {
+    "primary_keyword": "is my business showing in AI search",
+    "secondary_keywords": [
+      "check if ChatGPT recommends my business",
+      "AI visibility test cleaning company",
+      "does Google AI Overview show my business",
+      "track AI search visibility",
+      "Search Console generative AI report",
+      "ChatGPT referral traffic GA4",
+      "Perplexity Copilot Gemini local business",
+      "cleaning company Calgary AI search"
+    ],
+    "search_intent": "Informational and practical: Canadian cleaning company owners want a simple way to check whether AI tools name their business and what to do about the results",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://support.google.com/webmasters/answer/16984139",
+      "https://developers.google.com/search/docs/appearance/ai-features"
+    ],
+    "social_caption": "Does ChatGPT recommend your cleaning company? Five questions, five AI tools and 15 minutes a month will tell you, and show you exactly what to fix."
+  },
+  "faqs": [
+    [
+      "How do I find out if ChatGPT recommends my business?",
+      "Open a private window, ask ChatGPT the questions your customers ask, such as which companies do move-out cleaning in your city, and see whether you are named. Repeat with the same questions each month to see the trend."
+    ],
+    [
+      "Why does ChatGPT give different answers each time?",
+      "AI tools generate a fresh answer each time and may pull different sources, so the list can change between days and users. That is why one answer means little and a monthly pattern means a lot."
+    ],
+    [
+      "Is there a tool that tracks AI search visibility automatically?",
+      "Several paid tools track mentions across AI tools. For Google's AI Overviews and AI Mode, Search Console's generative AI performance report is free. For most small cleaning companies, a monthly manual test is a good place to start."
+    ],
+    [
+      "What should I do if an AI tool has wrong information about my company?",
+      "Find where the wrong fact comes from, often an old directory listing, your Google Business Profile or Bing Places, and correct it there. Make sure your own website states the correct details clearly. Our <a href=\"local-seo-for-cleaning-companies.html\">local SEO service</a> includes listing clean-up."
+    ],
+    [
+      "Do AI tools use my Google reviews?",
+      "Some do, directly or through the sites they cite. Reviews that mention the service and area, like a move-out clean in a named neighbourhood, give AI tools specific facts to repeat."
+    ],
+    [
+      "How often should I run the AI visibility test?",
+      "Once a month is enough for most cleaning companies. Use the same questions each time, and make one or two fixes between tests so you can see what helped."
+    ],
+    [
+      "Can you run this test for my cleaning company?",
+      "Yes. Our <a href=\"generative-engine-optimization-for-cleaning-companies.html\">GEO service</a> includes a monthly test across the main AI tools, a list of the sources they cite and fixes for the gaps we find."
+    ]
+  ],
+  "keep_reading": [
+    "geo-vs-seo-for-cleaning-companies.html",
+    "how-to-list-your-cleaning-business-in-chatgpt.html"
+  ],
+  "published": true
+}
