@@ -1,0 +1,72 @@
+{
+  "slug": "answer-facebook-instagram-whatsapp-leads-one-inbox",
+  "title": "How to Answer Facebook, Instagram, WhatsApp and Text Leads From One Inbox",
+  "seo_title": "Manage Social Media Leads for Your Cleaning Business in One Inbox",
+  "description": "Stop losing cleaning leads across Facebook, Instagram, WhatsApp and texts. Set up one shared inbox with tags, owners, saved replies and full customer history.",
+  "card_text": "Facebook, Instagram, WhatsApp, texts and web chat in one place: how a cleaning company sets up a shared inbox with tags, owners, saved replies and contact history.",
+  "category": "AI Receptionist",
+  "date": "2026-12-07",
+  "series": "ai-receptionist",
+  "topic_no": 5,
+  "cover": {
+    "src": "assets/blog/one-inbox-cover.webp",
+    "alt": "Answer every message from one inbox: Instagram and WhatsApp messages to a Canadian cleaning company answered in one shared inbox"
+  },
+  "seo": {
+    "primary_keyword": "manage social media leads cleaning business",
+    "secondary_keywords": [
+      "shared inbox for cleaning company",
+      "unified inbox Facebook Instagram WhatsApp",
+      "answer Facebook messages cleaning business",
+      "Instagram DMs cleaning leads",
+      "WhatsApp Business for cleaning companies",
+      "saved replies for cleaning quotes",
+      "tag and assign customer messages",
+      "Meta 24 hour messaging window",
+      "cleaning company CRM contact history"
+    ],
+    "search_intent": "Informational with commercial follow-up: cleaning company owners whose leads arrive across Facebook, Instagram, WhatsApp, texts and web chat want a practical way to see and answer them all in one place without missing or double-answering",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://developers.facebook.com/docs/messenger-platform/policy/policy-overview",
+      "https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages",
+      "https://crtc.gc.ca/eng/com500/faq500.htm"
+    ],
+    "social_caption": "Leads in Facebook, Instagram, WhatsApp and your texts, and nobody sure who replied? Here is how Canadian cleaning companies put every message in one inbox, with tags, owners and saved replies."
+  },
+  "faqs": [
+    [
+      "What is a shared inbox for a cleaning company?",
+      "It is one screen where messages from your website chat, texts, Facebook, Instagram, WhatsApp and email all arrive, so anyone on your team can see them, reply and know who is handling each one."
+    ],
+    [
+      "Can I answer Facebook, Instagram and WhatsApp messages from one app?",
+      "Yes. Meta's own tools can bring some of its apps together, and shared inbox tools like the one in our <a href=\"ai-receptionist-for-cleaning-companies.html\">AI receptionist service</a> also add texts, web chat and email, so every lead lands in the same place."
+    ],
+    [
+      "Is there a time limit to reply to Facebook or WhatsApp messages?",
+      "For tools connected to Meta's business messaging platform, yes. Meta gives businesses a 24-hour window to reply on Messenger and Instagram, and WhatsApp allows free-form replies for 24 hours after the customer's last message, after which only approved templates can be sent."
+    ],
+    [
+      "How many tags should a cleaning company use?",
+      "Start with five or six, such as New quote, Waiting on customer, Booked, Recurring client, Commercial and Issue. If a tag is never used for a month, delete it."
+    ],
+    [
+      "Should I use my personal phone for WhatsApp leads?",
+      "It is better not to. Move customer chats to a WhatsApp Business account or a business number so the history stays with the company, not with whoever owns the phone."
+    ],
+    [
+      "Can an AI receptionist answer social media messages?",
+      "Yes. It can give the first reply on Facebook, Instagram, WhatsApp, texts and web chat, collect the job details and hand the conversation to your team. Our guide on whether <a href=\"will-an-ai-receptionist-sound-robotic.html\">an AI receptionist sounds robotic</a> covers what it should and should not answer."
+    ],
+    [
+      "Do Canadian anti-spam rules apply to replies on social media and text?",
+      "Replying to someone who asked about a clean is very different from sending promotions. Before you add anyone to offers or newsletters by text or message, read the CASL basics in our <a href=\"missed-call-text-back-for-cleaning-companies.html\">missed call text-back guide</a>. This is general information, not legal advice."
+    ]
+  ],
+  "keep_reading": [
+    "will-an-ai-receptionist-sound-robotic.html",
+    "missed-call-text-back-for-cleaning-companies.html"
+  ],
+  "published": true
+}
