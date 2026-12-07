@@ -22,7 +22,7 @@
     }).catch(function(){
       btn.disabled=false; btn.textContent='Send message';
       var body=encodeURIComponent('Name: '+payload.name+'\nPhone: '+payload.phone+'\nWebsite: '+payload.website+'\nInterested in: '+payload.service+'\n\n'+payload.message);
-      err.innerHTML='Sorry, that did not send. Please <a href="mailto:karen@cleaningdigital.ca?cc=nakul@dallaswebagency.us&subject='+encodeURIComponent('Website inquiry')+'&body='+body+'">email us directly</a> or call +1 (587) 812-5606.';
+      err.innerHTML='Sorry, that did not send. Please <a href="mailto:karen@cleaningdigital.ca?cc=nakul@cleanningdigital.com&subject='+encodeURIComponent('Website inquiry')+'&body='+body+'">email us directly</a> or call +1 (587) 812-5606.';
     });
   });
 })();
