@@ -1,0 +1,70 @@
+{
+  "slug": "why-chatgpt-recommends-your-competitor-cleaning-company",
+  "title": "Why ChatGPT Recommends Your Competitor Instead of Your Cleaning Company",
+  "seo_title": "Why Isn't My Business Showing in ChatGPT? A Cleaner's Fix List",
+  "description": "Why ChatGPT names a rival instead of your cleaning company: five common causes, how to tell which one is yours, and what Canadian cleaners should fix first.",
+  "card_text": "Thin pages, mixed-up listings, vague reviews, missing sources or blocked crawlers: how to find why ChatGPT names the other cleaning company, and fix it in the right order.",
+  "category": "AI Search",
+  "date": "2026-12-08",
+  "series": "geo",
+  "topic_no": 3,
+  "cover": {
+    "src": "assets/blog/chatgpt-competitor-cover.webp",
+    "alt": "Why ChatGPT names your competitor instead of your cleaning company: five common causes, how to spot them and the fix order"
+  },
+  "seo": {
+    "primary_keyword": "why isn't my business showing in ChatGPT",
+    "secondary_keywords": [
+      "why does ChatGPT recommend my competitor",
+      "ChatGPT not recommending my business",
+      "how to get recommended by ChatGPT",
+      "OAI-SearchBot robots.txt",
+      "AI search visibility cleaning company",
+      "ChatGPT local business recommendations",
+      "cleaning company Calgary ChatGPT",
+      "generative engine optimization cleaning company"
+    ],
+    "search_intent": "Diagnostic and practical: Canadian cleaning company owners who see competitors named by ChatGPT want to know why their company is missing and what to fix first",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://developers.openai.com/api/docs/bots",
+      "https://searchengineland.com/how-does-chatgpt-conduct-local-searches-454894"
+    ],
+    "social_caption": "ChatGPT keeps naming the other cleaning company? It is rarely about who does better work. Here are the five usual causes and the order to fix them."
+  },
+  "faqs": [
+    [
+      "Why isn't my business showing in ChatGPT?",
+      "The usual causes are thin service pages, business details that do not match across the web, vague reviews, missing from the sites ChatGPT cites, or a website that blocks OpenAI's search crawler. Our <a href=\"check-if-ai-recommends-your-cleaning-company.html\">15-minute AI visibility test</a> helps you see which one applies."
+    ],
+    [
+      "Why does ChatGPT recommend my competitor and not me?",
+      "Usually because their information is easier to find and confirm for that exact question, such as a full page on the service, reviews that mention it, or listings on the sites ChatGPT links to. It is rarely a judgement on the quality of your work."
+    ],
+    [
+      "Does blocking GPTBot stop my cleaning company appearing in ChatGPT?",
+      "According to OpenAI, no. GPTBot is for model training, and the setting is separate from OAI-SearchBot, which is the crawler that controls whether your pages can appear in ChatGPT search answers."
+    ],
+    [
+      "Can I tell ChatGPT about my company so it recommends me?",
+      "Telling ChatGPT about your business in a chat only affects your own account. To change what customers see, fix the public information it draws on: your website, listings and reviews."
+    ],
+    [
+      "How long does it take for ChatGPT to start naming my company?",
+      "There is no fixed timeline. OpenAI says robots.txt changes take about 24 hours to register, but new pages, listings and reviews take longer to be found and reflected, so retest monthly with the same questions."
+    ],
+    [
+      "Do Google reviews affect ChatGPT recommendations?",
+      "They can, when they show up on pages ChatGPT reads or cites. Reviews that name the service and the area are the most useful everywhere. See our guide to <a href=\"how-to-get-more-google-reviews-for-your-cleaning-company.html\">getting more Google reviews</a>."
+    ],
+    [
+      "Can someone guarantee ChatGPT will recommend my cleaning company?",
+      "No. AI answers change and nobody controls them. A good <a href=\"generative-engine-optimization-for-cleaning-companies.html\">GEO service</a> improves the information AI tools rely on and tracks the results honestly, without promising a ranking."
+    ]
+  ],
+  "keep_reading": [
+    "check-if-ai-recommends-your-cleaning-company.html",
+    "geo-vs-seo-for-cleaning-companies.html"
+  ],
+  "published": true
+}
