@@ -28,8 +28,9 @@ Edit > Version: New version > Deploy**. The URL stays the same.
 ## Limits
 Google Workspace accounts can send about 1,500 emails a day through Apps Script, far more than needed.
 
-## Live setup (Dec 4, 2026)
-- Script project "CleaningDigital Plan Form Mailer" in nakul@cleanningdigital.com's Apps Script.
+## Live setup (Dec 9, 2026)
+- Script project "CleaningDigital Plan Form Mailer" in cleaningdigitalteam@gmail.com's Apps Script, so emails come from cleaningdigitalteam@gmail.com (display name "Karen at CleaningDigital", replies go to karen@cleaningdigital.ca).
+- The old copy in nakul@cleanningdigital.com's Apps Script (Dec 4) is no longer used by the site.
 - Web app URL is set as MAILER in assets/plan-cart.js. After editing the code, use Deploy > Manage deployments > Edit > New version so the same URL keeps working.
 
 ## Vendasta CRM (live)

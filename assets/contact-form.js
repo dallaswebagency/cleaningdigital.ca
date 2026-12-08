@@ -1,7 +1,7 @@
 /* Contact page form: sends to the Google Apps Script mailer (emails to Karen + Nakul,
    confirmation to the visitor, new contact in the Vendasta CRM), then goes to thank-you.html. */
 (function(){
-  var MAILER='https://script.google.com/macros/s/AKfycbxWZ5jLVIn1P7iiVdjoaoJMLyCqqehlSpiaGGU0MM_mw-b5yTXwUYQV6Um5reU9Scmp/exec';
+  var MAILER='https://script.google.com/macros/s/AKfycbyb5kPnoFctjt7vnlnfkiqhSF4Z7bEmY3hO4IGvKztkG7nRdYSHAt45zwbaLgfIcm1vxQ/exec';
   var f=document.getElementById('contact-form'); if(!f) return;
   var err=f.querySelector('.cf-err'), btn=f.querySelector('.cf-btn');
   function val(n){return (f.elements[n]&&f.elements[n].value||'').trim()}

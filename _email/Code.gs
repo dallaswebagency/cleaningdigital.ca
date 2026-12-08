@@ -1,7 +1,7 @@
 /**
  * CleaningDigital pricing-plan form mailer (Google Apps Script).
  *
- * Runs inside nakul@cleanningdigital.com's Google Workspace account and sends:
+ * Runs inside the cleaningdigitalteam@gmail.com Google account (sender address) and sends:
  *   1. an admin email to Karen (cc Nakul) with the customer's details and plan
  *   2. a confirmation email to the customer (replies go to Karen)
  *   3. a new contact in the Vendasta CRM (Script Property VENDASTA_WEBHOOK, see README)
