@@ -1,0 +1,70 @@
+{
+  "slug": "service-pages-ai-can-quote-cleaning-company",
+  "title": "How to Write Cleaning Service Pages AI Tools Can Quote",
+  "seo_title": "AI-Friendly Website Content for Cleaning Company Service Pages",
+  "description": "How to write cleaning service pages that ChatGPT, Gemini and Google AI answers can quote: what to include, answer-first layout and a before and after outline.",
+  "card_text": "An answer-first layout for cleaning service pages: what is included, who it suits, where you work, how pricing works, real photos and FAQs, with a before and after outline.",
+  "category": "AI Search",
+  "date": "2026-12-09",
+  "series": "geo",
+  "topic_no": 4,
+  "cover": {
+    "src": "assets/blog/ai-quotable-pages-cover.webp",
+    "alt": "How to write cleaning service pages AI tools can quote: answer first, say what is included, show where you work and how pricing works"
+  },
+  "seo": {
+    "primary_keyword": "AI-friendly website content cleaning company",
+    "secondary_keywords": [
+      "cleaning service page layout",
+      "how to write a service page for AI search",
+      "website content for AI Overviews",
+      "service page ChatGPT can quote",
+      "what to put on a cleaning service page",
+      "answer-first content",
+      "cleaning company website content Canada",
+      "generative engine optimization cleaning company"
+    ],
+    "search_intent": "Practical how-to: Canadian cleaning company owners want to know how to write or rewrite their service pages so AI search tools and Google can understand and quote them",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation"
+    ],
+    "social_caption": "If an AI tool cannot find a clear sentence about your deep clean, it will quote someone else's. Here is a simple layout for cleaning service pages that AI can actually use."
+  },
+  "faqs": [
+    [
+      "What makes website content AI-friendly for a cleaning company?",
+      "Clear, specific text that answers the questions customers ask: what the service includes, who it suits, where you work, how pricing works and how to book. Plain sentences in headed sections are easier for people and AI tools to read than slogans or text inside images."
+    ],
+    [
+      "Do I need special AI files or markup for my service pages?",
+      "Not for Google. Google's AI optimization guide says you do not need new machine-readable files, AI text files or special markup to appear in Google Search. Normal <a href=\"schema-markup-for-cleaning-companies.html\">schema markup</a> that matches your page is still worth having."
+    ],
+    [
+      "How long should a cleaning service page be?",
+      "Long enough to answer the real questions, and no longer. For most cleaning services that means a short opening answer, an included and not-included list, areas, pricing approach, proof and a handful of FAQs. Padding a page with filler does not help."
+    ],
+    [
+      "Should every cleaning service have its own page?",
+      "Every service you want more of should. A single Services page with one line per service gives AI tools little to work with, which is one of the common reasons covered in <a href=\"why-chatgpt-recommends-your-competitor-cleaning-company.html\">why ChatGPT recommends your competitor</a>."
+    ],
+    [
+      "Should I put prices on my cleaning service pages?",
+      "You do not have to list exact prices. Explaining what changes the price, any minimum charge and how quoting works already answers the question well. If you do show prices, keep them current and in Canadian dollars."
+    ],
+    [
+      "Can I use AI to write my service pages?",
+      "You can use it to help draft, but the facts must come from you: what your crew actually does, where you work and how you price. Google's guidance warns against content that just recycles what is already online, so add your own details and photos."
+    ],
+    [
+      "How do I know if AI tools are using my new page?",
+      "Ask ChatGPT, Gemini, Perplexity and Copilot the questions the page answers, a few weeks after it is published, and note whether you are named and which sources they cite. Our <a href=\"check-if-ai-recommends-your-cleaning-company.html\">15-minute AI visibility test</a> shows you how."
+    ]
+  ],
+  "keep_reading": [
+    "why-chatgpt-recommends-your-competitor-cleaning-company.html",
+    "check-if-ai-recommends-your-cleaning-company.html"
+  ],
+  "published": true
+}
