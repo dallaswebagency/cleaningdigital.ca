@@ -6,7 +6,7 @@ Repo: dallaswebagency/cleaningdigital.ca, branch main, served at https://cleanin
 ## Series
 Each series has its own topics file and its own daily scheduled run:
 - `topics-ai-receptionist.md`, series key `ai-receptionist`, category "AI Receptionist", commit tag "AI receptionist series N/10"
-- `topics-geo.md`, series key `geo`, category "AI Search", commit tag "GEO series N/37"
+- `topics-geo.md`, series key `geo`, category "AI Search", commit tag "GEO series N/38"
 The series config (service page, series box title, Guides text) lives in `SERIES` in build_post.py.
 
 ## What one daily run does

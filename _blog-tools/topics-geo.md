@@ -1,6 +1,6 @@
 # GEO (AI search) blog series (cleaningdigital.ca)
 
-One topic per day, Dec 8 2026 to Jan 11 2027. The daily run takes the FIRST topic marked `todo`, publishes it,
+One topic per day, Dec 8 2026 to Jan 12 2027. The daily run takes the FIRST topic marked `todo`, publishes it,
 and changes its status to `done YYYY-MM-DD <slug>`. The Planned column is a guide only; always take the first `todo`.
 Audience: Canadian cleaning business owners. Series key: `geo`. Category: `AI Search`.
 Service page to link: generative-engine-optimization-for-cleaning-companies.html (also ai-seo-for-cleaning-companies.html where it fits).
@@ -49,4 +49,5 @@ GEO paper (https://arxiv.org/abs/2311.09735, describe its findings carefully: te
 | 34 | todo | 2027-01-08 | Siri, Alexa and Google Assistant: Voice Search for Cleaning Companies | voice-assistants-cleaning-company | voice search cleaning business | Which listings each assistant uses (Apple Business Connect, Bing, Google), natural-language questions, short spoken answers. Verify sources. |
 | 35 | todo | 2027-01-09 | 10 GEO Mistakes Cleaning Companies Make (and What to Do Instead) | geo-mistakes-cleaning-companies | GEO mistakes | Roundup of mistakes across the series with fixes and links to each related post. |
 | 36 | todo | 2027-01-10 | Is GEO Worth It for a Small Cleaning Company? | is-geo-worth-it-small-cleaning-company | is GEO worth it | Honest decision guide: what you can do yourself, what takes time, when to hire help, how to judge an agency. No invented prices or results. |
-| 37 | todo | 2027-01-11 | A 30-Day GEO Action Plan for Canadian Cleaning Companies | 30-day-geo-action-plan-cleaning-company | GEO checklist cleaning company | Week-by-week plan pulling the series together, with links to every earlier post. Series wrap-up. |
+| 37 | todo | 2027-01-11 | How to Rank on ChatGPT for Cleaning Services in Canada | how-to-rank-on-chatgpt-cleaning-company-canada | how to rank on ChatGPT | Pillar how-to for Canadian cleaners: what "ranking" in ChatGPT really means (no fixed positions, answers vary by question and session), how ChatGPT search finds local businesses (OAI-SearchBot, cite OpenAI docs; Bing-based results only as reported by credible industry analysis), then one ordered checklist: crawler access, one page per service, matching details on Google, Bing Places and directories, specific reviews, being on the sources ChatGPT cites, and a monthly test. Calgary first, plus other Canadian cities. Link the earlier GEO posts and how-to-list-your-cleaning-business-in-chatgpt.html without repeating them. No guarantees, no invented results. |
+| 38 | todo | 2027-01-12 | A 30-Day GEO Action Plan for Canadian Cleaning Companies | 30-day-geo-action-plan-cleaning-company | GEO checklist cleaning company | Week-by-week plan pulling the series together, with links to every earlier post. Series wrap-up. |
