@@ -585,7 +585,7 @@ a.card:hover,.card:hover{border-color:var(--mid)}
 .brand{display:flex;flex-direction:column;align-items:flex-start;flex:none}
 .brand .logo{padding-block:0}
 .header .brand .logo img{height:42px}
-.logo-by{font-size:.875rem;line-height:1.2;color:var(--charcoal);margin-top:2px;padding-block:2px;letter-spacing:.01em}
+.logo-by{font-family:var(--head);font-weight:600;font-size:.875rem;line-height:1.2;color:var(--charcoal);margin-top:2px;padding-block:2px;letter-spacing:.01em}
 .logo-by b{color:var(--accent-dk);font-weight:700}
 .logo-by:hover b{text-decoration:underline}
 .footer .logo-by{color:#E7CACF;margin-top:6px}
