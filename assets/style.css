@@ -60,7 +60,7 @@ h4{font-size:1rem;line-height:1.5;font-weight:600}
 .logo img{height:50px;width:auto}
 .menu{display:flex;align-items:center;gap:var(--s1)}
 .menu>li{position:relative}
-.menu>li>a{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;font-weight:600;font-size:1rem;line-height:1.5;border-radius:var(--r-ctl);color:var(--ink);white-space:nowrap}
+.menu>li>a{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;font-family:var(--head);font-weight:600;font-size:1rem;line-height:1.5;border-radius:var(--r-ctl);color:var(--ink);white-space:nowrap}
 .menu>li>a:hover,.menu>li>a.active{background:var(--soft)}
 .menu>li>a.active{text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:2px}
 .dd{position:absolute;top:100%;left:0;min-width:272px;background:#fff;border:1px solid var(--line);border-radius:var(--r-card);box-shadow:0 12px 32px -12px rgba(17,17,17,.2);padding:var(--s2);opacity:0;visibility:hidden;transform:translateY(6px);transition:.2s}
