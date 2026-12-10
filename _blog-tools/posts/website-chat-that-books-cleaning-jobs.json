@@ -1,0 +1,74 @@
+{
+  "slug": "website-chat-that-books-cleaning-jobs",
+  "title": "How to Set Up a Website Chat That Actually Books Cleaning Jobs",
+  "seo_title": "Chatbot for Cleaning Company Websites: Set Up Chat That Books",
+  "description": "How to set up a chatbot on your cleaning company website that books jobs: where to place it, what to say first, what to ask, how to hand off and how to test it.",
+  "card_text": "A practical guide for Canadian cleaning companies: where website chat should sit, the first line it should say, the questions it should ask, how it hands off to a booking or a person, and how to test it before customers see it.",
+  "category": "AI Receptionist",
+  "date": "2026-12-10",
+  "series": "ai-receptionist",
+  "topic_no": 8,
+  "cover": {
+    "src": "assets/blog/website-chat-cover.webp",
+    "alt": "Website chat for a cleaning company: a visitor asks for a biweekly clean and the chat asks one question and offers a booking time"
+  },
+  "seo": {
+    "primary_keyword": "chatbot for cleaning company website",
+    "secondary_keywords": [
+      "website chat for cleaning business",
+      "cleaning company live chat",
+      "AI chat for cleaning company",
+      "online booking chat cleaning",
+      "cleaning quote chatbot",
+      "chat widget placement",
+      "chatbot greeting examples",
+      "chatbot hand off to human",
+      "test chatbot before launch"
+    ],
+    "search_intent": "Informational and practical: Canadian cleaning company owners want to add a chat to their website that turns visitors into booked jobs, and need to know where to put it, what it should say and ask, how it hands off to a booking or a person, what it must not say, and how to test it",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://www.mccarthy.ca/en/insights/blogs/techlex/moffatt-v-air-canada-misrepresentation-ai-chatbot",
+      "https://www.alberta.ca/collecting-personal-information.aspx",
+      "https://priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/principles/p_collection",
+      "https://support.google.com/business/answer/14919056",
+      "https://crtc.gc.ca/eng/com500/faq500.htm"
+    ],
+    "social_caption": "Most cleaning website chats say hello and then ask for an email. Here is how to set one up that asks the right questions, offers a real time and actually books the job."
+  },
+  "faqs": [
+    [
+      "Do I need a chatbot on my cleaning company website?",
+      "Not every site needs one, but if people visit your pricing and service pages and leave without calling, a chat that answers questions and offers a booking time gives them an easy next step. It works best on a site that already explains your services and areas clearly. Our <a href=\"web-design-for-cleaning-companies.html\">web design service</a> builds pages with this in mind."
+    ],
+    [
+      "What is the difference between live chat and a chatbot?",
+      "Live chat is a person typing replies, so it only works when someone is free to answer. A chatbot answers on its own, either from set buttons and scripts or, with an AI chat, from information you give it. Many cleaning companies use a chatbot that hands tricky conversations to a person."
+    ],
+    [
+      "Can a website chat give cleaning prices?",
+      "It can give the prices or ranges you already publish for standard jobs. Custom work like post-construction, heavy move-outs or commercial cleaning should get questions in the chat and a quote from a person."
+    ],
+    [
+      "Can website chat book jobs straight into my calendar?",
+      "Yes, if it is connected to a booking system and you decide which services and slots it can book. Our <a href=\"booking-system-for-cleaning-companies.html\">booking system for cleaning companies</a> and <a href=\"ai-receptionist-for-cleaning-companies.html\">AI receptionist</a> are set up to work together this way."
+    ],
+    [
+      "What happens if my chatbot gives a customer wrong information?",
+      "Assume you are responsible for it, just like anything else on your website. In a 2024 case, a BC tribunal held Air Canada responsible for a wrong answer its chatbot gave. Keep the chat to facts you have written down and hand anything unclear to a person."
+    ],
+    [
+      "What customer information should the chat collect?",
+      "Only what you need to quote and book: type of clean, home size, date, area and a way to contact them. Canadian privacy rules expect you to limit collection to what you need, so skip alarm codes, birthdays and anything else you do not need yet."
+    ],
+    [
+      "Should the chat pop open automatically?",
+      "A gentle prompt after someone has spent some time on a service or pricing page is usually fine. Opening a full chat window the second the page loads, especially on a phone, tends to annoy people and hides the page they came to read."
+    ]
+  ],
+  "keep_reading": [
+    "after-hours-leads-cleaning-company.html",
+    "will-an-ai-receptionist-sound-robotic.html"
+  ],
+  "published": true
+}
