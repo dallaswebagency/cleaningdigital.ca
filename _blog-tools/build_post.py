@@ -42,6 +42,13 @@ SERIES = {
         'anchor': '<section class="faq-sec">',
         'guides_lead': 'Practical guides for cleaning company owners on getting recommended by ChatGPT, Gemini, Perplexity, Copilot and Google AI answers.',
     },
+    'booking': {
+        'title': 'More on booking systems for cleaning companies',
+        'service': 'booking-system-for-cleaning-companies.html',
+        'service_label': 'Booking systems for cleaning companies',
+        'anchor': '<section class="faq-sec">',
+        'guides_lead': 'Practical guides for cleaning company owners on choosing, setting up and running online booking.',
+    },
 }
 ICON = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>'
 
