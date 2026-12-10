@@ -1,0 +1,71 @@
+{
+  "slug": "google-ai-overviews-cleaning-company",
+  "title": "Google AI Overviews and AI Mode: How Cleaning Companies Show Up in Local Searches",
+  "seo_title": "Google AI Overviews for Local Business: Cleaning Company Guide",
+  "description": "How Canadian cleaning companies show up in Google AI Overviews and AI Mode: what Google says, the map pack, Business Profile and the Search Console AI report.",
+  "card_text": "What Google says it takes to appear in AI Overviews and AI Mode, how AI answers sit next to the map pack, the new Search Console AI report and the opt-out setting.",
+  "category": "AI Search",
+  "date": "2026-12-10",
+  "series": "geo",
+  "topic_no": 5,
+  "cover": {
+    "src": "assets/blog/aio-local-cover.webp",
+    "alt": "Google AI Overviews and AI Mode for local cleaning companies: same index and ranking systems, Business Profile still counts, track it in Search Console"
+  },
+  "seo": {
+    "primary_keyword": "Google AI Overviews local business",
+    "secondary_keywords": [
+      "Google AI Mode local business",
+      "AI Overviews cleaning company",
+      "how to show up in AI Overviews",
+      "Search Console generative AI report",
+      "Search generative AI control",
+      "AI Overviews vs map pack",
+      "Google Business Profile AI answers",
+      "AI Mode Canada"
+    ],
+    "search_intent": "Informational and practical: Canadian cleaning company owners want to understand how Google AI Overviews and AI Mode pick local businesses, what Google officially says, how to measure it and whether to opt out",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "https://support.google.com/webmasters/answer/16984139",
+      "https://support.google.com/webmasters/answer/16908024"
+    ],
+    "social_caption": "Google now writes an answer above the map for a lot of cleaning searches. Here is what Google itself says it takes to be linked in AI Overviews and AI Mode, and how to see it in Search Console."
+  },
+  "faqs": [
+    [
+      "How does a local cleaning company get into Google AI Overviews?",
+      "Google says a page must be indexed and eligible to show with a snippet, and that normal SEO best practices still apply. Clear service pages, an accurate Business Profile and specific reviews are the practical work. Our <a href=\"generative-engine-optimization-for-cleaning-companies.html\">GEO service</a> covers this for cleaning companies."
+    ],
+    [
+      "Are AI Overviews and AI Mode available in Canada?",
+      "Yes. Google began the full rollout of AI Overviews in Canada in October 2024 and started rolling out AI Mode in English in Canada in August 2025. What you see can still vary by device, account and search."
+    ],
+    [
+      "Do AI Overviews replace the Google map pack for cleaning searches?",
+      "Not in a simple way. For many local searches you can still see the map with nearby businesses, sometimes with an AI Overview above it, so you want to be strong in both. Your <a href=\"google-business-profile-for-cleaning-companies.html\">Google Business Profile</a> matters for the map and, Google says, can help in AI responses too."
+    ],
+    [
+      "Where do I see AI Overviews traffic in Search Console?",
+      "Open Performance and look for the Generative AI report. It shows clicks, impressions and click-through rate from AI Overviews and AI Mode, by page, country and device. If it does not appear, your site may not have enough impressions yet."
+    ],
+    [
+      "Should my cleaning company opt out of AI Overviews?",
+      "For most cleaning companies, no. Google says sites that exclude themselves get no traffic or impressions from these features, and local service businesses usually want to be found wherever customers ask. Opting out does not change your normal rankings."
+    ],
+    [
+      "Do I need special schema or an AI file to appear in AI Mode?",
+      "No. Google's guide says you do not need new machine-readable files or special markup for its AI features. Normal <a href=\"schema-markup-for-cleaning-companies.html\">schema markup</a> that matches your page is still a good idea."
+    ],
+    [
+      "Why does AI Mode show different cleaning companies than the map?",
+      "AI Mode runs several related searches at once and builds one answer from what it finds, so it can lean on different pages and sources than the map pack. That is why the same company can appear in one place and not the other."
+    ]
+  ],
+  "keep_reading": [
+    "service-pages-ai-can-quote-cleaning-company.html",
+    "check-if-ai-recommends-your-cleaning-company.html"
+  ],
+  "published": true
+}
