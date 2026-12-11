@@ -1,0 +1,72 @@
+{
+  "slug": "what-to-teach-your-ai-receptionist-cleaning-company",
+  "title": "What to Teach Your AI Receptionist: Services, Areas, Prices and When to Hand Off",
+  "seo_title": "AI Receptionist Setup for Cleaning Companies: What to Teach It",
+  "description": "A setup worksheet for Canadian cleaning companies: services, areas, hours, prices, policies and hand-off rules to give an AI receptionist, plus test questions.",
+  "card_text": "A plain setup worksheet for Canadian cleaning company owners: what your AI receptionist needs to know about your services, areas, hours, prices and policies, when it should hand a caller to a person, and the questions to test it with before launch.",
+  "category": "AI Receptionist",
+  "date": "2026-12-11",
+  "series": "ai-receptionist",
+  "topic_no": 9,
+  "cover": {
+    "src": "assets/blog/ai-receptionist-setup-cover.webp",
+    "alt": "AI receptionist setup for a cleaning company: a caller asks if the company cleans in Okotoks and the AI answers from the service area rules it was given"
+  },
+  "seo": {
+    "primary_keyword": "AI receptionist setup cleaning company",
+    "secondary_keywords": [
+      "how to train an AI receptionist",
+      "AI receptionist knowledge base",
+      "AI receptionist script for cleaning business",
+      "AI phone agent hand off to human",
+      "cleaning company service area rules",
+      "cleaning price ranges for AI receptionist",
+      "cleaning company cancellation policy",
+      "test AI receptionist before launch",
+      "AI answering service cleaning company Canada"
+    ],
+    "search_intent": "Practical and how-to: Canadian cleaning company owners who have bought or are about to buy an AI receptionist want to know exactly what information to give it (services, service areas, hours, prices, policies), what it should never answer on its own, when it should hand callers to a person, and how to test and maintain it",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://competition-bureau.canada.ca/en/deceptive-marketing-practices/drip-pricing",
+      "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261008/",
+      "https://crtc.gc.ca/eng/com500/faq500.htm"
+    ],
+    "social_caption": "An AI receptionist only knows what you write down. Here is the setup worksheet we use for cleaning companies: services, areas, prices, policies, hand-off rules and the test questions to ask before it takes a real call."
+  },
+  "faqs": [
+    [
+      "How long does it take to set up an AI receptionist for a cleaning company?",
+      "Filling in the worksheet usually takes an owner an afternoon if the prices and policies are already decided. Testing takes another hour or two, and you should expect a few small changes in the first couple of weeks as real calls come in."
+    ],
+    [
+      "Should my AI receptionist give prices over the phone?",
+      "It can give the prices or ranges you already publish for standard jobs, as long as they include any fee every customer has to pay. Custom work like post-construction, heavy move-outs or commercial cleaning should get questions from the AI and a quote from a person."
+    ],
+    [
+      "What should an AI receptionist never answer on its own?",
+      "Complaints about a past clean, damage or breakage claims, refunds, discounts, insurance questions and anything outside your written policies. For these it should take the details and pass the caller to a person or book a callback at a set time."
+    ],
+    [
+      "How does an AI receptionist hand a call to a person?",
+      "Most can transfer the call live to a number you choose, or take a message and send you a text or email summary. Decide who gets each type of hand-off and what happens when that person does not pick up. Our <a href=\"ai-receptionist-for-cleaning-companies.html\">AI receptionist service</a> sets these rules up with you."
+    ],
+    [
+      "Can the same setup run my phone, website chat and texts?",
+      "Yes, and it should. If the phone, the <a href=\"website-chat-that-books-cleaning-jobs.html\">website chat</a> and text replies all work from the same worksheet, customers get the same answer about prices and areas wherever they ask."
+    ],
+    [
+      "How often should I update what my AI receptionist knows?",
+      "The same day anything changes: prices, areas, services, staff who take hand-offs, or holiday hours. On top of that, read a sample of transcripts every week for the first month and once a month after that."
+    ],
+    [
+      "Will it handle callers who want to book in French or another language?",
+      "Many AI receptionists can, but give it the same worksheet in each language you serve and test it in each one. Our guide on <a href=\"will-an-ai-receptionist-sound-robotic.html\">whether an AI receptionist sounds robotic</a> covers language and voice in more detail."
+    ]
+  ],
+  "keep_reading": [
+    "website-chat-that-books-cleaning-jobs.html",
+    "ai-receptionist-vs-answering-service-cleaning-company.html"
+  ],
+  "published": true
+}
