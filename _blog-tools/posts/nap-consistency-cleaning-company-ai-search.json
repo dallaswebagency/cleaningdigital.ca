@@ -1,0 +1,70 @@
+{
+  "slug": "nap-consistency-cleaning-company-ai-search",
+  "title": "Name, Address and Phone: Why Matching Details Matter for AI Search",
+  "seo_title": "NAP Consistency for Local SEO and AI Search: Cleaning Companies",
+  "description": "Why NAP consistency matters for cleaning companies in local SEO and AI search, how service-area businesses handle addresses, and a one-hour audit to fix it.",
+  "card_text": "Old phone numbers, former business names, hidden addresses and call tracking numbers can leave AI tools unsure which details are yours. Here is a one-hour audit to line everything up.",
+  "category": "AI Search",
+  "date": "2026-12-12",
+  "series": "geo",
+  "topic_no": 7,
+  "cover": {
+    "src": "assets/blog/nap-ai-cover.webp",
+    "alt": "NAP consistency for cleaning companies: one business name, address and phone number everywhere, shown next to an AI answer that found two different phone numbers"
+  },
+  "seo": {
+    "primary_keyword": "NAP consistency local SEO",
+    "secondary_keywords": [
+      "NAP consistency AI search",
+      "service area business address",
+      "hide address Google Business Profile",
+      "call tracking numbers local SEO",
+      "business listings audit",
+      "duplicate Google Business Profile",
+      "change business phone number listings",
+      "cleaning company local listings Canada"
+    ],
+    "search_intent": "Informational and practical: Canadian cleaning company owners want to know what NAP consistency means, whether mismatched names, addresses and phone numbers hurt them in Google and AI answers, and how to find and fix the mismatches themselves",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://support.google.com/business/answer/3038177?hl=en",
+      "https://support.google.com/business/answer/7091?hl=en"
+    ],
+    "social_caption": "If your old cell number is still on Yelp and your Google profile uses a tracking line, AI tools have to guess which one is really you. A one-hour NAP audit for Canadian cleaning companies."
+  },
+  "faqs": [
+    [
+      "What does NAP stand for in local SEO?",
+      "NAP stands for name, address and phone number. Most people now include your website, hours, services and service areas too, because Google, AI tools and directories all use those details to work out who you are and where you clean."
+    ],
+    [
+      "Does NAP consistency matter for AI search, or only for Google?",
+      "Both. No AI company publishes how it weighs listings, but AI tools read your website, your Google profile and directory pages, and when those disagree they have to guess or hedge. Matching details remove the guesswork. Our <a href=\"generative-engine-optimization-for-cleaning-companies.html\">GEO service</a> includes this clean-up for cleaning companies."
+    ],
+    [
+      "I clean from home. Do I have to show my home address?",
+      "No. Google's guidelines say service-area businesses should hide their address and list the areas they serve instead. Use the same approach on other sites where you can, and our guide to <a href=\"google-business-profile-service-area-cleaning-company.html\">Google service areas for cleaning companies</a> walks through the setup."
+    ],
+    [
+      "Do St. and Street, or Suite and #, need to match exactly?",
+      "Small formatting differences are unlikely to cause real trouble on their own. Wrong details are the problem: an old number, a former name or a city you no longer serve. Still, pick one format and use it everywhere, because it makes audits much faster."
+    ],
+    [
+      "Can I use a call tracking number on my Google Business Profile?",
+      "Be careful. Google's guidelines say the number must be under the direct control of the business and must not send people to numbers other than the business's own. Many owners keep their main number as the primary number everywhere and use tracking numbers in ads instead. Our <a href=\"track-calls-and-quote-requests-from-your-cleaning-website.html\">call tracking guide</a> covers the options."
+    ],
+    [
+      "What should I do with a duplicate Google Business Profile?",
+      "Google says there should only be one profile per business. If you find a second profile for your company, request ownership if it is not already in your account, then follow Google's help steps to report or remove the duplicate rather than leaving it to compete with your real profile."
+    ],
+    [
+      "How often should a cleaning company check its listings?",
+      "Run the full audit once, then a quick check every few months and any time you change your phone, name, website or service areas. Pair it with a monthly AI visibility test so you can see whether answers start using the right details."
+    ]
+  ],
+  "keep_reading": [
+    "trust-signals-ai-recommend-cleaner-canada.html",
+    "why-chatgpt-recommends-your-competitor-cleaning-company.html"
+  ],
+  "published": true
+}
