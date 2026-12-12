@@ -1,0 +1,72 @@
+{
+  "slug": "ai-receptionist-google-ads-cleaning-company",
+  "title": "How an AI Receptionist Gets More From Your Google Ads Budget",
+  "seo_title": "Google Ads Leads for Cleaning Companies: Use an AI Receptionist",
+  "description": "Canadian cleaning companies pay for every ad click. Here is how an AI receptionist answers those leads, tracks calls and chats, and shows which ads book jobs.",
+  "card_text": "Every Google Ads click a cleaning company pays for has to reach a person, or something that answers like one. How an AI receptionist catches paid calls, chats and lead forms, how to count them as conversions, and how to tell Google which leads became booked jobs.",
+  "category": "AI Receptionist",
+  "date": "2026-12-12",
+  "series": "ai-receptionist",
+  "topic_no": 10,
+  "cover": {
+    "src": "assets/blog/ai-receptionist-google-ads-cover.webp",
+    "alt": "Google Ads leads for a cleaning company: a caller who found the company through an ad asks about a move-out clean and the AI receptionist offers a booking"
+  },
+  "seo": {
+    "primary_keyword": "Google Ads leads cleaning company",
+    "secondary_keywords": [
+      "Google Ads for cleaning business",
+      "call tracking Google Ads cleaning company",
+      "phone call conversions Google Ads",
+      "Google Ads call assets",
+      "Google Ads lead form assets",
+      "offline conversion import booked jobs",
+      "AI receptionist for Google Ads leads",
+      "wasted ad spend cleaning company",
+      "negative keywords cleaning company"
+    ],
+    "search_intent": "Commercial and how-to: Canadian cleaning company owners who run or plan to run Google Ads want to stop paying for clicks that turn into unanswered calls or slow replies, and want to know how an AI receptionist answers ad leads, how to track calls, chats and forms as conversions, and how to feed booked jobs back to Google",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://support.google.com/google-ads/answer/6100664?hl=en",
+      "https://support.google.com/google-ads/answer/16913326",
+      "https://support.google.com/google-ads/answer/17051443?hl=en"
+    ],
+    "social_caption": "A Google Ads click only pays off if someone answers it. How an AI receptionist catches paid calls, chats and lead forms for cleaning companies, and how to tell Google which leads actually became booked cleans."
+  },
+  "faqs": [
+    [
+      "Does an AI receptionist lower my Google Ads cost per click?",
+      "No. You pay the same for each click. What changes is how many of those paid clicks reach an answer and turn into booked cleans, which lowers what each booked job costs you."
+    ],
+    [
+      "Can Google Ads track calls answered by an AI receptionist?",
+      "Yes. Google tracks calls from your ads and from your website through its forwarding numbers, whoever answers on your end. Point the forwarding numbers at the line your AI receptionist answers and the calls are counted the same way."
+    ],
+    [
+      "What call length should count as a conversion for a cleaning company?",
+      "Google's default is 60 seconds. Listen to a sample of short calls first. If real booking calls often finish faster, a lower threshold may fit, but the better long-term measure is booked jobs, not call length."
+    ],
+    [
+      "Should I run my Google Ads at night if an AI receptionist answers?",
+      "If something answers calls and chats instantly and can book or collect details, evening clicks can still turn into jobs. Run them, then compare bookings by hour after a few weeks. Our guide to <a href=\"after-hours-leads-cleaning-company.html\">after-hours leads</a> covers the trade-offs."
+    ],
+    [
+      "How fast should I reply to a Google Ads lead form?",
+      "As fast as you would answer the phone. Google recommends sending lead form leads straight to your CRM with a webhook or Zapier for quick follow-up, and an AI receptionist can text the person back within a minute or two."
+    ],
+    [
+      "Do I need a CRM to tell Google which leads became jobs?",
+      "Not a big one. You need somewhere that records each lead, where it came from and whether it booked. Many booking systems and inbox tools do this, and our <a href=\"booking-system-for-cleaning-companies.html\">booking system setup</a> includes it."
+    ],
+    [
+      "Will an AI receptionist help my Local Services Ads too?",
+      "Google says responsiveness affects Local Services Ads ranking and that missed calls can count against you, so answering every call helps there as well. See <a href=\"how-fast-should-cleaning-company-reply-to-quote-request.html\">how fast to reply to a quote request</a> for details."
+    ]
+  ],
+  "keep_reading": [
+    "missed-call-text-back-for-cleaning-companies.html",
+    "how-fast-should-cleaning-company-reply-to-quote-request.html"
+  ],
+  "published": true
+}
