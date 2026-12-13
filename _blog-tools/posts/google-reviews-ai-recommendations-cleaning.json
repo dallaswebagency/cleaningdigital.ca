@@ -1,0 +1,71 @@
+{
+  "slug": "google-reviews-ai-recommendations-cleaning",
+  "title": "How Google Reviews Shape AI Recommendations for Cleaning Companies",
+  "seo_title": "Google Reviews and AI Search: A Guide for Cleaning Companies",
+  "description": "How Google reviews feed AI search answers for cleaning companies, how to get specific reviews within Google's rules, and why replies and a steady flow matter.",
+  "card_text": "A pile of five-star \"Great job!\" reviews tells AI tools almost nothing. Here is how specific reviews, honest asking, replies and a steady flow shape what AI says about your cleaning company.",
+  "category": "AI Search",
+  "date": "2026-12-13",
+  "series": "geo",
+  "topic_no": 8,
+  "cover": {
+    "src": "assets/blog/grev-ai-cover.webp",
+    "alt": "Google reviews and AI search for cleaning companies: an AI answer that recommends a Calgary cleaner because reviewers mention pet hair and fragrance-free products"
+  },
+  "seo": {
+    "primary_keyword": "Google reviews AI search",
+    "secondary_keywords": [
+      "Google reviews AI recommendations",
+      "how to get Google reviews cleaning company",
+      "Google review policy incentives",
+      "review gating Google",
+      "reply to Google reviews",
+      "AI review summaries Google Maps",
+      "review velocity local SEO",
+      "cleaning company reviews Canada"
+    ],
+    "search_intent": "Informational and practical: Canadian cleaning company owners want to know whether and how Google reviews affect what AI tools like Gemini, ChatGPT and Google's AI features say about them, and how to get more useful reviews without breaking Google's rules",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://support.google.com/contributionpolicy/answer/7400114?hl=en",
+      "https://support.google.com/business/answer/3474122?hl=en",
+      "https://developers.google.com/maps/documentation/places/web-service/review-summaries"
+    ],
+    "social_caption": "Two hundred \"Amazing job!\" reviews tell AI tools almost nothing. Forty reviews that name the service and the neighbourhood tell them a lot. How Google reviews shape AI answers for Canadian cleaners."
+  },
+  "faqs": [
+    [
+      "Do Google reviews affect whether ChatGPT or Gemini recommends my cleaning company?",
+      "They are one of the inputs. Google's own tools draw on Business Profile data, and Google offers AI-written review summaries built only from user reviews. ChatGPT and Perplexity do not publish how they weigh reviews, but they read review sites and pages that quote them. Our <a href=\"generative-engine-optimization-for-cleaning-companies.html\">GEO service</a> looks at reviews alongside everything else AI tools read."
+    ],
+    [
+      "Is it more important to have lots of reviews or detailed ones?",
+      "You want both, but detail is the part most cleaning companies are missing. A review that names the service, the neighbourhood and something specific gives Google and AI tools facts to repeat. A one-line \"great job\" mainly adds to your count."
+    ],
+    [
+      "Can I offer a discount in exchange for a Google review?",
+      "No. Google's policy prohibits offering incentives such as payment, discounts or free services for reviews, and that includes a small discount on the next clean. Ask without a reward instead, and our guide to <a href=\"how-to-get-more-google-reviews-for-your-cleaning-company.html\">getting more Google reviews</a> has wording you can adapt."
+    ],
+    [
+      "Can I only send review requests to happy customers?",
+      "No. Google's policy says businesses must not selectively solicit positive reviews or discourage negative ones. Ask every customer the same way, and handle complaints directly when they come in."
+    ],
+    [
+      "Should I tell customers what to write in their review?",
+      "Do not hand them a script or ask for keywords. It is fine to ask an open question, like what was cleaned and what stood out, so they remember the details. Honest, specific reviews are more useful to customers and to AI tools anyway."
+    ],
+    [
+      "Does replying to Google reviews help with AI search?",
+      "Nobody outside Google can say exactly how replies are weighed. Google does say replies show customers you value their feedback, and a reply is public text that people and AI tools can read. Keep replies short, polite and free of personal details."
+    ],
+    [
+      "What about reviews on HomeStars, Yelp or Facebook?",
+      "They matter too, because AI tools such as ChatGPT and Perplexity read many sources, not just Google. Keep Google as your main focus, then make sure your other profiles are claimed and accurate, as covered in our post on <a href=\"trust-signals-ai-recommend-cleaner-canada.html\">trust signals AI checks</a>."
+    ]
+  ],
+  "keep_reading": [
+    "trust-signals-ai-recommend-cleaner-canada.html",
+    "nap-consistency-cleaning-company-ai-search.html"
+  ],
+  "published": true
+}
