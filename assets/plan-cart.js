@@ -2,7 +2,7 @@
 (function(){
   /* MAILER: Google Apps Script web app URL (see _email/README.md). Runs as nakul@cleanningdigital.com, deployed Dec 4 2026. */
   var MAILER='https://script.google.com/macros/s/AKfycbyb5kPnoFctjt7vnlnfkiqhSF4Z7bEmY3hO4IGvKztkG7nRdYSHAt45zwbaLgfIcm1vxQ/exec';
-  var FORM_TO='https://formsubmit.co/ajax/karen@cleaningdigital.ca', FORM_CC='nakul@dallaswebagency.us', THANKS='thank-you.html';
+  var FORM_TO='https://formsubmit.co/ajax/karen@cleaningdigital.ca', FORM_CC='nakul@dallaswebagency.us', THANKS='thank-you';
   var KEY='cdPlan';
   /* g: group (only one item per group), once: one-time price, mo: monthly price, q: quantity allowed, por: price on request */
   var C={

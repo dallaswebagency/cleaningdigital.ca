@@ -185,13 +185,13 @@ document.querySelectorAll('[data-mq-toggle]').forEach(function(b){
   function ev(n,p){try{if(window.gtag)window.gtag('event',n,p||{})}catch(e){}}
   var eb=(document.querySelector('.page-hero .eyebrow')||{}).textContent||'';
   var topic=/receptionist|chat|call/i.test(eb)?'ai':/ads|ppc/i.test(eb)?'ads':/ai search|geo|chatgpt/i.test(eb)?'aisearch':'web';
-  var BOOK='book-a-call.html', TEL='tel:+15878125606', TELT='+1 (587) 812-5606', MAIL='mailto:karen@cleaningdigital.ca';
+  var BOOK='book-a-call', TEL='tel:+15878125606', TELT='+1 (587) 812-5606', MAIL='mailto:karen@cleaningdigital.ca';
   var faces='<span class="bc-faces" aria-hidden="true"><img src="assets/karen-fennell-co-founder-cleaning-company-marketing-calgary.webp" alt="" width="44" height="44" loading="lazy"><img src="assets/nakul-chandra.webp" alt="" width="44" height="44" loading="lazy"></span>';
   var mid={
-    ai:['Want every call, text and chat answered?','We set up AI receptionists, missed call text-back and one shared inbox for cleaning companies, using your real services and service areas.','ai-receptionist-for-cleaning-companies.html','See the AI receptionist'],
-    ads:['Getting clicks but not enough bookings?','We run Google Ads for cleaning companies across Canada and fix the website and follow-up that turn clicks into jobs.','google-ads-for-cleaning-companies.html','See Google Ads for cleaners'],
-    aisearch:['Want your company recommended by AI search?','We help cleaning companies show up on Google, in AI Overviews and in tools like ChatGPT with clear, trustworthy information.','generative-engine-optimization-for-cleaning-companies.html','See our AI search services'],
-    web:['Want more cleaning jobs from Google?','We build websites, local SEO and Google Business Profiles for cleaning companies across Canada, so more searches turn into quote requests.','services.html','See our services']
+    ai:['Want every call, text and chat answered?','We set up AI receptionists, missed call text-back and one shared inbox for cleaning companies, using your real services and service areas.','ai-receptionist-for-cleaning-companies','See the AI receptionist'],
+    ads:['Getting clicks but not enough bookings?','We run Google Ads for cleaning companies across Canada and fix the website and follow-up that turn clicks into jobs.','google-ads-for-cleaning-companies','See Google Ads for cleaners'],
+    aisearch:['Want your company recommended by AI search?','We help cleaning companies show up on Google, in AI Overviews and in tools like ChatGPT with clear, trustworthy information.','generative-engine-optimization-for-cleaning-companies','See our AI search services'],
+    web:['Want more cleaning jobs from Google?','We build websites, local SEO and Google Business Profiles for cleaning companies across Canada, so more searches turn into quote requests.','services','See our services']
   }[topic];
   var ctas=[
     '<aside class="bl-ctab bc-1" data-bcta="1">'+faces+'<div class="bc-txt"><b>Not sure what to fix first?</b><span>Book a free call with Karen or Nakul. We will look at your website, Google profile and how you handle new enquiries, and tell you what we would change first.</span></div><div class="bc-btns"><a class="btn btn-primary btn-pill" href="'+BOOK+'">Book a free call</a></div></aside>',

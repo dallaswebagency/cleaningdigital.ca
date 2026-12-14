@@ -18,7 +18,7 @@
       if(!j||!j.ok) throw new Error((j&&j.error)||'send failed');
       try{sessionStorage.setItem('cdContactSent',JSON.stringify({name:payload.name,service:payload.service}))}catch(x){}
       ev('contact_form_submit',{service:payload.service||'none'});
-      location.href='thank-you.html?from=contact';
+      location.href='thank-you?from=contact';
     }).catch(function(){
       btn.disabled=false; btn.textContent='Send message';
       var body=encodeURIComponent('Name: '+payload.name+'\nPhone: '+payload.phone+'\nWebsite: '+payload.website+'\nInterested in: '+payload.service+'\n\n'+payload.message);

@@ -130,7 +130,7 @@ def build(slug):
         assert os.path.exists(fn), 'keep_reading target not live: ' + fn
     assert os.path.exists(m['cover']['src']), 'cover missing'
     assert '—' not in body + json.dumps(m), 'em dash found: use commas or full stops'
-    url = SITE + slug + '.html'
+    url = SITE + slug
     title, desc = m['title'], m['description']
     seo_title = m.get('seo_title') or title
     te, de = ea(seo_title), ea(desc)
@@ -158,17 +158,17 @@ def build(slug):
     head = re.sub(r'<meta property="og:image" content="[^"]*">', f'<meta property="og:image" content="{og}">', head)
     head = re.sub(r'<meta name="twitter:image" content="[^"]*">', f'<meta name="twitter:image" content="{og}">', head)
     head = re.sub(r'<meta property="og:type" content="[^"]*">', '<meta property="og:type" content="article">', head)
-    head = head.replace(old_slug + '.html', slug + '.html')
+    head = re.sub(re.escape(old_slug) + r'(?:\.html)?(?=["#<\s])', slug, head)
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in m['faqs']]}
     art_ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": title, "description": desc,
               "image": SITE + m['cover']['src'], "mainEntityOfPage": {"@type": "WebPage", "@id": url},
               "datePublished": m['date'], "dateModified": m['date'], "inLanguage": "en-CA",
               "articleSection": m['category'], "wordCount": words,
-              "author": {"@id": SITE + "about.html#nakul-chandra"}, "publisher": {"@id": SITE + "#organization"}}
+              "author": {"@id": SITE + "about#nakul-chandra"}, "publisher": {"@id": SITE + "#organization"}}
     bc_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE},
-        {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "blog.html"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "blog"},
         {"@type": "ListItem", "position": 3, "name": title, "item": url}]}
     lds = list(re.finditer(r'<script type="application/ld\+json">.*?</script>\s*', head, re.S))
     head = head[:lds[0].start()] + ld(art_ld) + ld(faq_ld) + ld(bc_ld) + '\n' + head[lds[-1].end():]
@@ -176,7 +176,7 @@ def build(slug):
         head = head.replace('</style>', SERIES_CSS + '</style>', 1)
 
     # hero
-    rest = re.sub(r'(<div class="crumbs"><a href="(?:index\.html|/)">Home</a> / <a href="blog.html">Blog</a> / )[^<]*(</div>)',
+    rest = re.sub(r'(<div class="crumbs"><a href="(?:index\.html|/)">Home</a> / <a href="blog(?:\.html)?">Blog</a> / )[^<]*(</div>)',
                   lambda x: x.group(1) + et(m['category']) + x.group(2), rest, count=1)
     rest = re.sub(r'<span class="eyebrow">[^<]*</span><h1 style="max-width:24ch">.*?</h1>',
                   lambda x: f'<span class="eyebrow">{et(m["category"])}</span><h1 style="max-width:24ch">{et(title)}</h1>', rest, count=1, flags=re.S)
@@ -198,7 +198,7 @@ def build(slug):
     rest = re.sub(r'(<div class="post-more"><h2>Keep reading</h2>)<div class="grid g2">.*?</a></div>',
                   lambda x: x.group(1) + kr, rest, count=1, flags=re.S)
     out = head + rest
-    assert old_slug not in out.replace('how-to-list-your-cleaning-business-in-chatgpt.html"', '') or slug == old_slug, 'shell leftovers'
+    assert old_slug not in out.replace(old_slug + '.html"', '').replace(old_slug + '"', '') or slug == old_slug, 'shell leftovers'
     wr(slug + '.html', out)
 
     # mark published, then refresh series blocks everywhere
@@ -208,7 +208,7 @@ def build(slug):
 
     # blog.html card
     b = rd('blog.html')
-    b = re.sub(r'<a class="post rv d\d" href="' + re.escape(slug) + r'\.html">.*?</a>', '', b, flags=re.S)
+    b = re.sub(r'<a class="post rv d\d" href="' + re.escape(slug) + r'(?:\.html)?">.*?</a>', '', b, flags=re.S)
     cardhtml = (f'<a class="post rv d0" href="{slug}.html"><div class="cover"><img src="{cov["src"]}" alt="{ea(cov["alt"])}" '
                 f'title="{ea(cov["alt"])}" loading="lazy" width="640" height="360"></div><div class="body"><span class="tag">{et(m["category"])}</span>'
                 f'<h3>{et(title)}</h3><p>{et(m["card_text"])}</p><div class="meta">{date_n} &middot; {mins} min read</div></div></a>')
@@ -220,7 +220,7 @@ def build(slug):
     sm = rd('sitemap.xml')
     sm = re.sub(r'<url><loc>' + re.escape(url) + r'</loc>.*?</url>\n?', '', sm)
     sm = sm.replace('</urlset>', f'<url><loc>{url}</loc><lastmod>{m["date"]}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>\n</urlset>')
-    sm = re.sub(r'(<loc>' + re.escape(SITE + 'blog.html') + r'</loc><lastmod>)[^<]*', r'\g<1>' + m['date'], sm)
+    sm = re.sub(r'(<loc>' + re.escape(SITE + 'blog') + r'(?:\.html)?</loc><lastmod>)[^<]*', r'\g<1>' + m['date'], sm)
     wr('sitemap.xml', sm)
 
     # llms.txt
@@ -231,6 +231,8 @@ def build(slug):
             t = t.rstrip('\n') + '\n\n## Blog\n'
         t = t.replace('## Blog\n', '## Blog\n' + line + '\n', 1)
         wr('llms.txt', t)
+    import clean_urls
+    clean_urls.run()
     print('built', slug, words, 'words', mins, 'min')
 
 
