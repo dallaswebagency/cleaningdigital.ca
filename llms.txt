@@ -48,6 +48,7 @@
 - [Cleaning company marketing in Winnipeg](https://cleaningdigital.ca/cleaning-company-marketing-winnipeg.html)
 
 ## Blog
+- [Should Your Cleaning Website Allow GPTBot, OAI-SearchBot and PerplexityBot?](https://cleaningdigital.ca/robots-txt-ai-crawlers-cleaning-website.html)
 - [How Google Reviews Shape AI Recommendations for Cleaning Companies](https://cleaningdigital.ca/google-reviews-ai-recommendations-cleaning.html)
 - [How an AI Receptionist Gets More From Your Google Ads Budget](https://cleaningdigital.ca/ai-receptionist-google-ads-cleaning-company.html)
 - [Name, Address and Phone: Why Matching Details Matter for AI Search](https://cleaningdigital.ca/nap-consistency-cleaning-company-ai-search.html)

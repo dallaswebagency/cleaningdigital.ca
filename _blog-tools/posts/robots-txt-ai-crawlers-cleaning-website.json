@@ -1,0 +1,72 @@
+{
+  "slug": "robots-txt-ai-crawlers-cleaning-website",
+  "title": "Should Your Cleaning Website Allow GPTBot, OAI-SearchBot and PerplexityBot?",
+  "seo_title": "Allow AI Crawlers in robots.txt? A Guide for Cleaning Websites",
+  "description": "Which AI crawlers a cleaning website should allow in robots.txt, what blocking GPTBot, OAI-SearchBot or PerplexityBot does, and where hidden blocks live.",
+  "card_text": "One copied \"block AI bots\" list can quietly keep your cleaning company out of ChatGPT and Perplexity. Here is which crawlers train models, which power search answers, and how to check your site in fifteen minutes.",
+  "category": "AI Search",
+  "date": "2026-12-14",
+  "series": "geo",
+  "topic_no": 9,
+  "cover": {
+    "src": "assets/blog/aibots-cover.webp",
+    "alt": "AI crawlers and robots.txt for cleaning company websites: a robots.txt file that allows OAI-SearchBot and PerplexityBot and blocks GPTBot, with search and training crawlers labelled"
+  },
+  "seo": {
+    "primary_keyword": "allow AI crawlers robots.txt",
+    "secondary_keywords": [
+      "GPTBot robots.txt",
+      "OAI-SearchBot",
+      "PerplexityBot",
+      "should I block AI crawlers",
+      "Google-Extended",
+      "ChatGPT-User robots.txt",
+      "Cloudflare block AI bots",
+      "robots.txt for small business website",
+      "AI search visibility cleaning company"
+    ],
+    "search_intent": "Informational and practical: Canadian cleaning company owners want to know whether to allow or block AI crawlers such as GPTBot, OAI-SearchBot and PerplexityBot, what each one does, and how to check whether their website is blocking AI search tools",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://developers.openai.com/api/docs/bots",
+      "https://docs.perplexity.ai/docs/resources/perplexity-crawlers.md",
+      "https://developers.google.com/crawling/docs/google-extended"
+    ],
+    "social_caption": "Blocking GPTBot and blocking OAI-SearchBot are two very different decisions. One is about AI training, the other decides whether ChatGPT can show your cleaning company at all. A plain-English guide to AI crawlers and robots.txt."
+  },
+  "faqs": [
+    [
+      "Will blocking GPTBot remove my cleaning company from ChatGPT?",
+      "Not from ChatGPT search on its own. OpenAI says GPTBot is for training and is controlled separately from OAI-SearchBot, which is the crawler that shows sites in ChatGPT search answers. Blocking OAI-SearchBot is the setting that can keep you out of those answers."
+    ],
+    [
+      "Should a small cleaning company block AI crawlers?",
+      "For most cleaning companies, no. Your website exists to be found and quoted, so allow the search crawlers at minimum. Blocking training crawlers like GPTBot is a personal choice and does not remove you from ChatGPT search. Our <a href=\"generative-engine-optimization-for-cleaning-companies.html\">GEO service</a> includes a crawler access check."
+    ],
+    [
+      "Does blocking Google-Extended hurt my Google rankings?",
+      "Google says Google-Extended does not affect inclusion in Google Search and is not a ranking signal. It controls Gemini model training and grounding in Google's AI products outside Search, so blocking it may limit how the Gemini app uses your pages."
+    ],
+    [
+      "How do I see my website's robots.txt?",
+      "Type your domain followed by /robots.txt into a browser, for example yourcompany.ca/robots.txt. If nothing loads, crawlers treat the whole site as allowed."
+    ],
+    [
+      "My robots.txt allows everything. Can AI crawlers still be blocked?",
+      "Yes. Firewalls, CDN bot settings such as Cloudflare's AI crawler controls, hosting security features and WordPress security plugins can block or challenge crawlers before they reach your pages. Ask your web host or the person who runs your <a href=\"website-support-for-cleaning-companies.html\">website support</a> to check."
+    ],
+    [
+      "How long after I unblock a crawler will things change?",
+      "OpenAI says its systems take about 24 hours to adjust to robots.txt changes for OAI-SearchBot, and Perplexity says up to 24 hours. Pages still need to be recrawled, so give it a few days, then run a fresh AI visibility test."
+    ],
+    [
+      "Does robots.txt stop AI from copying my website?",
+      "No. It is a public request that reputable crawlers follow, not a lock. OpenAI and Perplexity also say their user-requested fetchers may not follow robots.txt, because a person asked for that page."
+    ]
+  ],
+  "keep_reading": [
+    "why-chatgpt-recommends-your-competitor-cleaning-company.html",
+    "google-ai-overviews-cleaning-company.html"
+  ],
+  "published": true
+}

@@ -1,0 +1,121 @@
+<p class="bl-lead">Two short lines in a text file can keep a cleaning company out of ChatGPT search for months: <code>User-agent: OAI-SearchBot</code> and <code>Disallow: /</code>. Nobody types them on purpose to hurt the business. Usually a web person reads a headline about AI companies scraping websites, copies a "block all AI bots" list from a forum, and moves on. Or a security setting at the hosting company starts turning away anything that looks like a bot. The owner never hears about it. They just notice, a season later, that the AI tools their customers use never seem to mention them.</p>
+<p>This post explains the difference between AI crawlers that train models and AI crawlers that power search answers, what actually happens when you block each one, where blocks hide outside robots.txt, and how to check your own site in about fifteen minutes. It is written for cleaning company owners, not developers, so you can talk to whoever runs your website with confidence.</p>
+
+<div class="tldr"><p><strong>The short answer:</strong> for most Canadian cleaning companies, yes, allow the AI search crawlers. Blocking them mostly hides you from customers and protects very little.</p>
+<ul>
+<li><strong>OAI-SearchBot and PerplexityBot</strong> power search answers in ChatGPT and Perplexity. Block them and you can drop out of those answers.</li>
+<li><strong>GPTBot</strong> collects content for training OpenAI's models. Blocking it does not remove you from ChatGPT search, so it is a separate choice.</li>
+<li><strong>Google-Extended</strong> is about Gemini training and grounding outside Search. Google says it does not affect your Google Search ranking.</li>
+<li><strong>Blocks hide in other places too:</strong> firewalls, CDN bot settings and security plugins can stop crawlers even when robots.txt says "allow".</li>
+<li><strong>Check twice a year:</strong> open yourdomain.ca/robots.txt, look for AI crawler names, and ask your host about bot blocking.</li>
+</ul></div>
+
+<h2>What is robots.txt, in plain words?</h2>
+<p>robots.txt is a small public text file that sits at the root of your website, for example yourcompany.ca/robots.txt. It tells crawlers, the automated programs that read websites, which parts of the site they may visit. Each block starts with a <code>User-agent</code> line naming a crawler, followed by <code>Allow</code> or <code>Disallow</code> lines.</p>
+<p>Two things are worth knowing before you change anything:</p>
+<ul>
+<li><strong>It is a request, not a lock.</strong> Reputable crawlers follow it. It does not stop anyone determined to copy your pages, and it is not a security tool.</li>
+<li><strong>It works by name.</strong> A rule for <code>GPTBot</code> only applies to GPTBot. A rule for <code>User-agent: *</code> applies to every crawler that does not have its own block, which is why one careless line can block Google, Bing and every AI tool at once.</li>
+</ul>
+<p>Most cleaning websites built on Wix, Squarespace, Shopify or WordPress have a robots.txt you never touched. That is usually fine. The problems start when someone edits it, or when a plugin or host edits it for you.</p>
+
+<h2>Which AI crawlers train models and which power search answers?</h2>
+<p>This is the part most "block AI" advice skips. AI companies now run separate crawlers for separate jobs, and the jobs matter far more than the company name.</p>
+<figure class="post-fig bk-ill"><img alt="Table infographic: AI crawlers GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Perplexity-User and Google-Extended, what each one does and what happens if a cleaning company website blocks it" title="AI crawlers explained for cleaning company websites" src="assets/blog/aibots-crawler-table.webp" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Summarized from OpenAI, Perplexity and Google documentation. Check the source pages before changing your file.</figcaption></figure>
+
+<h3>OpenAI: GPTBot, OAI-SearchBot and ChatGPT-User</h3>
+<p>OpenAI's <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">crawler documentation</a> lists separate user agents with separate controls:</p>
+<ul>
+<li><strong>OAI-SearchBot</strong> is used to show websites in ChatGPT's search features. OpenAI says sites that opt out of it will not be shown in ChatGPT search answers, though they can still appear as navigational links. It also says changes can take about 24 hours to take effect.</li>
+<li><strong>GPTBot</strong> crawls content that may be used to train OpenAI's generative AI models. Disallowing it tells OpenAI your content should not be used for training. It is independent of OAI-SearchBot.</li>
+<li><strong>ChatGPT-User</strong> visits a page when a person asks ChatGPT to do something that needs it. OpenAI says robots.txt rules may not apply to these user-initiated visits, and that ChatGPT-User is not used to decide what appears in search.</li>
+</ul>
+<p>We touched on these in <a href="why-chatgpt-recommends-your-competitor-cleaning-company.html">why ChatGPT recommends your competitor instead of you</a>. The key point for this post: blocking GPTBot and blocking OAI-SearchBot are two very different decisions.</p>
+
+<h3>Perplexity: PerplexityBot and Perplexity-User</h3>
+<p>Perplexity's <a href="https://docs.perplexity.ai/docs/resources/perplexity-crawlers.md" target="_blank" rel="noopener">crawler documentation</a> describes two:</p>
+<ul>
+<li><strong>PerplexityBot</strong> is designed to surface and link websites in Perplexity's search results. Perplexity says it is not used to crawl content for AI foundation models.</li>
+<li><strong>Perplexity-User</strong> fetches a page when a user's question needs it. Perplexity says that because a user requested the fetch, it generally ignores robots.txt.</li>
+</ul>
+<p>Perplexity says changes can take up to 24 hours to show in its systems. Its documentation also notes that if you use a web application firewall, you may need to explicitly allow its bots. Hold on to that point for the firewall section below.</p>
+
+<h3>Google: Googlebot and Google-Extended</h3>
+<p>Google handles this differently. There is no separate Google AI crawler for Search. Googlebot crawls for Google Search, and Search includes AI Overviews and AI Mode, so blocking Googlebot removes you from all of it. Please do not do that.</p>
+<p><a href="https://developers.google.com/crawling/docs/google-extended" target="_blank" rel="noopener">Google-Extended</a> is a robots.txt token, not a crawler. Google says it lets publishers control whether crawled content is used to train future Gemini models and for grounding in Google's AI products outside of Search. Google also says plainly that Google-Extended does not affect a site's inclusion in Google Search and is not a ranking signal. AI Overviews and AI Mode have their own control in Search Console, which we covered in our post on <a href="google-ai-overviews-cleaning-company.html">Google AI Overviews and AI Mode for cleaning companies</a>.</p>
+<div class="bl-note"><p><strong>Microsoft Copilot and others:</strong> Copilot's web answers draw on Bing search, which uses Bingbot. Anthropic, Apple and other AI companies publish their own crawler names too. The same rule applies to all of them: find out whether a crawler is for training or for search before you block it.</p></div>
+
+<h2>Should a cleaning company block GPTBot, OAI-SearchBot or PerplexityBot?</h2>
+<p>Think about what you actually sell. A news site or a book publisher earns money from the words on its pages, so it has good reasons to worry about AI training. A cleaning company earns money from cleaning homes and offices in Calgary, Edmonton or Halifax. Your service pages exist so people can find you, trust you and book you. Being read, quoted and recommended is the whole point.</p>
+<figure class="post-fig bk-ill"><img alt="Comparison infographic: three robots.txt choices for a cleaning company website, allow all AI crawlers, allow search crawlers but block training crawlers, or block all AI crawlers, with what each means for ChatGPT, Perplexity and Google" title="Three AI crawler choices for a cleaning company website" src="assets/blog/aibots-three-choices.webp" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Most cleaning companies are best served by the first or second option.</figcaption></figure>
+<p>That leaves three sensible positions:</p>
+<div class="bl-three">
+<div class="bl-card"><p class="bl-card-h"><strong>Allow everything</strong></p><p>The simplest choice, and our default for most cleaning companies. Search crawlers can show you, training crawlers can learn your company name and services. Nothing on a cleaning service page is a trade secret.</p></div>
+<div class="bl-card"><p class="bl-card-h"><strong>Allow search, block training</strong></p><p>Allow OAI-SearchBot and PerplexityBot, block GPTBot, and optionally block Google-Extended. Your pages can still be shown in ChatGPT and Perplexity answers. A fair choice if you feel strongly about training.</p></div>
+<div class="bl-card"><p class="bl-card-h"><strong>Block all AI crawlers</strong></p><p>Rarely makes sense for a local service business. You give up a growing way customers find cleaners and gain very little, since user-requested fetchers may still visit.</p></div>
+</div>
+<p>One caution about blocking Google-Extended: because it also covers grounding in Google's AI products outside Search, such as the Gemini app, blocking it may reduce how Gemini can use your pages when answering. Google Search itself is not affected. If you are unsure, leave it allowed.</p>
+<p>Here is what an "allow search, block training" robots.txt can look like. Your web person can adapt it:</p>
+<p class="prompt">User-agent: *<br>Allow: /<br><br>User-agent: GPTBot<br>Disallow: /<br><br>User-agent: OAI-SearchBot<br>Allow: /<br><br>User-agent: PerplexityBot<br>Allow: /<br><br>Sitemap: https://yourcompany.ca/sitemap.xml</p>
+<p>If you choose "allow everything", you do not need AI-specific lines at all. A plain <code>User-agent: *</code> with <code>Allow: /</code> and your sitemap is enough. Some sites list AI crawlers by name with <code>Allow</code> anyway, which does no harm and makes the intent obvious to the next person who edits the file.</p>
+
+<h2>Where else can AI crawlers get blocked?</h2>
+<p>This is the trap. Your robots.txt can say "welcome, everyone" while something in front of your website quietly turns crawlers away. Common places:</p>
+<div class="bl-tips">
+<div class="bl-tip"><p><strong>CDN and firewall bot settings</strong></p><p>Cloudflare announced in July 2025 that it would block AI crawlers by default for the sites it protects, with settings to allow them. Look for AI crawler or bot settings in your dashboard.</p></div>
+<div class="bl-tip"><p><strong>Hosting security features</strong></p><p>Some hosts add bot protection at the server level. Ask support whether known AI search crawlers are blocked or challenged.</p></div>
+<div class="bl-tip"><p><strong>WordPress security plugins</strong></p><p>Bot blocking, rate limits and "block bad bots" lists can catch AI crawlers. Check the plugin's blocked traffic log.</p></div>
+<div class="bl-tip"><p><strong>SEO plugins that write robots.txt</strong></p><p>Some plugins generate the file for you and offer AI blocking toggles. A box ticked years ago can still be in force.</p></div>
+<div class="bl-tip"><p><strong>Copied "block AI" lists</strong></p><p>Lists from forums often lump OAI-SearchBot and PerplexityBot in with training bots. Read every name before you paste.</p></div>
+<div class="bl-tip"><p><strong>Staging settings left on</strong></p><p>A site rebuilt on a test address may have had "discourage search engines" switched on and never switched off at launch.</p></div>
+</div>
+<p>A firewall block is harder to spot than a robots.txt line because you cannot see it by visiting your own site. You load the page fine. The crawler gets an error or a challenge page. That is why the check below includes a question for your host.</p>
+
+<h2>How do you check your own website in fifteen minutes?</h2>
+<figure class="post-fig bk-ill"><img alt="Step-by-step infographic: how a cleaning company checks for AI crawler blocks, open robots.txt, look for AI crawler names, check the catch-all rule, check firewall and plugin settings, then retest after 24 hours" title="A 15-minute AI crawler check for cleaning company websites" src="assets/blog/aibots-check-steps.webp" width="1600" height="900" loading="lazy" decoding="async"><figcaption>You do not need to be technical for the first three steps.</figcaption></figure>
+
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">1</span><h3>Open your robots.txt</h3></div>
+<p>Type your domain followed by /robots.txt into your browser, for example yourcompany.ca/robots.txt. Screenshot what you see. If the page is empty or missing, crawlers treat everything as allowed, which is fine.</p></div>
+
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">2</span><h3>Look for AI crawler names</h3></div>
+<p>Search the page for OAI-SearchBot, PerplexityBot, GPTBot, ChatGPT-User and Google-Extended. Under each name, check whether the next line says <code>Disallow: /</code>. A disallow under OAI-SearchBot or PerplexityBot is the one to fix first.</p></div>
+
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">3</span><h3>Check the catch-all rule</h3></div>
+<p>Find <code>User-agent: *</code>. If the line under it says <code>Disallow: /</code>, your whole site is asking every crawler without its own block to stay away, Google and Bing included. If you are on Google Search Console, its robots.txt report shows the file Google last fetched and any errors.</p></div>
+
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">4</span><h3>Ask about firewalls and plugins</h3></div>
+<p>Send your web person or host one message: "Do any firewall, CDN or plugin settings block or challenge OAI-SearchBot, PerplexityBot, Bingbot or Googlebot?" If you are on Cloudflare, check the AI crawler settings yourself.</p></div>
+
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">5</span><h3>Fix, wait, then retest</h3></div>
+<p>After any change, give it a couple of days. OpenAI and Perplexity both say changes can take up to about 24 hours on their side, and pages still need to be recrawled. Then run our <a href="check-if-ai-recommends-your-cleaning-company.html">15-minute AI visibility test</a> to see whether answers start to include you.</p></div>
+
+
+<h2>What mistakes do cleaning companies make with AI crawlers?</h2>
+<ul>
+<li><strong>Blocking "AI" as one thing.</strong> Training and search are separate. Blocking GPTBot is a values choice. Blocking OAI-SearchBot is a visibility choice, and it usually costs you.</li>
+<li><strong>Assuming robots.txt is the whole story.</strong> A firewall block does the same damage and is invisible from your browser.</li>
+<li><strong>Blocking Googlebot to avoid AI Overviews.</strong> That removes you from Google Search completely. Use the Search Console controls if you want to limit AI features.</li>
+<li><strong>Expecting robots.txt to stop copying.</strong> It is a polite request. If a competitor copies your service page word for word, that is a different problem with different fixes.</li>
+<li><strong>Fixing access and stopping there.</strong> Being crawlable gets you in the door. AI tools still need clear service pages, matching details and good reviews before they recommend you. Our <a href="geo-vs-seo-for-cleaning-companies.html">GEO vs SEO guide</a> shows how the pieces fit.</li>
+</ul>
+
+<h2>What does this look like for a Canadian cleaning company?</h2>
+<figure class="post-fig bk-ill"><img alt="Chat infographic: a Calgary cleaning company owner asks her web developer whether the site blocks AI search crawlers, and the developer finds a Cloudflare AI crawler block and a copied robots.txt list" title="Finding a hidden AI crawler block on a Calgary cleaning website" src="assets/blog/aibots-owner-chat.webp" width="1600" height="900" loading="lazy" decoding="async"><figcaption>An invented conversation. Your own settings will look different.</figcaption></figure>
+<div class="bl-example"><span class="bl-ex-tag">Example</span>
+<p>Bowfort Bright Cleaning (an invented company) does residential and small office cleaning in west Calgary. During a website refresh, their developer pasted a "block AI bots" list into robots.txt. It included GPTBot, which the owner was fine with, and also OAI-SearchBot and PerplexityBot, which she had never heard of. The site also sat behind Cloudflare, where AI crawlers were set to blocked.</p>
+<p>When she ran a monthly AI visibility check, ChatGPT and Perplexity mentioned other cleaners in her area but never her company, even when she asked about Bowfort Bright by name. Her Google results were fine, which made it confusing.</p>
+<p>The fix took one afternoon. The developer removed OAI-SearchBot and PerplexityBot from the block list, kept GPTBot blocked because the owner preferred that, and switched the Cloudflare AI crawler setting to allow those two search crawlers. Then they waited a few days and reran the test. Nobody can promise what an AI tool will say on a given day, and unblocking alone did not make her the top answer. But her company could now be found, and the rest of her GEO work had a chance to count.</p></div>
+<p>The same check applies anywhere in Canada. A janitorial company in Ottawa on a managed WordPress host should ask about server-level bot protection. A carpet cleaner in Vancouver whose site was built on a template should confirm nobody ticked an AI blocking box in an SEO plugin. If you would rather not dig through settings yourself, our <a href="website-support-for-cleaning-companies.html">website support service</a> can check robots.txt, firewall and plugin settings as part of regular care.</p>
+
+<!--SERIES-->
+
+<!--FAQ-->
+
+<div class="bl-final"><h2>Final thoughts</h2>
+<p>For a cleaning company, robots.txt is not about protecting secrets. It is about making sure the tools your customers use can actually read your website. Allow the search crawlers, make a calm, informed choice about training crawlers, and check that nothing in front of your site is quietly blocking them.</p>
+<p>This week, open yourdomain.ca/robots.txt and send your web person the one-line firewall question. If everything is open, good, move on to the parts of GEO that build trust, starting with <a href="how-to-list-your-cleaning-business-in-chatgpt.html">how to get listed in ChatGPT</a>. If something is blocked, fix it first, because nothing else you do for AI search will count until it is.</p></div>
+
+<div class="ai-cta bl-cta"><h2>Not sure whether AI tools can read your cleaning website?</h2>
+<p>CleaningDigital checks robots.txt, firewall and plugin settings, then tests what ChatGPT, Gemini, Perplexity and Copilot say about your company, for cleaning businesses across Canada.</p>
+<p>Book a free call and we will look at your site's AI crawler access with you.</p>
+<div class="row"><a class="btn btn-primary btn-pill" href="book-a-call.html">Book a free call</a><a class="btn btn-ghost" href="generative-engine-optimization-for-cleaning-companies.html">See the GEO service</a></div></div>
