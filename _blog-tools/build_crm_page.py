@@ -182,6 +182,162 @@ final_cta = old_main[old_main.rfind('<section>'):]
 cta_btns = (f'<a class="btn btn-primary rv btn-pill" style="margin-top:16px" href="book-a-call">Book a discovery call</a>'
             f'<a class="btn btn-ghost btn-pill" style="margin-top:16px" href="{PHONE_HREF}">Call or text: {PHONE}</a>')
 
+
+CSS = """<style id="crm-page">
+.crm-stats{background:var(--navy);color:#fff;padding:30px 0}
+.crm-stats .container{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.crm-stat{border-left:2px solid rgba(255,255,255,.18);padding-left:18px}
+.crm-stat b{display:block;font-family:var(--head);font-size:clamp(1.9rem,3.4vw,2.6rem);line-height:1.05;color:#fff}
+.crm-stat span{display:block;margin-top:6px;color:#E9CDD3;font-size:.95rem}
+.crm-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.crm-group{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:20px;box-shadow:0 20px 40px -32px rgba(31,20,22,.35)}
+.crm-group-h{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.crm-num{flex:none;width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;font:700 1rem var(--head);display:grid;place-items:center}
+.crm-group-h b{font-family:var(--head);font-size:1.15rem;color:var(--ink);line-height:1.25}
+.crm-group-h small{display:block;font:500 .85rem var(--body);color:#7a6a6d}
+.crm-item{display:flex;gap:14px;align-items:flex-start}
+.crm-ic{flex:none;width:42px;height:42px;border-radius:12px;background:var(--tint);color:var(--accent);display:grid;place-items:center}
+.crm-item h3{font-size:1.02rem;margin:0 0 4px;line-height:1.3}
+.crm-item p{font-size:.94rem;line-height:1.55;color:#5c5254;margin:0}
+.crm-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.crm-pills span{font-size:.78rem;line-height:1.2;background:var(--tint);color:var(--accent-dk);border-radius:99px;padding:5px 10px}
+.crm-cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:36px}
+.crm-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:18px;position:relative}
+.crm-steps:before{content:"";position:absolute;top:29px;left:8%;right:8%;height:2px;background:repeating-linear-gradient(90deg,var(--accent) 0 8px,transparent 8px 15px);opacity:.55}
+.crm-step{position:relative;text-align:center}
+.crm-dot{position:relative;z-index:1;width:58px;height:58px;margin:0 auto 14px;border-radius:50%;background:#fff;border:2px solid var(--accent);color:var(--accent);display:grid;place-items:center}
+.crm-step:last-child .crm-dot{background:var(--accent);color:#fff}
+.crm-step small{display:block;font:700 .72rem var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.crm-step h3{font-size:1.05rem;margin:0 0 6px}
+.crm-step p{font-size:.92rem;line-height:1.5;color:#5c5254;margin:0}
+.crm-tabs{display:grid;grid-template-columns:290px 1fr;gap:28px;align-items:start}
+.crm-tablist{display:flex;flex-direction:column;gap:10px}
+.crm-tab{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fff;font:600 .98rem var(--head);color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.crm-tab:hover{border-color:var(--accent)}
+.crm-tab .crm-ic{width:36px;height:36px;border-radius:10px}
+.crm-tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.crm-tab[aria-selected="true"] .crm-ic{background:rgba(255,255,255,.18);color:#fff}
+.crm-panel{display:none;background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px;grid-template-columns:1fr 1fr;gap:32px;box-shadow:0 24px 48px -36px rgba(31,20,22,.4)}
+.crm-panel.on{display:grid}
+html.no-js .crm-panel{display:grid;margin-bottom:18px}
+.crm-panel h3{font-size:1.35rem;margin:0 0 10px}
+.crm-panel .crm-lead{font-weight:600;color:var(--ink);margin:0 0 12px}
+.crm-panel p{color:#5c5254;line-height:1.6}
+.crm-panel .btn{margin-top:18px}
+.crm-flow-h{font:700 .75rem var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+.crm-flow{list-style:none;margin:0 0 0 9px;padding:0;border-left:2px solid #F0DCE0}
+.crm-flow li{position:relative;padding:0 0 18px 24px}
+.crm-flow li:last-child{padding-bottom:0}
+.crm-flow li:before{content:"";position:absolute;left:-9px;top:3px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+.crm-flow b{display:block;font-family:var(--head);font-size:.98rem;color:var(--ink)}
+.crm-flow span{display:block;font-size:.88rem;color:#7a6a6d;margin-top:2px}
+.crm-dark{background:var(--navy);color:#fff}
+.crm-dark .eyebrow{color:#FF9FB0}
+.crm-dark h2,.crm-dark h3{color:#fff}
+.crm-dark .lead{color:#E9CDD3}
+.crm-ben{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.crm-ben>div{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.crm-ben .crm-ic{background:rgba(200,16,46,.25);color:#FFB3C0;margin-bottom:16px}
+.crm-ben h3{font-size:1.08rem;margin:0 0 6px}
+.crm-ben p{color:#D9C3C7;font-size:.94rem;line-height:1.55;margin:0}
+.crm-dark-cta{margin-top:40px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:26px 30px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.crm-dark-cta b{font-family:var(--head);font-size:1.3rem;color:#fff}
+.crm-dark-cta span{display:block;color:#D9C3C7;margin-top:4px}
+.crm-dark-cta div:last-child{display:flex;gap:12px;flex-wrap:wrap}
+.crm-offer{display:grid;grid-template-columns:1fr 1.7fr;gap:24px;align-items:stretch}
+.crm-core{background:linear-gradient(140deg,var(--accent),var(--accent-dk));color:#fff;border-radius:22px;padding:34px;display:flex;flex-direction:column;box-shadow:0 30px 60px -36px rgba(142,11,33,.8)}
+.crm-tag{align-self:flex-start;background:rgba(255,255,255,.18);border-radius:99px;padding:6px 14px;font:600 .8rem var(--body);letter-spacing:.04em;margin-bottom:16px}
+.crm-core h3{color:#fff;font-size:1.5rem;margin:0 0 10px}
+.crm-core p{color:#FBE3E7;margin:0 0 16px;line-height:1.6}
+.crm-core ul{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:10px}
+.crm-core li{position:relative;padding-left:28px;color:#fff;line-height:1.45}
+.crm-core li:before{content:"";position:absolute;left:0;top:2px;width:18px;height:18px;border-radius:50%;background:rgba(255,255,255,.22) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4L18 8'/%3E%3C/svg%3E") center/12px no-repeat}
+.crm-core .crm-core-btns{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px}
+.crm-addons{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.crm-addon{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,transform .2s}
+.crm-addon:hover{border-color:var(--accent);transform:translateY(-2px)}
+.crm-addons .crm-addon:last-child:nth-child(odd){grid-column:1/-1}
+.crm-addon h3{font-size:1.08rem;margin:0}
+.crm-addon p{font-size:.93rem;line-height:1.55;color:#5c5254;margin:0}
+.crm-addon .crm-more{margin-top:auto;padding-top:6px;font-weight:600;color:var(--accent);text-decoration:none}
+.crm-addon .crm-more:hover{text-decoration:underline}
+@media (max-width:1024px){
+ .crm-groups{grid-template-columns:1fr 1fr}
+ .crm-steps{grid-template-columns:repeat(3,1fr);row-gap:32px}
+ .crm-steps:before{display:none}
+ .crm-ben{grid-template-columns:1fr 1fr}
+ .crm-offer{grid-template-columns:1fr}
+}
+@media (max-width:820px){
+ .crm-stats .container{grid-template-columns:1fr 1fr;row-gap:24px}
+ .crm-groups{grid-template-columns:1fr}
+ .crm-tabs{grid-template-columns:1fr;gap:18px}
+ .crm-tablist{flex-direction:row;overflow-x:auto;gap:8px;padding-bottom:6px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad)}
+ .crm-tab{flex:none;width:auto;scroll-snap-align:start;padding:10px 14px;font-size:.92rem}
+ .crm-tab .crm-ic{display:none}
+ .crm-panel{grid-template-columns:1fr;padding:24px;gap:24px}
+}
+@media (max-width:640px){
+ .crm-steps{grid-template-columns:1fr;row-gap:0;padding-left:4px}
+ .crm-step{display:grid;grid-template-columns:58px 1fr;gap:0 16px;text-align:left;padding-bottom:22px}
+ .crm-step:not(:last-child):after{content:"";position:absolute;left:28px;top:58px;bottom:0;width:2px;background:repeating-linear-gradient(180deg,var(--accent) 0 8px,transparent 8px 15px);opacity:.55}
+ .crm-dot{margin:0;grid-row:span 3}
+ .crm-ben{grid-template-columns:1fr}
+ .crm-addons{grid-template-columns:1fr}
+ .crm-core,.crm-group{padding:24px}
+ .crm-dark-cta{padding:22px}
+ .crm-cta-row .btn,.crm-core-btns .btn,.crm-dark-cta .btn{width:100%;justify-content:center}
+}
+</style>"""
+
+JS = """<script>(function(){var t=document.querySelectorAll('.crm-tab');if(!t.length)return;t.forEach(function(b,i){b.addEventListener('click',function(){t.forEach(function(x){x.setAttribute('aria-selected','false');x.tabIndex=-1;document.getElementById(x.getAttribute('aria-controls')).classList.remove('on')});b.setAttribute('aria-selected','true');b.tabIndex=0;document.getElementById(b.getAttribute('aria-controls')).classList.add('on')});b.addEventListener('keydown',function(e){var k=e.key==='ArrowRight'||e.key==='ArrowDown'?1:e.key==='ArrowLeft'||e.key==='ArrowUp'?-1:0;if(!k)return;e.preventDefault();var n=t[(i+k+t.length)%t.length];n.focus();n.click()})})})();</script>"""
+
+BOOK = '<a class="btn btn-primary btn-pill" href="book-a-call">Book a discovery call</a>'
+CALL = f'<a class="btn btn-ghost btn-pill" href="{PHONE_HREF}">Call or text: {PHONE}</a>'
+
+def ic(name, size=22):
+    return f'<span class="crm-ic">{svg(I[name], size)}</span>'
+
+def pills(items):
+    return '<div class="crm-pills">' + ''.join(f'<span>{x}</span>' for x in items) + '</div>'
+
+GROUPS = [
+    ('Win the job', 'Capture and follow up every enquiry', [
+        ('form', 'Ready-made enquiry forms', 'The right form for each kind of client, so you get the details you need to quote.',
+         ['New client and quote request', 'Commercial and property manager', 'Post-construction', 'Vacation rental host', 'Client referral']),
+        ('pipe', 'Sales pipelines', 'Every quote has a clear next step, so nothing sits forgotten.',
+         ['New client', 'Commercial client', 'Contractor referral']),
+        ('chat', 'Website chat and one inbox', 'Chats, texts and emails saved against each contact, so your team sees the full history.', None),
+    ]),
+    ('Deliver a great first clean', 'Set expectations and earn the review', [
+        ('crm', 'A CRM built for cleaning', 'Every client, property and clean in one record, with properties and cleaning jobs tracked separately.', None),
+        ('mail', 'Welcome and pre-clean reminders', 'A new client welcome series and a reminder telling people what to expect before the first visit.', None),
+        ('star', 'Review and feedback requests', 'After the clean, a "how did we do?" message with a review link and a polite reminder if there is no reply.', None),
+    ]),
+    ('Keep them coming back', 'Turn one-off cleans into steady work', [
+        ('redo', 'Recurring client invitations', 'An invitation to book a regular schedule after the first visit, plus check-ins when a client goes quiet.', None),
+        ('gift', 'Referral program', 'A referral ask after the third clean, a share-the-clean invitation and a contractor partner nurture track.', None),
+        ('cal', 'Seasonal and win-back campaigns', 'Ready-to-send campaigns for the times of year cleaning companies get busy, and win-back for past clients.',
+         ['Spring cleaning', 'Holiday prep', 'Move season', 'January welcome back', 'Earth Day', 'Win-back 180+ days']),
+    ]),
+]
+
+FLOWS = {
+    'home': [('Quote request form', 'New client added to the pipeline'), ('Welcome series', 'What to expect from your first clean'),
+             ('Pre-clean reminder', 'Sent before the visit'), ('First clean follow-up', '"How did we do?" with a review link'),
+             ('Recurring cleaning invitation', 'Keep the home this clean on a schedule'), ('Referral ask', 'Sent after the third clean')],
+    'bldg': [('Commercial intake form', 'Lead added to the commercial pipeline'), ('Commercial welcome email', 'How your cleaning program works'),
+             ('Proposal follow-up', 'Sent if there is no reply'), ('Satisfaction check', 'Quick feedback survey once the contract starts')],
+    'key': [('Vacation rental host intake', 'Property and turnover details collected'), ('Host welcome email', 'How your turnover service works'),
+            ('Seasonal host campaign', 'Sent before the busy season'), ('Peak travel season reminder', 'Hosts lock in their turnover dates')],
+    'tool': [('Post-construction request', 'Builder or homeowner enquiry captured'), ('Contractor referral pipeline', 'Track every builder relationship'),
+             ('Post-construction follow-up', '"Keep it clean" offer to the homeowner'), ('Contractor thank-you', 'Plus partnership updates that invite the next referral')],
+    'pin': [('Location tag on every client', 'Each client linked to the team that serves them'), ('Location-tagged win-back', 'Sent from the right local team'),
+            ('Seasonal campaigns by location', 'Local offers instead of one head office message'), ('Win-back by location email', 'Past clients hear from their own branch')],
+}
+
+STATS = [('3', 'Sales pipelines'), ('5', 'Enquiry forms'), ('18', 'Ready-made campaigns'), ('28+', 'Email templates')]
+
 parts = []
 parts.append(
     f'<main id="main"><section class="page-hero ph-photo">{hero_bg}<div class="container"><div class="crumbs"><a href="/">Home</a> / '
@@ -192,45 +348,84 @@ parts.append(
     f'<p style="margin-top:28px"><a class="btn btn-invert btn-pill" href="book-a-call">Book a discovery call</a>'
     f'<a class="btn btn-outline-light btn-pill" href="{PHONE_HREF}">Call or text: {PHONE}</a></p></div></section>')
 
+parts.append('<section class="crm-stats" aria-label="What comes in the client growth system"><div class="container">'
+             + ''.join(f'<div class="crm-stat"><b>{n}</b><span>{t}</span></div>' for n, t in STATS) + '</div></section>')
+
+groups_html = ''
+for gi, (gt, gs, items) in enumerate(GROUPS, 1):
+    inner = ''.join(f'<div class="crm-item">{ic(i)}<div><h3>{t}</h3><p>{p}</p>{pills(pl) if pl else ""}</div></div>' for i, t, p, pl in items)
+    groups_html += f'<article class="crm-group rv d{gi-1}"><div class="crm-group-h"><span class="crm-num">{gi}</span><b>{gt}<small>{gs}</small></b></div>{inner}</article>'
 parts.append('<section><div class="container"><div class="sec-head center"><span class="eyebrow rv">What is included</span>\n'
-             '<h2 class="rv">Everything a cleaning company needs to keep clients coming back</h2></div><div class="grid g3">'
-             + ''.join(card(*c, d) for d, c in enumerate(INCLUDED)) + '</div></div></section>')
+             '<h2 class="rv">Everything a cleaning company needs to keep clients coming back</h2>\n'
+             '<p class="lead rv">One system that covers the whole client relationship, from the first enquiry to the tenth clean.</p></div>'
+             f'<div class="crm-groups">{groups_html}</div><div class="crm-cta-row">{BOOK}<a class="btn btn-ghost btn-pill" href="#services-offered">See what we offer</a></div></div></section>')
 
 parts.append('<section class="alt"><div class="container split"><div>\n'
              '<h2 class="rv">The problem: most cleaning companies lose clients after the first clean</h2>\n'
              '<p class="lead rv" style="margin:16px 0">Winning a new client costs time and money. Keeping them is where a cleaning company becomes profitable, '
              'but follow-up is the first thing that slips when crews are busy.</p>\n'
-             '<ul class="checks rv">' + ''.join(f'\n<li>{x}</li>' for x in PROBLEMS) + '</ul>' + cta_btns +
+             '<ul class="checks rv">' + ''.join(f'\n<li>{x}</li>' for x in PROBLEMS) + '</ul>'
+             f'<a class="btn btn-primary rv btn-pill" style="margin-top:16px" href="book-a-call">Fix this for my business</a>'
+             f'<a class="btn btn-ghost btn-pill" style="margin-top:16px" href="{PHONE_HREF}">Call or text: {PHONE}</a>'
              '</div><div class="svc-art rv d1" style="background-image:url(assets/svc/crm-and-automation-for-cleaning-companies-calgary-service.webp)" '
              'role="img" aria-label="Example client journey for a cleaning company: enquiry, quote, first clean and regular bi-weekly client, with welcome email, '
              'review request, recurring invitation and referral ask" title="CRM and automation for cleaning companies">'
              f'<span class="sv-ic">{svg(I["redo"], 28)}</span></div></div></section>')
 
+steps = ''.join(f'<li class="crm-step rv"><span class="crm-dot">{svg(I[i], 24)}</span><small>Step {n}</small><h3>{t}</h3><p>{p}</p></li>'
+                for n, (i, t, p) in enumerate(JOURNEY, 1))
 parts.append('<section><div class="container"><div class="sec-head center"><span class="eyebrow rv">How it works</span>\n'
-             '<h2 class="rv">How a client moves through the system</h2></div>'
-             '<div class="pr-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px">'
-             + ''.join(f'\n<article class="pr svc-pr"><div class="pr-ic">{svg(I[i], 30)}</div>\n<h3>{t}</h3>\n<p>{p}</p></article>' for i, t, p in JOURNEY)
-             + '</div></div></section>')
+             '<h2 class="rv">How a client moves through the system</h2>\n'
+             '<p class="lead rv">Each step happens automatically, so your team only steps in when a client needs a person.</p></div>'
+             f'<ol class="crm-steps">{steps}</ol><div class="crm-cta-row">{BOOK}{CALL}</div></div></section>')
 
-uses_html = ''.join(
-    f'\n<article class="card rv"><div class="ico">{svg(I[i])}</div>\n<h3>{t}</h3>\n<p><b>{lead}</b></p>\n<p><b>Example:</b> {ex}</p></article>'
-    for i, t, lead, ex in USES)
-parts.append('<section class="alt"><div class="container"><div class="sec-head"><span class="eyebrow rv">Use cases</span>\n'
+tabs = ''; panels = ''
+for k, (i, t, lead, ex) in enumerate(USES):
+    pid = f'crm-uc-{i}'
+    sel = 'true' if k == 0 else 'false'
+    tabs += (f'<button class="crm-tab" role="tab" id="{pid}-tab" aria-controls="{pid}" aria-selected="{sel}" tabindex="{0 if k == 0 else -1}">'
+             f'{ic(i, 20)}<span>{t}</span></button>')
+    flow = ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for a, b in FLOWS[i])
+    panels += (f'<div class="crm-panel{" on" if k == 0 else ""}" role="tabpanel" id="{pid}" aria-labelledby="{pid}-tab">'
+               f'<div><h3>{t}</h3><p class="crm-lead">{lead}</p><p><b>Example:</b> {ex}</p>'
+               f'<a class="btn btn-primary btn-pill" href="book-a-call">Set this up for my business</a></div>'
+               f'<div><p class="crm-flow-h">What runs automatically</p><ol class="crm-flow">{flow}</ol></div></div>')
+parts.append('<section class="alt"><div class="container"><div class="sec-head center"><span class="eyebrow rv">Use cases</span>\n'
              '<h2 class="rv">Built for every kind of cleaning company</h2>\n'
-             '<p class="lead rv">The same system adapts to the work you do. Here is how it plays out for different types of cleaning business.</p></div>'
-             '<div class="grid g2 sg-grid">' + uses_html + '</div></div></section>')
+             '<p class="lead rv">Pick your type of cleaning to see how the system works for you, with a real-world example.</p></div>'
+             f'<div class="crm-tabs"><div class="crm-tablist" role="tablist" aria-label="Types of cleaning company">{tabs}</div><div>{panels}</div></div></div></section>')
 
-ben_html = ''.join(card('check', t, p, d) for d, (t, p) in enumerate(BENEFITS))
-parts.append('<section><div class="container"><div class="sec-head center"><span class="eyebrow rv">Benefits</span>\n'
-             '<h2 class="rv">What changes for your cleaning company</h2></div><div class="grid g3">' + ben_html + '</div></div></section>')
+ben = ''.join(f'<div class="rv">{ic("check")}<h3>{t}</h3><p>{p}</p></div>' for t, p in BENEFITS)
+parts.append('<section class="crm-dark"><div class="container"><div class="sec-head center"><span class="eyebrow rv">Benefits</span>\n'
+             '<h2 class="rv">What changes for your cleaning company</h2></div>'
+             f'<div class="crm-ben">{ben}</div>'
+             '<div class="crm-dark-cta rv"><div><b>Ready to turn first cleans into regulars?</b><span>Book a free call and we will map the system to your services and clients.</span></div>'
+             f'<div><a class="btn btn-invert btn-pill" href="book-a-call">Book a discovery call</a><a class="btn btn-outline-light btn-pill" href="{PHONE_HREF}">Call or text us</a></div></div></div></section>')
 
-offer_html = ''.join(card(i, t, p, d) for d, (i, t, p) in enumerate(OFFER))
+core_items = ['CRM set up with properties and cleaning jobs', 'Pipelines for home, commercial and contractor referral leads',
+              'All five enquiry forms on your website', 'Email and text templates written in your tone',
+              'Review, referral, seasonal and win-back campaigns', 'Training for you and your team']
+core = ('<article class="crm-core rv"><span class="crm-tag">Start here</span><h3>Client growth system setup</h3>'
+        '<p>We set up the whole system for your cleaning company, customised with your services, areas, branding and tone. One-time setup.</p>'
+        '<ul>' + ''.join(f'<li>{x}</li>' for x in core_items) + '</ul>'
+        f'<div class="crm-core-btns"><a class="btn btn-invert btn-pill" href="book-a-call">Book a discovery call</a>'
+        f'<a class="btn btn-outline-light btn-pill" href="{PHONE_HREF}">Call or text us</a></div></article>')
+addon_links = {'AI receptionist and website chat': ('ai-receptionist-for-cleaning-companies', 'See the AI receptionist'),
+               'Booking system': ('booking-system-for-cleaning-companies', 'See the booking system')}
+addons = ''
+for i, t, p in OFFER[1:]:
+    p = re.sub(r' <a class="link".*?</a>\.', '', p)
+    href, label = addon_links.get(t, ('book-a-call', 'Ask about this'))
+    addons += f'<article class="crm-addon rv">{ic(i)}<h3>{t}</h3><p>{p}</p><a class="crm-more" href="{href}">{label} &rarr;</a></article>'
 parts.append('<section class="alt" id="services-offered"><div class="container"><div class="sec-head center"><span class="eyebrow rv">Services and products</span>\n'
              '<h2 class="rv">What we can set up and run for you</h2>\n'
              '<p class="lead rv">Start with the client growth system, then add the pieces that fit your business. We recommend a setup on a free call.</p></div>'
-             '<div class="grid g3">' + offer_html + '</div><p class="center" style="margin-top:28px;text-align:center">'
-             '<a class="btn btn-primary btn-pill" href="book-a-call">Book a discovery call</a>'
-             '<a class="btn btn-ghost btn-pill" href="pricing">See pricing</a></p></div></section>')
+             f'<div class="crm-offer">{core}<div class="crm-addons">{addons}</div></div>'
+             f'<div class="crm-cta-row">{BOOK}<a class="btn btn-ghost btn-pill" href="pricing">See pricing</a></div></div></section>')
+
+parts.append('<section class="cta-mid" data-cta="mid"><div class="container"><div class="cta-mid-in"><div><b>Want to see how this would work for your clients?</b>'
+             '<span>Book a free call and we will walk you through it using your own services.</span></div><div class="cta-mid-btns">'
+             f'<a class="btn btn-primary btn-pill" href="book-a-call">Book a call</a><a class="btn btn-ghost" href="{PHONE_HREF}">Call or text</a></div></div></div></section>')
 
 guide_cards = ''.join(f'\n<article class="card rv">\n<h3>{t}</h3>\n{checks(items)}</article>' for t, items in GUIDE)
 guide_links = ''.join(f'\n<li><a href="{u}">{t}</a></li>' for u, t in GUIDE_LINKS)
@@ -242,7 +437,8 @@ parts.append('<section><div class="container"><div class="sec-head"><span class=
              '\n<li><a href="ai-receptionist-for-cleaning-companies">AI receptionist</a>. Every call, text and chat lands in the same CRM.</li>'
              '\n<li><a href="booking-system-for-cleaning-companies">Booking system</a>. Online bookings are added to each client record.</li>'
              '\n<li><a href="google-business-profile-for-cleaning-companies">Google Business Profile</a>. Steady review requests strengthen your Maps listing.</li></ul></article>'
-             '\n<article class="card rv">\n<h3>Helpful guides</h3>\n<ul class="sg-links">' + guide_links + '</ul></article></div></div></section>')
+             '\n<article class="card rv">\n<h3>Helpful guides</h3>\n<ul class="sg-links">' + guide_links + '</ul></article></div>'
+             f'<div class="crm-cta-row">{BOOK}{CALL}</div></div></section>')
 
 faq_items = ''.join(f'\n<details class="rv"><summary><span class="fq-q">{q}</span></summary>\n<p>{a}</p></details>' for q, a in FAQ)
 parts.append('<section class="faq-sec"><div class="container faq-grid"><div class="faq-side"><span class="eyebrow rv">FAQ</span>'
@@ -263,6 +459,8 @@ if gads_card:
     new_main = new_main.replace(gads_card.group(0), ai_card)
 
 out = shell[:b] + new_main + shell[e:]
+out = out.replace('</head>', CSS + '</head>', 1)
+out = out.replace('</body>', JS + '</body>', 1)
 out = out.replace('<a href="booking-system-for-cleaning-companies">Booking system</a></li><li><a href="crm-and-automation-for-cleaning-companies">CRM and automation</a></li>',
                   '<a href="booking-system-for-cleaning-companies">Booking system</a></li><li><a href="ai-receptionist-for-cleaning-companies">AI receptionist</a></li><li><a href="crm-and-automation-for-cleaning-companies">CRM and automation</a></li>')
 
