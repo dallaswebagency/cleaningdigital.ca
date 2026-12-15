@@ -48,6 +48,7 @@
 - [Cleaning company marketing in Winnipeg](https://cleaningdigital.ca/cleaning-company-marketing-winnipeg)
 
 ## Blog
+- [What Is llms.txt and Does a Cleaning Company Need One?](https://cleaningdigital.ca/llms-txt-for-cleaning-companies)
 - [Should Your Cleaning Website Allow GPTBot, OAI-SearchBot and PerplexityBot?](https://cleaningdigital.ca/robots-txt-ai-crawlers-cleaning-website)
 - [How Google Reviews Shape AI Recommendations for Cleaning Companies](https://cleaningdigital.ca/google-reviews-ai-recommendations-cleaning)
 - [How an AI Receptionist Gets More From Your Google Ads Budget](https://cleaningdigital.ca/ai-receptionist-google-ads-cleaning-company)

@@ -1,0 +1,72 @@
+{
+  "slug": "llms-txt-for-cleaning-companies",
+  "title": "What Is llms.txt and Does a Cleaning Company Need One?",
+  "seo_title": "What Is llms.txt? A Plain Guide for Canadian Cleaning Companies",
+  "description": "What llms.txt is, what Google says about it, whether a Canadian cleaning company needs one, and what to put in the file if you decide to add it anyway.",
+  "card_text": "Got an email saying your cleaning website \"failed\" an AI scan because it has no llms.txt? Here is what the file really is, what Google says about it, and what to do instead.",
+  "category": "AI Search",
+  "date": "2026-12-15",
+  "series": "geo",
+  "topic_no": 10,
+  "cover": {
+    "src": "assets/blog/llmstxt-cover.webp",
+    "alt": "llms.txt for cleaning companies explained: a short Markdown summary file, Google Search ignores it, fine to have but never a priority, with an owner asking whether a failed AI scan is urgent"
+  },
+  "seo": {
+    "primary_keyword": "llms.txt",
+    "secondary_keywords": [
+      "what is llms.txt",
+      "do I need llms.txt",
+      "llms.txt Google",
+      "llms.txt example",
+      "llms.txt vs robots.txt",
+      "llms.txt small business",
+      "AI readiness scan",
+      "Lighthouse llms.txt",
+      "AI search cleaning company website"
+    ],
+    "search_intent": "Informational: Canadian cleaning company owners who have heard of llms.txt, often from a sales pitch or AI readiness scan, want to know what it is, whether Google or ChatGPT use it, whether they need one and what to put in it",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "https://llmstxt.org/",
+      "https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt"
+    ],
+    "social_caption": "Did someone tell you your cleaning website \"failed\" an AI scan because it has no llms.txt? Google says Search ignores the file. Here is what it is, when it is worth five minutes, and what matters more."
+  },
+  "faqs": [
+    [
+      "What is llms.txt?",
+      "It is a plain text file in Markdown, placed at yourcompany.ca/llms.txt, that summarizes your business and links to your key pages for AI tools. It was proposed in 2024 and is not an agreed web standard."
+    ],
+    [
+      "Does Google use llms.txt?",
+      "No. Google's guide to AI features in Search says Google Search does not use these files, and that adding one will not help or hurt your visibility or rankings. It is fine to keep one for other services."
+    ],
+    [
+      "Will llms.txt get my cleaning company recommended by ChatGPT?",
+      "There is no evidence that it does on its own. ChatGPT and other AI tools build local answers from your website pages, listings and reviews, so start with those. Our <a href=\"generative-engine-optimization-for-cleaning-companies.html\">GEO service</a> covers that work."
+    ],
+    [
+      "Is llms.txt the same as robots.txt?",
+      "No. robots.txt tells crawlers where they may go, and it can block AI search tools if set up badly. llms.txt only describes your site and cannot allow or block anything. See our guide to <a href=\"robots-txt-ai-crawlers-cleaning-website.html\">AI crawlers and robots.txt</a>."
+    ],
+    [
+      "Can llms.txt hurt my website?",
+      "Google says it will not harm your Search rankings. The only real risks are a file with old or wrong details, or one that returns a server error, so keep it accurate and check that the link loads."
+    ],
+    [
+      "What should a cleaning company put in llms.txt?",
+      "Your business name, a one-line summary of what you clean and where, links to each service page, your service area page, how pricing works, and how to book. Everything in it should already be on your website."
+    ],
+    [
+      "My website builder will not let me add llms.txt. Does that matter?",
+      "No. Google Search ignores the file, so you lose nothing there. Put the time into clear <a href=\"service-pages-ai-can-quote-cleaning-company.html\">service pages AI tools can quote</a> instead."
+    ]
+  ],
+  "keep_reading": [
+    "robots-txt-ai-crawlers-cleaning-website.html",
+    "google-ai-overviews-cleaning-company.html"
+  ],
+  "published": true
+}

@@ -1,0 +1,127 @@
+<p class="bl-lead">The email lands on a Monday morning in January, right when the phones are quiet and an owner has time to worry. "We ran a free AI readiness scan on your cleaning website. Result: FAILED. Your site has no llms.txt file, which means ChatGPT and other AI tools cannot properly read your business. Reply today to book a fix." It sounds technical and urgent. The owner has never heard of llms.txt. She forwards it to her web person with one line: "Is this real, and are we in trouble?"</p>
+<p>Short answer: the file is real, the urgency is not. This post explains what llms.txt is in plain words, what Google has actually said about it, what it can and cannot do for a cleaning company, and what to put in one if you decide to add it. It also covers the work that matters more, so a sales pitch does not pull your attention away from it.</p>
+
+<div class="tldr"><p><strong>The short answer:</strong> no, a cleaning company does not need an llms.txt file. It is harmless and cheap to add, so it is fine to have, but it should never come before the basics.</p>
+<ul>
+<li><strong>What it is:</strong> a short Markdown text file at yourcompany.ca/llms.txt that summarizes your business and links to your key pages, written for AI tools to read.</li>
+<li><strong>Google Search ignores it.</strong> Google's own guide says you do not need it to appear in Search or its AI features, and that it will not help or hurt your rankings.</li>
+<li><strong>Other AI tools:</strong> it is a proposal, not an agreed standard. We have not seen OpenAI, Perplexity or Microsoft document that their search answers rely on it.</li>
+<li><strong>Do these first:</strong> let AI crawlers in, write clear service pages, keep your details matching everywhere, and earn specific reviews.</li>
+<li><strong>If you add one:</strong> keep it short, true and in step with your website, and update it when services or areas change.</li>
+</ul></div>
+
+<h2>What is llms.txt, in plain words?</h2>
+<p>llms.txt is a plain text file that sits at the top level of a website, for example yourcompany.ca/llms.txt. It is written in Markdown, the simple format where a line starting with <code>#</code> is a heading and links look like <code>[Move-out cleaning](https://yourcompany.ca/move-out-cleaning)</code>. The idea is to hand AI tools a tidy summary of who you are and where your important pages live, without making them dig through menus, pop-ups and page code.</p>
+<p>It was proposed in September 2024 by Jeremy Howard of Answer.AI. The proposal, kept at <a href="https://llmstxt.org/" target="_blank" rel="noopener">llmstxt.org</a>, has been revised since then and is now on version 2.1. Its rules are loose on purpose:</p>
+<ul>
+<li><strong>One required line:</strong> a top heading with the name of the business or site.</li>
+<li><strong>A short summary:</strong> a quoted line or two saying what the site is about.</li>
+<li><strong>Sections of links:</strong> headings such as "Services" or "Areas we clean", each with a list of links and a short note about each page.</li>
+</ul>
+<p>The proposal also suggests offering clean Markdown copies of important pages. For a cleaning company website, that is extra work for very little reason, and you can safely ignore it.</p>
+
+<h3>How is llms.txt different from robots.txt and a sitemap?</h3>
+<p>The names sound alike, so people mix them up. They do different jobs.</p>
+<figure class="post-fig bk-ill"><img alt="Comparison infographic: robots.txt, sitemap.xml and llms.txt for a cleaning company website, what each file does and which search engines or AI tools read it" title="robots.txt vs sitemap.xml vs llms.txt for cleaning websites" src="assets/blog/llmstxt-three-files.webp" width="1600" height="900" loading="lazy" decoding="async"><figcaption>robots.txt and sitemaps are long-established. llms.txt is still a proposal.</figcaption></figure>
+<ul>
+<li><strong>robots.txt</strong> tells crawlers where they may go. It is the one that can actually keep you out of AI answers if it is set up badly. We covered it in <a href="robots-txt-ai-crawlers-cleaning-website.html">which AI crawlers your cleaning website should allow</a>.</li>
+<li><strong>sitemap.xml</strong> lists the pages you want search engines to find. Google and Bing use it.</li>
+<li><strong>llms.txt</strong> describes your site for AI tools. It does not allow or block anything, and nothing is required to read it.</li>
+</ul>
+<p>In other words, an llms.txt file cannot fix a robots.txt block. If your robots.txt or firewall shuts out the AI search crawlers, a lovely summary file changes nothing.</p>
+
+<h2>Does Google use llms.txt for AI Overviews or rankings?</h2>
+<p>No. This is the clearest part of the whole topic. Google's guide, <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">Optimizing your website for generative AI features on Google Search</a>, says you do not need to create new machine-readable files, AI text files, markup or Markdown to appear in Google Search, including its AI features, because Google Search itself does not use them.</p>
+<p>In June 2026 Google added a line to clear up community questions. It says it is fine to create and maintain llms.txt files for other services that use them, and that doing so "won't harm (nor help)" your visibility or rankings in Google Search, because Google Search ignores them.</p>
+<p>So for AI Overviews, AI Mode and the regular map and search results, llms.txt is neutral. What Google points to instead is the familiar list: pages that can be crawled and indexed, helpful content written from real experience, accurate and current details, and good images. Our post on <a href="google-ai-overviews-cleaning-company.html">how cleaning companies show up in Google AI Overviews and AI Mode</a> walks through those.</p>
+<div class="bl-note"><p><strong>Why do "AI readiness" scans flag it, then?</strong> In spring 2026, Chrome's Lighthouse testing tool added an experimental Agentic Browsing section with an <a href="https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt" target="_blank" rel="noopener">llms.txt check</a>. Chrome's own documentation calls llms.txt an emerging convention and says providing one is optional for now. A missing file is marked "not applicable", not failed. That check is about AI agents browsing sites, not about Google Search rankings. Some sales tools turn it into a scary red "fail".</p></div>
+
+<h2>Do ChatGPT, Perplexity or Copilot read llms.txt?</h2>
+<p>Honestly, nobody outside those companies can say for sure, and the answer may change. Here is what we know:</p>
+<ul>
+<li>We have not seen OpenAI, Perplexity or Microsoft publish documentation saying their search answers rely on llms.txt. Their published crawler guidance is about robots.txt and access.</li>
+<li>In June 2025, Google's John Mueller wrote on Bluesky that no AI system was using llms.txt at the time, and that server logs showed AI tools fetching normal pages but not the file. That was a snapshot, and things move fast.</li>
+<li>AI tools that answer local questions still need the same things they always needed: your website pages, your Google Business Profile, your reviews and the directories that mention you.</li>
+</ul>
+<p>Some software companies with large documentation sites find llms.txt useful because developers paste their docs into AI coding tools. A cleaning company is in a very different spot. Your customers ask "who does a good move-out clean in Calgary?", and the answer is built from your pages and reputation, not from a summary file.</p>
+
+<h2>So does a cleaning company need an llms.txt file?</h2>
+<p>No. But "need" and "should never bother" are different things. Here is a fair way to decide:</p>
+<div class="bl-three">
+<div class="bl-card"><p class="bl-card-h"><strong>Skip it for now</strong></p><p>Your service pages are thin, your Google Business Profile is half filled in, or you have not checked robots.txt. Every hour is better spent there.</p></div>
+<div class="bl-card"><p class="bl-card-h"><strong>Add a simple one</strong></p><p>The basics are done and your web person can add it in under an hour. It costs almost nothing and gives any AI tool that does read it a clean summary.</p></div>
+<div class="bl-card"><p class="bl-card-h"><strong>Never pay extra for it</strong></p><p>If someone sells llms.txt as a ranking fix or a "must have" package, that tells you something about the rest of their advice.</p></div>
+</div>
+<p>For what it is worth, we keep an llms.txt on cleaningdigital.ca. Our blog tools add each new post to it automatically, so it costs us almost nothing to keep. We do not sell it as a way to get recommended, because there is no evidence that it does that.</p>
+
+<h2>What should a cleaning company put in llms.txt?</h2>
+<figure class="post-fig bk-ill"><img alt="Checklist infographic: what a cleaning company llms.txt file should include, business name, one-line summary, service page links, service area, how pricing works, contact and booking details" title="What to include in a cleaning company llms.txt file" src="assets/blog/llmstxt-what-to-include.webp" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Everything in the file should already be on your website.</figcaption></figure>
+<p>Keep it short. A cleaning company file should fit on one screen. Use the same business name, phone number and areas that appear on your website and Google Business Profile, because mismatched details confuse people and AI tools alike. Our guide to <a href="nap-consistency-cleaning-company-ai-search.html">name, address and phone consistency</a> explains why.</p>
+<p>Here is a sample your web person can adapt. Replace the names and links with your own:</p>
+<p class="prompt"># Example Home Cleaning<br><br>&gt; Residential and move-out cleaning in Calgary, Airdrie and Cochrane, Alberta. Insured and bonded, with our own trained staff.<br><br>## Services<br>- [Recurring home cleaning](https://yourcompany.ca/house-cleaning): weekly, biweekly or monthly visits, what is included<br>- [Deep cleaning](https://yourcompany.ca/deep-cleaning): first-time and spring cleans, full checklist<br>- [Move-in and move-out cleaning](https://yourcompany.ca/move-out-cleaning): for renters, landlords and sellers<br><br>## Areas we clean<br>- [Service area](https://yourcompany.ca/service-area): Calgary neighbourhoods, Airdrie and Cochrane<br><br>## Pricing and booking<br>- [How our pricing works](https://yourcompany.ca/pricing): what changes the price and how quotes work<br>- [Book or get a quote](https://yourcompany.ca/quote): online form, phone and hours<br><br>## About<br>- [About us](https://yourcompany.ca/about): owner, team, insurance and WCB coverage<br>- [Reviews](https://yourcompany.ca/reviews): what customers say</p>
+<p>A few rules that keep it useful:</p>
+<ul>
+<li><strong>Link to real pages.</strong> If you do not have a move-out cleaning page, do not invent a line for it. Build the page first. Our post on <a href="service-pages-ai-can-quote-cleaning-company.html">writing service pages AI tools can quote</a> shows what goes on it.</li>
+<li><strong>No prices that go stale.</strong> Link to your pricing page instead of typing numbers into the file. Two different prices in two places is worse than none.</li>
+<li><strong>No keyword stuffing.</strong> Listing "best cleaner Calgary" ten times will not help anyone, and it reads badly to any person or tool that opens it.</li>
+<li><strong>Only true claims.</strong> If you say insured, bonded or WCB-covered, make sure your About page says the same and it is current.</li>
+</ul>
+
+<h2>How do you add llms.txt to a cleaning company website?</h2>
+<figure class="post-fig bk-ill"><img alt="Step-by-step infographic: how a cleaning company adds an llms.txt file, finish the basics first, write the file, upload it to the top level of the domain, test the link, update it when services change" title="How to add llms.txt to a cleaning company website" src="assets/blog/llmstxt-add-steps.webp" width="1600" height="900" loading="lazy" decoding="async"><figcaption>If your website builder will not let you upload a file to the top level of your domain, skip it. You lose nothing in Google.</figcaption></figure>
+
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">1</span><h3>Check the basics first</h3></div>
+<p>Open yourcompany.ca/robots.txt and make sure AI search crawlers are not blocked, and confirm your main service pages answer real questions. If either is a problem, fix that and come back to llms.txt later.</p></div>
+
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">2</span><h3>Write the file</h3></div>
+<p>Use a plain text editor such as Notepad or TextEdit in plain text mode, not Word. Follow the sample above. Save it with the exact name <code>llms.txt</code>, all lowercase.</p></div>
+
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">3</span><h3>Upload it to the top level of your domain</h3></div>
+<p>On WordPress, your web person can upload it through the host's file manager or a plugin. Some hosted website builders do not allow files at the top level of your domain. If yours does not, do not pay for a workaround.</p></div>
+
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">4</span><h3>Test the link</h3></div>
+<p>Type yourcompany.ca/llms.txt into a browser. You should see your plain text, not your home page, a "page not found" screen or a server error. A broken file that returns an error is the one thing Chrome's Lighthouse check actually flags.</p></div>
+
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">5</span><h3>Keep it in step with your site</h3></div>
+<p>When you add a service, drop an area or change your phone number, update the file the same day you update your website and Google Business Profile. Add it to the same checklist.</p></div>
+
+<h2>What mistakes do cleaning companies make with llms.txt?</h2>
+<div class="bl-tips">
+<div class="bl-tip"><p><strong>Paying for it as a ranking fix</strong></p><p>Google says it will not help or hurt Search. Anyone promising AI recommendations from this file alone is overselling.</p></div>
+<div class="bl-tip"><p><strong>Adding it while crawlers are blocked</strong></p><p>A summary file is pointless if robots.txt or a firewall keeps AI search crawlers off your site.</p></div>
+<div class="bl-tip"><p><strong>Letting it go stale</strong></p><p>Old phone numbers and services you dropped two years ago create the same mixed signals as an outdated directory listing.</p></div>
+<div class="bl-tip"><p><strong>Saying things your site does not</strong></p><p>The file should point to your pages, not replace them. If a claim is only in llms.txt, a customer can never see it.</p></div>
+<div class="bl-tip"><p><strong>Confusing it with robots.txt</strong></p><p>llms.txt cannot allow or block anything. Access is still controlled by robots.txt and your firewall settings.</p></div>
+<div class="bl-tip"><p><strong>Skipping the real work</strong></p><p>Reviews, matching listings and clear service pages are what AI tools lean on. Our <a href="geo-vs-seo-for-cleaning-companies.html">GEO vs SEO guide</a> shows how they fit together.</p></div>
+</div>
+
+<h2>What should you do before you think about llms.txt?</h2>
+<p>If you have a spare afternoon for AI search, here is where it pays off far more, roughly in order:</p>
+<ul>
+<li><strong>Run a quick test</strong> of what ChatGPT, Gemini, Perplexity and Copilot say about you today, using our <a href="check-if-ai-recommends-your-cleaning-company.html">15-minute AI visibility test</a>.</li>
+<li><strong>Open the door to crawlers</strong> by checking robots.txt and firewall settings.</li>
+<li><strong>Give every service its own clear page</strong> with what is included, who it is for, where you clean and how pricing works.</li>
+<li><strong>Earn specific reviews</strong> that mention the service and the area. See <a href="google-reviews-ai-recommendations-cleaning.html">how Google reviews shape AI recommendations</a>.</li>
+<li><strong>Add structured data</strong> to your pages, which Google does read. Our <a href="schema-markup-for-cleaning-companies.html">schema markup guide for cleaning companies</a> explains the basics.</li>
+</ul>
+
+<h2>What does this look like for a Canadian cleaning company?</h2>
+<figure class="post-fig bk-ill"><img alt="Chat infographic: a Calgary cleaning company owner asks her web developer about an AI readiness pitch that says the site fails because it has no llms.txt file" title="Checking an llms.txt sales pitch for a Calgary cleaning company" src="assets/blog/llmstxt-owner-chat.webp" width="1600" height="900" loading="lazy" decoding="async"><figcaption>An invented conversation, based on the kind of pitch many owners receive.</figcaption></figure>
+<div class="bl-example"><span class="bl-ex-tag">Example</span>
+<p>Chinook Arch Cleaning (an invented company) cleans homes and rental suites in south Calgary and Okotoks. The owner got the "AI readiness scan failed" email from the intro and asked her web developer whether to pay for the agency's AI file package.</p>
+<p>The developer checked three things. robots.txt was fine and no firewall was blocking AI crawlers. The Google Business Profile was complete. But the website had a single "Services" page that listed move-out cleaning in one bullet, with no checklist, no mention of the areas they cover and no word on how pricing works.</p>
+<p>They did not buy the package. The developer wrote a short llms.txt in about twenty minutes, at no extra cost, because it was easy. Then they spent the real effort on a proper move-out cleaning page and a service area page. Nobody can promise what an AI tool will say on a given day, and the new file on its own changed nothing they could measure. The new pages gave customers and AI tools something worth quoting.</p></div>
+<p>The same thinking applies anywhere in Canada. A janitorial company in Winnipeg that gets a similar pitch should ask what exactly the "fix" changes and whether Google uses it. A bilingual cleaner in Montreal that does add a file can list its French and English service pages side by side, as long as both actually exist. If you would rather hand all of this to someone, our <a href="website-support-for-cleaning-companies.html">website support service</a> covers small technical tasks like this one.</p>
+
+<!--SERIES-->
+
+<!--FAQ-->
+
+<div class="bl-final"><h2>Final thoughts</h2>
+<p>llms.txt is a small, harmless file with a lot of hype around it. Google Search ignores it, the other AI companies have not said they rely on it, and there is no sign that it wins customers on its own. If your basics are in good shape and adding it takes minutes, go ahead. If not, file it under "later".</p>
+<p>The next time an email says your site "failed" an AI scan, ask one question: what does this change in Google Search, ChatGPT or Perplexity, and where is that written down? Then put the time into the things AI tools do use, starting with <a href="how-to-list-your-cleaning-business-in-chatgpt.html">getting your business listed where ChatGPT looks</a>.</p></div>
+
+<div class="ai-cta bl-cta"><h2>Getting AI search pitches you cannot judge?</h2>
+<p>CleaningDigital helps cleaning companies across Canada sort real AI search work from hype. We check crawler access, service pages, listings and reviews, then test what ChatGPT, Gemini, Perplexity and Copilot say about you.</p>
+<p>Book a free call and bring the pitch email. We will tell you honestly what it is worth.</p>
+<div class="row"><a class="btn btn-primary btn-pill" href="book-a-call.html">Book a free call</a><a class="btn btn-ghost" href="generative-engine-optimization-for-cleaning-companies.html">See the GEO service</a></div></div>
