@@ -461,7 +461,8 @@ if gads_card:
 out = shell[:b] + new_main + shell[e:]
 out = out.replace('</head>', CSS + '</head>', 1)
 out = out.replace('</body>', JS + '</body>', 1)
-out = out.replace('<a href="ai-receptionist-for-cleaning-companies" aria-current="page">AI receptionist<small>Answer every call, text and chat</small></a><a href="crm-and-automation-for-cleaning-companies">CRM and automation<small>', '<a href="ai-receptionist-for-cleaning-companies">AI receptionist<small>Answer every call, text and chat</small></a><a href="crm-and-automation-for-cleaning-companies" aria-current="page">CRM and automation<small>', 1)
+out = out.replace('<a href="ai-receptionist-for-cleaning-companies" aria-current="page">AI receptionist</a><a href="crm-and-automation-for-cleaning-companies">', '<a href="ai-receptionist-for-cleaning-companies">AI receptionist</a><a href="crm-and-automation-for-cleaning-companies" aria-current="page">', 1)
+out = out.replace('assets/og/ai-receptionist-for-cleaning-companies.jpg', 'assets/og/crm-and-automation-for-cleaning-companies.jpg')
 
 out = out.replace('<a href="booking-system-for-cleaning-companies">Booking system</a></li><li><a href="crm-and-automation-for-cleaning-companies">CRM and automation</a></li>',
                   '<a href="booking-system-for-cleaning-companies">Booking system</a></li><li><a href="ai-receptionist-for-cleaning-companies">AI receptionist</a></li><li><a href="crm-and-automation-for-cleaning-companies">CRM and automation</a></li>')
