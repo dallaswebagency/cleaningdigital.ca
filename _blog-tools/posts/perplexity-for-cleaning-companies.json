@@ -1,0 +1,72 @@
+{
+  "slug": "perplexity-for-cleaning-companies",
+  "title": "How Cleaning Companies Get Cited on Perplexity",
+  "seo_title": "Perplexity for Local Business: How Cleaning Companies Get Cited",
+  "description": "How Perplexity picks and shows its sources, which sites it leans on for local services, and the steps a Canadian cleaning company can take to get cited.",
+  "card_text": "Perplexity shows every source behind its answer. Here is how a Canadian cleaning company can read those sources, find the gaps and get cited in local answers.",
+  "category": "AI Search",
+  "date": "2026-12-16",
+  "series": "geo",
+  "topic_no": 11,
+  "cover": {
+    "src": "assets/blog/pplx-cover.webp",
+    "alt": "How cleaning companies get cited on Perplexity: every answer shows numbered sources, your website and listings both count, read the citations and fix the gaps, with an owner asking why an old Yelp page was cited instead of her website"
+  },
+  "seo": {
+    "primary_keyword": "Perplexity local business",
+    "secondary_keywords": [
+      "get cited on Perplexity",
+      "Perplexity SEO",
+      "how Perplexity chooses sources",
+      "PerplexityBot",
+      "Perplexity citations",
+      "Perplexity cleaning company",
+      "Yelp Perplexity",
+      "AI search local business Canada",
+      "Perplexity Calgary"
+    ],
+    "search_intent": "Informational and practical: Canadian cleaning company owners who have heard of Perplexity or seen it recommend competitors want to know how it picks the sources it cites for local services and what they can do to be one of them",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://docs.perplexity.ai/docs/resources/perplexity-crawlers.md",
+      "https://www.brightlocal.com/blog/ai-search-using-listings-sources/",
+      "https://www.searchenginejournal.com/how-perplexity-actually-picks-sources-i-read-the-stream-not-the-answers"
+    ],
+    "social_caption": "Perplexity shows its sources for every answer, which makes it the easiest AI tool to learn from. Here is how Canadian cleaning companies can read those citations and get cited themselves."
+  },
+  "faqs": [
+    [
+      "How does Perplexity decide which cleaning companies to mention?",
+      "Perplexity searches the web in real time when someone asks a question, then writes an answer with numbered citations to the pages it used. For local services, independent tests show it draws on business websites and listings such as Yelp, so a clear website and accurate listings both matter."
+    ],
+    [
+      "Do I need to pay Perplexity to be listed?",
+      "No. There is no paid way to be cited in Perplexity's regular answers. You get cited by having pages and listings it can reach and trust, which is the work our <a href=\"generative-engine-optimization-for-cleaning-companies.html\">GEO service</a> covers."
+    ],
+    [
+      "Should my cleaning website allow PerplexityBot?",
+      "Yes, if you want to appear in Perplexity answers. Perplexity says PerplexityBot is what surfaces and links websites in its results, and that it is not used to train AI models. Our guide to <a href=\"robots-txt-ai-crawlers-cleaning-website.html\">AI crawlers and robots.txt</a> shows how to check."
+    ],
+    [
+      "Why does Perplexity cite my Yelp page instead of my website?",
+      "Listings like Yelp are easy for AI tools to read and compare, so they often get cited for local questions. Make sure the listing is claimed and correct, and give your website clear service pages so it becomes a stronger source too."
+    ],
+    [
+      "How often should I check what Perplexity says about my company?",
+      "Once a month is enough for most cleaning companies. Ask the same few questions each time, note which sources are cited, and fix anything wrong. Our <a href=\"check-if-ai-recommends-your-cleaning-company.html\">15-minute AI visibility test</a> gives you a simple routine."
+    ],
+    [
+      "Is Perplexity worth the effort if most customers still use Google?",
+      "Most of the work that helps on Perplexity, like clear service pages, matching listings and specific reviews, also helps on Google and other AI tools. The Perplexity-only part is small: testing it and reading its citations."
+    ],
+    [
+      "Can I see visits from Perplexity in Google Analytics?",
+      "Usually, yes. When someone clicks a citation, the visit generally shows up in GA4 as a referral from perplexity.ai. Our <a href=\"google-analytics-4-for-cleaning-company-owners.html\">GA4 guide for cleaning company owners</a> shows where to look."
+    ]
+  ],
+  "keep_reading": [
+    "robots-txt-ai-crawlers-cleaning-website.html",
+    "check-if-ai-recommends-your-cleaning-company.html"
+  ],
+  "published": true
+}
