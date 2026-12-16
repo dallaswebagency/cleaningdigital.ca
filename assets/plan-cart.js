@@ -6,6 +6,7 @@
   var KEY='cdPlan';
   /* g: group (only one item per group), once: one-time price, mo: monthly price, q: quantity allowed, por: price on request */
   var C={
+    'launch':{n:'Combo: Business Launch',g:'combo',once:799,mo:225,d:'5-page website and setup plus Starter Care Plan'},
     'web-starter':{n:'Starter Website',g:'website',once:799,d:'Up to 5 pages, hosting for year one'},
     'web-business':{n:'Business Website',g:'website',once:1299,d:'Up to 8 pages, Google Business Profile setup'},
     'web-premium':{n:'Premium Website & Branding',g:'website',once:1899,d:'Up to 12 pages, full logo and brand'},
