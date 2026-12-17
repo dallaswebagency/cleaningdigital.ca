@@ -6,7 +6,7 @@ import json, re, html
 
 SLUG = 'booking-software-for-cleaning-companies'
 SITE = 'https://cleaningdigital.ca/'
-APP = 'https://cleanbook-cyan.vercel.app'
+APP = 'https://cleaningdigitalbooking.vercel.app'
 SIGNUP = APP + '/admin/signup'
 LOGIN = APP + '/admin/login'
 EMAIL = 'nick@cleaningdigital.ca'
