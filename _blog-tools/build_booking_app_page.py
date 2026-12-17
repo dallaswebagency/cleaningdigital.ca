@@ -76,9 +76,9 @@ FEATURES = [
 ]
 
 PLANS = [
-    ('Starter', 'Everything you need to take bookings and run your team.', '$49',
+    ('Starter', 'Everything you need to take bookings and run your team.', ('$49', '$24.50', ('$260', '$21.67', '$34')),
      ['Unlimited cleaners and bookings', 'Booking form, calendar and cleaner app', 'Card payments and invoices', 'Reviews, referrals and gift cards'], False),
-    ('Pro', 'Texting and your own branding, for growing companies.', '$99',
+    ('Pro', 'Texting and your own branding, for growing companies.', ('$99', '$49.50', ('$500', '$41.67', '$94')),
      ['Everything in Starter', 'Text messages and two-way inbox', 'Remove "Booking by Cleaning Digital"'], True),
 ]
 INCLUDED = ['Unlimited cleaners and bookings', 'Unlimited locations', 'Booking form for your website', 'Calendar and dispatch',
@@ -178,6 +178,13 @@ CSS = """<style id="bk-page">
 .bk-plan>p{color:#5c5254;margin:6px 0 18px}.bk-plan.pop>p{color:#E3D0D3}
 .bk-amt{font:800 3rem/1 var(--head);color:var(--ink);letter-spacing:-.02em}.bk-plan.pop .bk-amt{color:#fff}
 .bk-amt small{font:500 1rem var(--body);color:#7a6a6d;letter-spacing:0}.bk-plan.pop .bk-amt small{color:#D9C3C7}
+.bk-was{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.bk-was s{font:600 1rem var(--body);color:#9a8b8e}.bk-plan.pop .bk-was s{color:#C9AEB3}
+.bk-off{background:var(--accent);color:#fff;font:700 .78rem var(--body);padding:4px 10px;border-radius:99px}
+.bk-plan.pop .bk-off{background:#fff;color:var(--accent)}
+.bk-year{margin-top:16px;background:#E7F5EC;border:1px dashed #8CCB9F;border-radius:14px;padding:12px 14px}
+.bk-year b{display:block;font-family:var(--head);color:#14532D;font-size:1rem}
+.bk-year span{display:block;font-size:.88rem;color:#2f6b45;margin-top:2px}
 .bk-plan ul{list-style:none;margin:22px 0 26px;padding:0;display:grid;gap:12px;flex:1}
 .bk-plan li{display:flex;gap:10px;align-items:flex-start;line-height:1.45}
 .bk-plan li svg{flex:none;color:var(--green);margin-top:2px}.bk-plan.pop li svg{color:#7BE39A}
@@ -284,17 +291,20 @@ def build_main():
              f'<div class="bk-feat">{feat}</div></div></section>')
 
     plans = ''
-    for name, d, price, items, pop in PLANS:
+    for name, d, (was, now, yearly), items, pop in PLANS:
+        yr = (f'<div class="bk-year"><b>Or pay for 1 year: {yearly[0]}</b><span>That is about {yearly[1]} a month, saving {yearly[2]} on monthly billing.</span></div>'
+              if yearly else '')
         plans += (f'<article class="bk-plan{" pop" if pop else ""} rv">' + ('<span class="bk-tag">Most popular</span>' if pop else '') +
-                  f'<h3>{name}</h3><p>{d}</p><div class="bk-amt">{price} <small>/ month</small></div><ul>'
+                  f'<h3>{name}</h3><p>{d}</p><div class="bk-was"><s>{was} / month</s><span class="bk-off">50% off</span></div>'
+                  f'<div class="bk-amt">{now} <small>/ month</small></div>{yr}<ul>'
                   + ''.join(f'<li>{ck}<span>{html.escape(x, quote=False)}</span></li>' for x in items) +
                   f'</ul><a class="btn {"btn-invert" if pop else "btn-primary"} btn-pill" href="{SIGNUP}">Start free trial</a></article>')
     inc = ''.join(f'<li>{svg(I["check"], 16, 3)}{x}</li>' for x in INCLUDED)
     p.append('<section id="pricing"><div class="container"><div class="sec-head center"><span class="eyebrow rv">Pricing</span>'
              '<h2 class="rv">Simple monthly plans</h2>'
-             '<p class="lead rv">Two plans, no limits on cleaners, bookings or locations. Start with 14 days free.</p></div>'
+             '<p class="lead rv">Two plans, now 50% off, with no limits on cleaners, bookings or locations. Start with 14 days free.</p></div>'
              f'<div class="bk-plans">{plans}</div><div class="bk-inc rv"><b>Included in every plan</b><ul>{inc}</ul></div>'
-             '<p class="bk-fine">Prices in USD, billed monthly. No setup fee, no contract, and no cut of your customer payments.</p></div></section>')
+             '<p class="bk-fine">Prices in USD. Billed monthly, or once a year on a 1-year plan. No setup fee, no contract on monthly plans, and no cut of your customer payments.</p></div></section>')
 
     ag = ''.join(f'<div><span>{svg(I[i], 20)}</span><h3>{t}</h3><p>{d}</p></div>' for i, t, d in AGENCY)
     p.append('<section id="agencies" class="alt"><div class="container"><div class="bk-agency rv"><div>'
@@ -339,8 +349,10 @@ out = out.replace('assets/og/crm-and-automation-for-cleaning-companies.jpg', f'a
 app = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cleaning Digital",
        "applicationCategory": "BusinessApplication", "operatingSystem": "Web, iOS, Android",
        "description": DESC, "url": SITE + SLUG, "publisher": {"@id": SITE + "#organization"},
-       "offers": [{"@type": "Offer", "name": n, "price": pr.strip('$'), "priceCurrency": "USD",
-                   "priceSpecification": {"@type": "UnitPriceSpecification", "price": pr.strip('$'), "priceCurrency": "USD", "unitText": "MONTH"}}
+       "offers": [{"@type": "Offer", "name": n, "price": pr[1].strip('$'), "priceCurrency": "USD",
+                   "priceSpecification": {"@type": "UnitPriceSpecification", "price": pr[1].strip('$'), "priceCurrency": "USD", "unitText": "MONTH"}}
+                  for n, _, pr, _, _ in PLANS] + [{"@type": "Offer", "name": n + ", 1 year", "price": pr[2][0].strip('$'), "priceCurrency": "USD",
+                   "priceSpecification": {"@type": "UnitPriceSpecification", "price": pr[2][0].strip('$'), "priceCurrency": "USD", "unitText": "YEAR"}}
                   for n, _, pr, _, _ in PLANS]}
 faq = {"@context": "https://schema.org", "@type": "FAQPage",
        "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
