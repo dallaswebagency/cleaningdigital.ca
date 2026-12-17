@@ -1,0 +1,72 @@
+{
+  "slug": "bing-places-copilot-cleaning-company",
+  "title": "Bing Places and Microsoft Copilot: The Listing Canadian Cleaners Forget",
+  "seo_title": "Bing Places for Business Canada: A Setup Guide for Cleaners",
+  "description": "How Canadian cleaning companies claim Bing Places for free, import from Google, hide a home address, and why Bing data matters for Copilot and AI search.",
+  "card_text": "Most cleaning companies polish their Google profile and never touch Bing. Here is how to claim Bing Places in Canada, import from Google, and why it matters for Copilot.",
+  "category": "AI Search",
+  "date": "2026-12-17",
+  "series": "geo",
+  "topic_no": 12,
+  "cover": {
+    "src": "assets/blog/bing-cover.webp",
+    "alt": "Bing Places and Microsoft Copilot for Canadian cleaning companies: free to claim, import from your Google profile, hide your home address, with an owner asking why Copilot showed her old phone number"
+  },
+  "seo": {
+    "primary_keyword": "Bing Places for Business Canada",
+    "secondary_keywords": [
+      "Bing Places for Business",
+      "claim Bing Places listing",
+      "import Google Business Profile to Bing",
+      "Microsoft Copilot local business",
+      "Bing business listing cleaning company",
+      "Bing Places service area business",
+      "Bing Places verification",
+      "Bing Webmaster Tools",
+      "Copilot local search Calgary"
+    ],
+    "search_intent": "Practical how-to: Canadian cleaning company owners who have only set up Google want to know whether Bing Places matters, how to claim and verify it, and how it connects to Microsoft Copilot and other AI tools",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research",
+      "https://whitespark.ca/guides/the-ultimate-guide-to-your-bing-places-listing/",
+      "https://searchengineland.com/how-does-chatgpt-conduct-local-searches-454894"
+    ],
+    "social_caption": "Your Google profile is polished, but have you ever looked at your Bing listing? It feeds Bing Maps and Copilot, and it takes about half an hour to fix. Here is how Canadian cleaners do it."
+  },
+  "faqs": [
+    [
+      "Is Bing Places for Business free in Canada?",
+      "Yes. Microsoft describes Bing Places as a free platform for creating and managing your listing on Bing Search and Bing Maps, and Canadian businesses can use it. All you need to start is a free Microsoft account."
+    ],
+    [
+      "Can I import my Google Business Profile into Bing Places?",
+      "Yes. Bing Places has an import option that copies details like your name, hours and contact information from Google. Check every field afterwards, especially categories, service area and photos, because imports are rarely perfect."
+    ],
+    [
+      "Can I hide my home address on Bing Places?",
+      "Yes. Bing lets service-area businesses hide the street address so only the city shows. If you clean from home, do this, and keep the setting matched with your Google profile. Our <a href=\"google-business-profile-service-area-cleaning-company.html\">service area guide</a> covers the Google side."
+    ],
+    [
+      "Does Bing Places help me show up in Microsoft Copilot?",
+      "Microsoft has not published exactly how Copilot picks local businesses. Copilot runs on Bing, and Microsoft has said deeper links between Bing Places, Bing Maps and Copilot are planned, so a complete, accurate Bing listing is the sensible baseline."
+    ],
+    [
+      "Does Bing matter for ChatGPT too?",
+      "Possibly. Industry analysis has found that ChatGPT's local answers often lean on Bing web results, though OpenAI does not publish the details. Our guide to <a href=\"how-to-list-your-cleaning-business-in-chatgpt.html\">getting listed where ChatGPT looks</a> covers the other pieces."
+    ],
+    [
+      "How long does Bing Places verification take?",
+      "It depends on the method. A phone or email PIN can be quick, while a postcard by mail takes longer. Importing from a verified Google profile may speed things up, but check your dashboard to confirm the listing is actually verified."
+    ],
+    [
+      "What should I do if my old phone number shows on Bing?",
+      "Claim the listing and correct it in Bing Places first, then check the other sites that still show the old number. Our <a href=\"nap-consistency-cleaning-company-ai-search.html\">name, address and phone audit</a> walks through the full clean-up."
+    ]
+  ],
+  "keep_reading": [
+    "nap-consistency-cleaning-company-ai-search.html",
+    "perplexity-for-cleaning-companies.html"
+  ],
+  "published": true
+}

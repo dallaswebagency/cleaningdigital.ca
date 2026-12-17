@@ -49,6 +49,7 @@
 - [Cleaning company marketing in Winnipeg](https://cleaningdigital.ca/cleaning-company-marketing-winnipeg)
 
 ## Blog
+- [Bing Places and Microsoft Copilot: The Listing Canadian Cleaners Forget](https://cleaningdigital.ca/bing-places-copilot-cleaning-company)
 - [How Cleaning Companies Get Cited on Perplexity](https://cleaningdigital.ca/perplexity-for-cleaning-companies)
 - [What Is llms.txt and Does a Cleaning Company Need One?](https://cleaningdigital.ca/llms-txt-for-cleaning-companies)
 - [Should Your Cleaning Website Allow GPTBot, OAI-SearchBot and PerplexityBot?](https://cleaningdigital.ca/robots-txt-ai-crawlers-cleaning-website)
