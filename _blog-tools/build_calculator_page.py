@@ -69,7 +69,7 @@ CSS = r"""<style id="calc-page">
 .cc-seg button{flex:1 1 auto;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;font:600 .9rem var(--body);color:var(--ink);cursor:pointer;transition:all .2s}
 .cc-seg button[aria-pressed="true"]{border-color:var(--accent);background:var(--tint);color:var(--accent-dk)}
 .cc-chips{display:flex;flex-wrap:wrap;gap:8px}
-.cc-chip{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:8px 14px;font:600 .88rem var(--body);color:#3d3436;cursor:pointer;transition:all .2s}
+.cc-chip{display:inline-flex;align-items:center;gap:8px;min-height:40px;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:8px 14px;font:600 .88rem var(--body);color:#3d3436;cursor:pointer;transition:all .2s}
 .cc-chip i{width:16px;height:16px;border-radius:5px;border:1.5px solid #C9BDBF;display:grid;place-items:center;font-style:normal;font-size:11px;color:#fff}
 .cc-chip[aria-pressed="true"]{border-color:var(--accent);background:var(--tint);color:var(--accent-dk)}
 .cc-chip[aria-pressed="true"] i{background:var(--accent);border-color:var(--accent)}
@@ -95,7 +95,7 @@ CSS = r"""<style id="calc-page">
 .cc-rec b{font:800 1.05rem var(--head)}
 .cc-note{margin-top:14px;font-size:.8rem;color:#C9AEB3;line-height:1.5}
 .cc-acts{display:grid;gap:10px;margin-top:18px}
-.cc-acts .btn{width:100%;justify-content:center}
+.cc-acts .btn{width:100%;justify-content:center;white-space:normal;text-align:center;line-height:1.3}
 .cc-copy{background:transparent;border:1.5px solid rgba(255,255,255,.35);color:#fff;border-radius:99px;padding:11px;font:600 .92rem var(--body);cursor:pointer}
 .cc-copy:hover{border-color:#fff}
 .cc-bar{display:none}
@@ -107,7 +107,7 @@ CSS = r"""<style id="calc-page">
 .cc-promo h2{color:#fff;margin:8px 0 10px}.cc-promo p{color:#FBE3E7;margin:0}
 .cc-promo .eyebrow{color:#FFD6DD}
 .cc-promo-btns{display:grid;gap:12px}
-.cc-promo-btns .btn{justify-content:center}
+.cc-promo-btns .btn{justify-content:center;white-space:normal;text-align:center}
 @media (min-width:1061px){.cc-tabs{display:grid;grid-template-columns:repeat(7,1fr);overflow:visible}.cc-tab{min-width:0}}
 @media (max-width:1060px){.cc-grid{grid-template-columns:1fr}.cc-res{position:static}.cc-how{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){
@@ -117,6 +117,8 @@ CSS = r"""<style id="calc-page">
  .cc-fields{grid-template-columns:1fr}
  .cc-res{padding:22px;border-radius:18px}
  .cc-price{font-size:2.6rem}
+ .cc-rec{gap:6px}.cc-rec div{padding:8px 4px}.cc-rec b{font-size:.98rem}
+ .cc-meta b{font-size:1.1rem}
  .cc-how{grid-template-columns:1fr}
  .cc-promo{grid-template-columns:1fr;padding:28px 22px}
  .cc-bar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;align-items:center;justify-content:space-between;gap:12px;background:var(--navy);color:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 18px 40px -12px rgba(31,20,22,.6);text-decoration:none;transition:transform .3s,opacity .3s}

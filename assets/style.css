@@ -1369,3 +1369,5 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #DA
   .pc-bar-ic{width:34px;height:34px}
 }
 .pc-toast{border:1px solid rgba(255,255,255,.18);box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}
+
+html,body{overflow-x:clip}
