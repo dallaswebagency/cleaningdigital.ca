@@ -1,0 +1,72 @@
+{
+  "slug": "apple-business-connect-cleaning-company",
+  "title": "Apple Business Connect for Cleaning Companies: Siri and Apple Maps",
+  "seo_title": "Apple Business Connect for Cleaning Companies in Canada",
+  "description": "Apple Business Connect is now Apple Business. How Canadian cleaning companies claim an Apple Maps listing, what Siri shows, and the address rules to know.",
+  "card_text": "iPhone owners who ask Siri for a cleaner get answers from Apple Maps. Here is how Canadian cleaning companies use Apple Business, formerly Business Connect, and where the address rules bite.",
+  "category": "AI Search",
+  "date": "2026-12-18",
+  "series": "geo",
+  "topic_no": 13,
+  "cover": {
+    "src": "assets/blog/apple-cover.webp",
+    "alt": "Apple Business Connect, now Apple Business, for Canadian cleaning companies: free and available in Canada, claim the Apple Maps place card iPhone users see, and know the address rules, with a Siri request for a house cleaner"
+  },
+  "seo": {
+    "primary_keyword": "Apple Business Connect",
+    "secondary_keywords": [
+      "Apple Business",
+      "Apple Maps business listing",
+      "claim business on Apple Maps",
+      "Apple Maps place card",
+      "Siri local search",
+      "Apple Business Connect Canada",
+      "Apple Business Connect service area business",
+      "Apple Maps showcase",
+      "Apple Maps ads Canada"
+    ],
+    "search_intent": "Informational and how-to: Canadian cleaning company owners want to know what Apple Business Connect is, whether it still exists, whether a home-based cleaning business can get on Apple Maps, and how to claim and fill in a listing so Siri and Apple Maps show the right details",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://www.apple.com/ca/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/",
+      "https://support.apple.com/guide/business/abcbdc543423/web",
+      "https://www.iphoneincanada.ca/2026/07/16/apple-bans-home-services-and-other-categories-from-maps-ads/"
+    ],
+    "social_caption": "When a client says \"Hey Siri, find a house cleaner,\" the answer comes from Apple Maps. Apple Business Connect is now Apple Business, it is free in Canada, and it has one address rule every cleaner should know first."
+  },
+  "faqs": [
+    [
+      "Does Apple Business Connect still exist?",
+      "Not under that name. Apple replaced it with Apple Business on April 14, 2026, and moved existing Business Connect data, including claimed locations and place card details, over automatically. If you claimed a listing before, sign in to Apple Business to manage it."
+    ],
+    [
+      "Is Apple Business free for Canadian cleaning companies?",
+      "Yes. Apple launched Apple Business as a free service in more than 200 countries and regions, and Apple's feature list includes brand and location management for Canada. Ads on Apple Maps are the paid part, and they are optional."
+    ],
+    [
+      "Can a home-based cleaning business get on Apple Maps?",
+      "It is harder than on Google. Apple's location rules ask for the address customers use to find you during open hours, and owners without a public location have reported being declined. Do not invent an office; keep your website, Google profile and other listings accurate instead, as our <a href=\"google-business-profile-service-area-cleaning-company.html\">service area guide</a> explains."
+    ],
+    [
+      "Where does Siri get information about local businesses?",
+      "Siri's answers about places come from Apple Maps, so your place card is what Siri reads from. If your Apple listing has an old phone number or the wrong hours, Siri can repeat them."
+    ],
+    [
+      "Can cleaning companies advertise on Apple Maps in Canada?",
+      "Apple started rolling out Maps ads in parts of Canada and the US in August 2026. Its ad policy prohibits ads that promote home services, and the examples listed do not name cleaning, so check the current policy before you plan any spend."
+    ],
+    [
+      "How long does Apple Business verification take?",
+      "Apple says organization verification can take up to five business days. If a location is already on Maps, Apple may offer to verify it with a phone call to the number it has on record."
+    ],
+    [
+      "Should my Apple listing match my Google and Bing listings?",
+      "Yes. Use the same business name, phone number and website everywhere so Apple, Google, Microsoft and AI tools all see one consistent company. Our <a href=\"bing-places-copilot-cleaning-company.html\">Bing Places guide</a> and <a href=\"nap-consistency-cleaning-company-ai-search.html\">name, address and phone audit</a> cover the other listings."
+    ]
+  ],
+  "keep_reading": [
+    "bing-places-copilot-cleaning-company.html",
+    "nap-consistency-cleaning-company-ai-search.html"
+  ],
+  "published": true
+}
