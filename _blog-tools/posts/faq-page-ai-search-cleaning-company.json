@@ -1,0 +1,72 @@
+{
+  "slug": "faq-page-ai-search-cleaning-company",
+  "title": "How to Write an FAQ Section AI Tools Will Quote",
+  "seo_title": "FAQ Page for Cleaning Companies: Write Answers AI Will Quote",
+  "description": "How Canadian cleaning companies write FAQ answers AI tools can quote: questions from calls, short direct answers, where FAQs go and what changed for schema.",
+  "card_text": "The questions your customers ask on the phone are the same ones they now ask ChatGPT. Here is how a Canadian cleaning company turns them into short, clear FAQ answers that people and AI tools can use.",
+  "category": "AI Search",
+  "date": "2026-12-19",
+  "series": "geo",
+  "topic_no": 14,
+  "cover": {
+    "src": "assets/blog/faq-cover.webp",
+    "alt": "How to write FAQ answers AI tools will quote, for Canadian cleaning companies: use real questions from calls and chats, write one to three sentence answers, and put FAQs on every service page, with a customer asking whether Calgary house cleaners bring their own supplies"
+  },
+  "seo": {
+    "primary_keyword": "FAQ page cleaning company",
+    "secondary_keywords": [
+      "cleaning company FAQ",
+      "house cleaning FAQ questions",
+      "FAQ section for AI search",
+      "FAQ schema 2026",
+      "FAQ rich results removed",
+      "how to write FAQ answers",
+      "FAQ on service pages",
+      "AI Overviews FAQ",
+      "ChatGPT local business answers"
+    ],
+    "search_intent": "How-to: Canadian cleaning company owners want to know which questions to put in a website FAQ, how to word the answers so customers and AI tools such as ChatGPT, Perplexity and Google AI Overviews can use them, where FAQs should go on the site, and whether FAQ schema still matters after Google dropped FAQ rich results",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://searchengineland.com/google-to-no-longer-support-faq-rich-results-476957",
+      "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "https://developers.google.com/search/blog/2023/08/howto-faq-changes"
+    ],
+    "social_caption": "Your customers ask the same eight questions on the phone every week, and now they ask ChatGPT too. Here is how to turn those questions into short FAQ answers that people and AI tools can actually quote."
+  },
+  "faqs": [
+    [
+      "Does a cleaning company website need an FAQ section?",
+      "Yes, if it answers the questions customers really ask. A short FAQ on each service page saves phone time and gives AI tools clear, quotable answers about what you do and how you work."
+    ],
+    [
+      "How many questions should a cleaning service page FAQ have?",
+      "Three to six is plenty for most service pages. Keep company-wide questions like payment, cancellations and insurance on one general FAQ page instead of repeating them everywhere."
+    ],
+    [
+      "Does FAQ schema still work in Google?",
+      "Google stopped showing FAQ rich results in Search as of May 7, 2026, so the markup no longer adds dropdowns to your listing. Google's John Mueller said there is no need to change anything, so you can keep accurate markup that matches your page. Our <a href=\"schema-markup-for-cleaning-companies.html\">schema markup guide</a> covers the types that matter more for a cleaning company."
+    ],
+    [
+      "How long should an FAQ answer be?",
+      "One to three sentences for most questions. Put the direct answer in the first sentence, then add the detail or exception that matters."
+    ],
+    [
+      "Can AI tools read FAQ answers inside dropdowns?",
+      "Usually, as long as the answer text is in the page's HTML when it loads. Open your page, view the source and search for a few words of an answer; if they are not there, ask your web developer to fix it."
+    ],
+    [
+      "Should I put prices in my cleaning FAQ?",
+      "Explain how your pricing works: what changes the price, any minimum charge and how quotes are made. If you publish your own price ranges, keep them identical to your pricing page, and see our <a href=\"service-pages-ai-can-quote-cleaning-company.html\">service page guide</a> for how to lay that out."
+    ],
+    [
+      "How often should I update my FAQ?",
+      "Review it every few months and whenever a new question keeps coming up on calls. Update answers right away when a policy, service or service area changes."
+    ]
+  ],
+  "keep_reading": [
+    "service-pages-ai-can-quote-cleaning-company.html",
+    "check-if-ai-recommends-your-cleaning-company.html"
+  ],
+  "published": true
+}
