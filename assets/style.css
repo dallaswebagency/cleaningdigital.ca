@@ -1371,3 +1371,5 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #DA
 .pc-toast{border:1px solid rgba(255,255,255,.18);box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}
 
 html,body{overflow-x:clip}
+
+.team-cd{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:1px 12px;border-radius:99px;white-space:nowrap}
