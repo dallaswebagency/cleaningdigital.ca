@@ -1,0 +1,72 @@
+{
+  "slug": "explain-cleaning-prices-for-ai-search",
+  "title": "How to Explain Your Cleaning Prices So AI Can Answer How Much",
+  "seo_title": "Cleaning Prices on Your Website: Help AI Answer How Much",
+  "description": "How Canadian cleaning companies explain prices on their website so AI tools answer how much correctly: ranges, price factors, minimums, add-ons and fees.",
+  "card_text": "Customers now ask AI tools what a cleaning job costs before they call. If your site only says call for a quote, the answer comes from someone else's numbers. Here is how to explain your prices clearly.",
+  "category": "AI Search",
+  "date": "2026-12-20",
+  "series": "geo",
+  "topic_no": 15,
+  "cover": {
+    "src": "assets/blog/prices-cover.webp",
+    "alt": "How to explain cleaning prices so AI can answer how much, for Canadian cleaning companies: say what changes the price, show ranges or starting prices, and name minimums, add-ons and fees, with a customer asking what a move-out clean for a two-bedroom condo in Calgary costs"
+  },
+  "seo": {
+    "primary_keyword": "cleaning prices website",
+    "secondary_keywords": [
+      "should cleaning companies publish prices",
+      "cleaning price list on website",
+      "how much does a deep clean cost Calgary",
+      "cleaning company starting prices",
+      "minimum charge cleaning service",
+      "drip pricing Canada",
+      "Google Business Profile services prices",
+      "AI search pricing questions",
+      "ChatGPT how much does cleaning cost"
+    ],
+    "search_intent": "How-to: Canadian cleaning company owners want to know whether to show prices on their website and how to explain them (ranges, starting prices, what changes the price, minimums, add-ons, fees and tax) so customers and AI tools such as ChatGPT, Perplexity, Copilot and Google AI answers give accurate answers to how much questions",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://competition-bureau.canada.ca/en/deceptive-marketing-practices/drip-pricing",
+      "https://www.canada.ca/en/competition-bureau/news/2024/05/the-ambush-of-hidden-fees.html",
+      "https://support.google.com/business/answer/9455399?hl=en"
+    ],
+    "social_caption": "Your customers are asking AI what a cleaning job costs before they call you. If your website only says call for a quote, they get someone else's numbers. Here is how to explain your prices so the answer matches what you charge."
+  },
+  "faqs": [
+    [
+      "Should a cleaning company put prices on its website?",
+      "Yes, in some form. You do not need a full price list, but starting prices, ranges or a clear explanation of how you price give customers and AI tools something accurate to work with instead of someone else's numbers."
+    ],
+    [
+      "Is it better to show price ranges or exact prices?",
+      "Exact prices suit predictable services like standard recurring cleans and fixed add-ons. Ranges or starting prices by home size suit deep cleans and move-outs, and commercial work usually needs an explanation of the method instead of a number."
+    ],
+    [
+      "Can I advertise a low price and add a booking or supply fee later?",
+      "Not if every customer has to pay that fee. The Competition Bureau of Canada treats this as drip pricing, so mandatory fees should be in the advertised price, while sales tax such as GST or HST can be added on top. This is general information, not legal advice."
+    ],
+    [
+      "Should I say whether GST or HST is included?",
+      "Yes. Write \"plus GST\" or \"HST included\" next to your prices and show them in Canadian dollars, so customers and AI tools do not have to guess."
+    ],
+    [
+      "Can I add prices to my Google Business Profile?",
+      "Often, yes. Google lets businesses in some categories, including service businesses, add services with descriptions and prices. Keep the prices identical to your website, and see our <a href=\"google-business-profile-for-cleaning-companies.html\">Google Business Profile service</a> if you want help setting it up."
+    ],
+    [
+      "How do I work out what prices to publish?",
+      "Start from your own labour, supplies, travel and overhead, not from competitors or online cost guides. Our free <a href=\"cleaning-price-calculator.html\">cleaning price calculator</a> walks you through it for each type of job."
+    ],
+    [
+      "Will publishing prices make AI tools recommend my company?",
+      "Nobody can guarantee that. Clear prices make your pages a better source for how much questions and help customers arrive with realistic expectations, which is worth doing either way."
+    ]
+  ],
+  "keep_reading": [
+    "service-pages-ai-can-quote-cleaning-company.html",
+    "faq-page-ai-search-cleaning-company.html"
+  ],
+  "published": true
+}
