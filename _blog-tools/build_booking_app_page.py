@@ -10,9 +10,8 @@ APP = 'https://cleaningdigitalbooking.vercel.app'
 SIGNUP = APP + '/admin/signup'
 LOGIN = APP + '/admin/login'
 EMAIL = 'nick@cleaningdigital.ca'
-TITLE = 'Booking Software for Cleaning Companies | CleaningDigital'
-DESC = ('Booking, scheduling and payments software made only for cleaning companies. Online booking with instant prices, '
-        'a cleaner app, card payments and reviews. 14-day free trial.')
+TITLE = 'Booking App for Cleaning Business | Booking Software | CleaningDigital'
+DESC = ('Booking app and booking software for cleaning businesses. Customers book and pay online with instant prices, cleaners get every job on their phone. 14-day free trial.')
 
 def svg(p, s=24, w=2):
     return (f'<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="{w}" '
@@ -56,11 +55,11 @@ STEPS = [
 
 APPS = [
     ('office', 'Office dashboard', 'Bookings, calendar, customers, money and messages. Works on a laptop and as a phone app.',
-     'assets/booking-app/office-dashboard.webp', 'Cleaning Digital office dashboard with jobs, money and a calendar'),
+     'assets/booking-app/office-dashboard.webp', 'Booking app for cleaning business: office dashboard with jobs, money and a calendar'),
     ('cleaner', 'Cleaner app', 'Jobs, directions, checklists, clock-in and earnings. Works offline.',
-     'assets/booking-app/cleaner-app.webp', 'Cleaner app on a phone showing upcoming cleaning jobs'),
+     'assets/booking-app/cleaner-app.webp', 'Cleaning business booking app for cleaners, showing upcoming jobs on a phone'),
     ('customer', 'Customer booking and portal', 'Instant prices, online booking, skip or reschedule, and ratings.',
-     'assets/booking-app/booking-form.webp', 'Booking form on a phone with instant prices for each type of clean'),
+     'assets/booking-app/booking-form.webp', 'Cleaning booking app for customers with instant prices for each type of clean'),
 ]
 
 FEATURES = [
@@ -91,6 +90,10 @@ AGENCY = [('brand', 'Your brand everywhere', 'Login pages, dashboards, emails an
           ('help', 'Help them faster', 'Open any client dashboard to fix things for them.')]
 
 FAQ = [
+    ('What is the best booking app for a cleaning business?', 'The best booking app for a cleaning business is one built for how cleaning works: prices by rooms, size and extras, weekly or biweekly visits, a phone app for cleaners and cards charged when the job is done. Cleaning Digital is made only for cleaning companies and does all of this, with a 14-day free trial.'),
+    ('Does the booking app work on iPhone and Android?', 'Yes. The customer booking page, the cleaner app and the office dashboard all work on iPhone, Android and computers. They open in the phone browser and can be added to the home screen, so nobody has to download anything from an app store.'),
+    ('How much does a booking app for a cleaning business cost?', 'Cleaning Digital plans are $24.50 USD a month for Starter and $49.50 a month for Pro, both 50% off. Paying for a year costs $260 for Starter or $500 for Pro. There is no setup fee and no cut of your customer payments.'),
+    ('What types of cleaning business can use it?', 'House cleaning and maid services, carpet and upholstery cleaning, window cleaning, commercial and janitorial cleaning, and move-out and rental turnover cleaning all have a ready-made setup you can edit.'),
     ('Do I need a card to start the free trial?', 'No. You get 14 days with every Pro feature, no card needed. Pick a plan whenever you are ready.'),
     ('What happens when the 14 days are up?', "Choose a plan and nothing changes. If you don't, you get 7 extra days, then the account pauses. Your data stays safe and comes back as soon as you pick a plan."),
     ('Can I put the booking form on my own website?', 'Yes. Copy one line of code into WordPress, Wix, Squarespace, Webflow or any other site, or share your booking link on Facebook and Google.'),
@@ -234,6 +237,16 @@ CSS = """<style id="bk-page">
  .bk-agency{padding:28px 22px;border-radius:22px}.bk-ag{grid-template-columns:1fr}
  .bk-agency .btn,.bk-final .btn{width:100%;justify-content:center}
 }
+.bk-why{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.bk-why-h p{color:#4d4245;line-height:1.7;margin:0 0 14px}
+.bk-why-h h2{margin:10px 0 18px}
+.bk-why-h .btn{margin-top:8px}
+.bk-chk{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.bk-chk li{display:grid;grid-template-columns:40px 1fr;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.bk-chk li>span{width:40px;height:40px;border-radius:12px;background:var(--tint);color:var(--accent);display:grid;place-items:center}
+.bk-chk h3{font-size:1.04rem;margin:0 0 4px}.bk-chk p{margin:0;color:#5c5254;font-size:.94rem;line-height:1.55}
+@media (max-width:1024px){.bk-why{grid-template-columns:1fr;gap:28px}}
+@media (max-width:640px){.bk-chk li{grid-template-columns:34px 1fr;gap:12px;padding:16px}.bk-chk li>span{width:34px;height:34px}.bk-why-h .btn{width:100%;justify-content:center}}
 </style>"""
 
 ck = svg(I['check'], 16, 3)
@@ -243,10 +256,10 @@ def build_main():
     types = ''.join(f'<span class="bk-type">{svg(I[i], 18)}{t}</span>' for i, t in TYPES)
     p.append(
         '<main id="main"><section class="bk-hero"><div class="container"><div>'
-        '<div class="crumbs"><a href="/">Home</a> / <a href="services">Services</a> / Booking software</div>'
+        '<div class="crumbs"><a href="/">Home</a> / <a href="services">Services</a> / Booking app</div>'
         '<span class="bk-pill"><i></i>Made only for cleaning companies</span>'
-        '<h1>Bookings, cleaners and payments. <span>One calm place.</span></h1>'
-        '<p class="lead">Customers book and pay online while you sleep. Your team gets every job on their phone. '
+        '<h1>The booking app for your <span>cleaning business.</span></h1>'
+        '<p class="lead">Bookings, cleaners and payments in one calm place. Customers book and pay online while you sleep. Your team gets every job on their phone. '
         'You stop chasing texts, schedules and invoices.</p>'
         f'<div class="bk-btns"><a class="btn btn-primary btn-pill" href="{SIGNUP}">Start your 14-day free trial</a>'
         '<a class="btn btn-ghost btn-pill" href="#pricing">See pricing</a></div>'
@@ -259,7 +272,7 @@ def build_main():
         f'<div class="bk-float bk-f2"><span class="bk-fi">{svg(I["card"], 18)}</span><div>Job done, card charged<small>Receipt sent in your colours</small></div></div>'
         f'</div></div><div class="container"><div class="bk-types"><b>Ready-made setup for</b>{types}</div></div></section>')
     p.append('<nav class="bk-subnav" aria-label="On this page"><div class="container">'
-             '<a href="#day">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a>'
+             '<a href="#booking-app">Booking app</a><a href="#day">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a>'
              '<a href="#agencies">For agencies</a><a href="#faq">FAQ</a></div></nav>')
 
     tl = ''.join(f'<li class="rv"><span class="bk-dot">{svg(I[ic], 22)}</span><div class="bk-card">'
@@ -282,6 +295,28 @@ def build_main():
              '<h2 class="rv">The right screen for everyone in your business</h2>'
              '<p class="lead rv">Your office, your cleaners and your customers each get the screen they need. Nothing to install from an app store.</p></div>'
              f'<div class="bk-apps">{apps}</div></div></section>')
+
+
+    checklist = [
+        ('Instant prices', 'Customers see an exact price by rooms, size, extras and how often they want a clean, so they book instead of waiting for a quote.'),
+        ('Recurring visits', 'Weekly, biweekly and monthly plans, with skip and reschedule, because most of your income comes from regular clients.'),
+        ('An app for your cleaners', 'Jobs, addresses, home notes, checklists and clock-in on their phone, even with no signal.'),
+        ('Payments that collect themselves', 'Cards saved at booking and charged when the job is marked done, with the money going to your own Stripe account.'),
+        ('Reviews and repeat bookings', 'Happy customers are sent to Google, and quiet customers get a win-back offer without you remembering.'),
+        ('No limits that punish growth', 'Unlimited cleaners, bookings and locations, so adding a team never pushes you onto a bigger plan.'),
+    ]
+    chk = ''.join(f'<li class="rv"><span>{svg(I["check"], 18, 3)}</span><div><h3>{t}</h3><p>{d}</p></div></li>' for t, d in checklist)
+    p.append('<section id="booking-app"><div class="container bk-why"><div class="bk-why-h"><span class="eyebrow rv">Booking app for cleaning business</span>'
+             '<h2 class="rv">What a booking app for a cleaning business should do</h2>'
+             '<p class="rv">A general booking app is built for haircuts and meetings: a time slot and a name. A cleaning business needs more. '
+             'The price depends on the home, most clients book on repeat, and the work happens at the customer&rsquo;s address with a team in the field.</p>'
+             '<p class="rv">Cleaning Digital is a booking app made only for cleaning businesses. Customers book and pay from your website, Facebook page or Google profile, '
+             'your cleaners see the job on their phone, and you see every booking, cleaner and payment in one dashboard.</p>'
+             '<p class="rv">It works for house cleaning and maid services, carpet and upholstery, window cleaning, commercial and janitorial, and move-out and rental turnovers. '
+             'Pick your type of cleaning and your services, prices and time slots are ready to edit, so you can share your booking link the same day.</p>'
+             '<p class="rv">Not sure what to charge? Work it out first with our free <a class="link" href="cleaning-price-calculator">cleaning price calculator</a>.</p>'
+             f'<a class="btn btn-primary btn-pill rv" href="{SIGNUP}">Try the booking app free for 14 days</a></div>'
+             f'<ul class="bk-chk">{chk}</ul></div></section>')
 
     feat = ''.join(f'<div class="rv"><div class="bk-fh"><span>{svg(I[i], 22)}</span><h3>{t}</h3></div><ul>'
                    + ''.join(f'<li>{x}</li>' for x in items) + '</ul></div>' for i, t, items in FEATURES)
@@ -336,8 +371,8 @@ out = re.sub(r'<style id="crm-page">.*?</style>', '', out, flags=re.S)
 out = re.sub(r'<script>\(function\(\)\{var t=document\.querySelectorAll\(\'\.crm-tab\'\).*?</script>', '', out, flags=re.S)
 out = out.replace('</head>', CSS + '</head>', 1)
 out = out.replace(' aria-current="page">CRM and Automation</a>', '>CRM and Automation</a>')
-out = out.replace('<a href="booking-software-for-cleaning-companies">Booking software</a>',
-                  '<a href="booking-software-for-cleaning-companies" aria-current="page">Booking software</a>', 1)
+out = out.replace('<a href="booking-software-for-cleaning-companies">Booking app</a>',
+                  '<a href="booking-software-for-cleaning-companies" aria-current="page">Booking app</a>', 1)
 out = re.sub(r'<title>[^<]*</title>', f'<title>{TITLE}</title>', out, count=1)
 for attr in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
     out = re.sub(r'(<meta ' + re.escape(attr) + r' content=")[^"]*(")', lambda m: m.group(1) + html.escape(DESC, quote=True) + m.group(2), out, count=1)
@@ -346,7 +381,7 @@ for attr in ('property="og:title"', 'name="twitter:title"'):
 out = out.replace(SITE + 'crm-and-automation-for-cleaning-companies"', SITE + SLUG + '"')
 out = out.replace('assets/og/crm-and-automation-for-cleaning-companies.jpg', f'assets/og/{SLUG}.jpg')
 
-app = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cleaning Digital",
+app = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cleaning Digital", "alternateName": "Cleaning Digital booking app for cleaning businesses",
        "applicationCategory": "BusinessApplication", "operatingSystem": "Web, iOS, Android",
        "description": DESC, "url": SITE + SLUG, "publisher": {"@id": SITE + "#organization"},
        "offers": [{"@type": "Offer", "name": n, "price": pr[1].strip('$'), "priceCurrency": "USD",
@@ -359,7 +394,7 @@ faq = {"@context": "https://schema.org", "@type": "FAQPage",
 crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE},
     {"@type": "ListItem", "position": 2, "name": "Services", "item": SITE + "services"},
-    {"@type": "ListItem", "position": 3, "name": "Booking software", "item": SITE + SLUG}]}
+    {"@type": "ListItem", "position": 3, "name": "Booking app", "item": SITE + SLUG}]}
 lds = re.findall(r'<script type="application/ld\+json">.*?</script>', out, re.S)
 head_lds = [x for x in lds if '"Service"' in x or '"FAQPage"' in x or '"BreadcrumbList"' in x]
 assert len(head_lds) == 3, len(head_lds)

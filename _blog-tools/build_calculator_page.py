@@ -269,7 +269,7 @@ def build_main():
              '<div class="cc-how">' + ''.join(f'<div class="rv"><h3>{t}</h3><p>{d}</p></div>' for t, d in how) + '</div></div></section>')
     p.append('<section><div class="container"><div class="cc-promo rv"><div><span class="eyebrow">Let customers price it themselves</span>'
              '<h2>Put instant prices on your own website</h2>'
-             '<p>Our booking software gives customers an exact price by rooms, size, extras and how often they want a clean, then lets them book and pay online.</p></div>'
+             '<p>Our <a class="link" href="booking-software-for-cleaning-companies" style="color:#fff">booking app for cleaning business</a> owners gives customers an exact price by rooms, size, extras and how often they want a clean, then lets them book and pay online.</p></div>'
              '<div class="cc-promo-btns"><a class="btn btn-invert btn-pill" href="booking-software-for-cleaning-companies">See the booking software</a>'
              '<a class="btn btn-outline-light btn-pill" href="book-a-call">Book a free call</a></div></div></div></section>')
     faq = ''.join(f'\n<details class="rv"><summary><span class="fq-q">{html.escape(q, quote=False)}</span></summary>\n<p>{html.escape(a, quote=False)}</p></details>' for q, a in FAQ)
@@ -285,7 +285,7 @@ b = shell.find('<main'); e = shell.find('</main>')
 out = shell[:b] + build_main() + shell[e:]
 out = re.sub(r'<style id="bk-page">.*?</style>', '', out, flags=re.S)
 out = out.replace('</head>', CSS + '</head>', 1).replace('</body>', JS + '</body>', 1)
-out = out.replace(' aria-current="page">Booking software</a>', '>Booking software</a>')
+out = out.replace(' aria-current="page">Booking app</a>', '>Booking app</a>')
 out = out.replace('<a href="services" class="active" aria-current="page">', '<a href="services">')
 out = re.sub(r'<title>[^<]*</title>', f'<title>{TITLE}</title>', out, count=1)
 for attr in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
