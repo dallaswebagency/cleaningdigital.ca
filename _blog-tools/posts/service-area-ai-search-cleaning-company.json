@@ -1,0 +1,72 @@
+{
+  "slug": "service-area-ai-search-cleaning-company",
+  "title": "How to Describe Your Service Area So AI Knows Where You Clean",
+  "seo_title": "Cleaning Company Service Area: Help AI Know Where You Clean",
+  "description": "How Canadian cleaning companies describe their service area so AI tools know where they clean: towns by name, edges, travel fees and matching listings.",
+  "card_text": "\"Calgary and surrounding areas\" is not a place an AI tool can match to a customer. Here is how to write down where your cleaners really go, so the right towns and neighbourhoods find you.",
+  "category": "AI Search",
+  "date": "2026-12-21",
+  "series": "geo",
+  "topic_no": 16,
+  "cover": {
+    "src": "assets/blog/service-area-cover.webp",
+    "alt": "How to describe your cleaning company service area so AI knows where you clean: name real cities and neighbourhoods, say where you stop and what travel costs, and use the same list on Google and Bing, with a customer asking for a biweekly house cleaner that comes out to Chestermere"
+  },
+  "seo": {
+    "primary_keyword": "cleaning company service area",
+    "secondary_keywords": [
+      "service area page cleaning company",
+      "areas we serve page",
+      "Google Business Profile service area cleaning",
+      "service area business Canada",
+      "cleaning company travel fee",
+      "areaServed schema",
+      "city pages doorway pages",
+      "house cleaner near me Calgary",
+      "AI search local service area"
+    ],
+    "search_intent": "How-to: Canadian cleaning company owners want to know how to describe the cities, towns and neighbourhoods they serve on their website and listings, so that customers and AI tools such as ChatGPT, Perplexity, Copilot and Google AI answers know where they clean, without building copy-paste city pages",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://support.google.com/business/answer/9157481?hl=en",
+      "https://support.google.com/business/answer/3038177?hl=en",
+      "https://developers.google.com/search/docs/essentials/spam-policies"
+    ],
+    "social_caption": "\"Calgary and surrounding areas\" is not a place. If your website never names the towns your crew drives to, AI tools cannot match you to customers there. Here is how to write your service area so it gets repeated correctly."
+  },
+  "faqs": [
+    [
+      "What should a cleaning company's service area page include?",
+      "The cities and towns you serve by name, the neighbourhoods you clean most, where your area ends, any travel fees, any services you only offer in some places, and how a customer can check their address."
+    ],
+    [
+      "Is \"Calgary and surrounding areas\" good enough?",
+      "No. \"Surrounding areas\" is not a place a customer or an AI tool can match to a search. Name the towns, for example Airdrie, Chestermere, Cochrane or Okotoks, if you really clean there."
+    ],
+    [
+      "How many service areas can I add to my Google Business Profile?",
+      "Google lets you add up to 20 service areas, set by city, postal code or another type of area, and says your overall area should not be more than about two hours of driving time from where your business is based. Our <a href=\"google-business-profile-service-area-cleaning-company.html\">service area guide for Google</a> walks through the setup."
+    ],
+    [
+      "Do I need a separate page for every city I serve?",
+      "No. Build a city page only when you have something true and specific to say about that place, such as real jobs, a different service mix or local details. Pages that only swap the city name can look like doorway pages, as our guide to <a href=\"city-pages-for-cleaning-companies-without-copy-paste.html\">city pages without copy and paste</a> explains."
+    ],
+    [
+      "Should I mention travel fees on my website?",
+      "Yes. Say which towns or areas have a travel charge and how much it is, in Canadian dollars. Customers and AI tools can then give an honest answer instead of a surprise on the invoice."
+    ],
+    [
+      "Should I show my home address if I run the business from home?",
+      "No. Google says service-area businesses that do not serve customers at their address should hide it and list the areas they serve instead. Your website can still name your home base city."
+    ],
+    [
+      "Does adding areaServed schema make AI tools recommend me?",
+      "Nobody can promise that. Schema is a tidy, machine-readable copy of what your page already says, so it helps most when the visible page names the same places. Our <a href=\"schema-markup-for-cleaning-companies.html\">schema markup guide</a> covers the basics."
+    ]
+  ],
+  "keep_reading": [
+    "nap-consistency-cleaning-company-ai-search.html",
+    "explain-cleaning-prices-for-ai-search.html"
+  ],
+  "published": true
+}
