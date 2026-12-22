@@ -1,0 +1,72 @@
+{
+  "slug": "entity-seo-cleaning-company",
+  "title": "Entity SEO for Cleaning Companies: Helping Google and AI Know Who You Are",
+  "seo_title": "Entity SEO for Cleaning Companies: Help AI Know Who You Are",
+  "description": "Entity SEO for Canadian cleaning companies: one exact business name, a factual About page, owner details, Organization schema and sameAs links AI can trust.",
+  "card_text": "If AI tools mix your cleaning company up with a similar name in another city, the problem is identity, not rankings. Here is how to make it obvious who you are.",
+  "category": "AI Search",
+  "date": "2026-12-22",
+  "series": "geo",
+  "topic_no": 17,
+  "cover": {
+    "src": "assets/blog/entity-seo-cover.webp",
+    "alt": "Entity SEO for cleaning companies: use one exact business name everywhere, publish an About page with real facts, and link your website and profiles together with Organization schema and sameAs, with an owner asking an AI tool about her own company and getting another city's business mixed in"
+  },
+  "seo": {
+    "primary_keyword": "entity SEO local business",
+    "secondary_keywords": [
+      "entity SEO cleaning company",
+      "Organization schema sameAs",
+      "LocalBusiness schema cleaning company",
+      "about page cleaning company",
+      "brand name consistency SEO",
+      "Google Knowledge Graph local business",
+      "site name Google Search",
+      "AI mixing up my business",
+      "how AI knows who my business is"
+    ],
+    "search_intent": "Informational and how-to: Canadian cleaning company owners want to understand what entity SEO means in plain words and what to change on their website and profiles (business name, About page, owner details, Organization or LocalBusiness schema with sameAs links) so Google and AI tools such as ChatGPT, Perplexity, Copilot and Gemini identify their company correctly and do not confuse it with a similarly named business",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://developers.google.com/search/docs/appearance/structured-data/organization",
+      "https://support.google.com/knowledgepanel/answer/9787176",
+      "https://developers.google.com/search/docs/appearance/site-names"
+    ],
+    "social_caption": "Ask ChatGPT about your own cleaning company. If it mixes you up with a similar name in another city, you have an identity problem, not a ranking problem. Here is how entity SEO fixes it."
+  },
+  "faqs": [
+    [
+      "What is entity SEO in simple terms?",
+      "It means making it easy for Google and AI tools to recognise your business as one specific thing: one name, one website, one owner, one area, and a set of profiles that all clearly belong to you. The clearer that picture is, the less likely you are to be mixed up with someone else."
+    ],
+    [
+      "Does a small cleaning company need entity SEO?",
+      "Yes, especially if your name is close to other cleaning companies, which is common with words like Shine, Sparkle, Maid and Fresh. Most of the work is free: a consistent name, a factual About page and listings that match."
+    ],
+    [
+      "What is sameAs in schema markup?",
+      "It is a list of links in your Organization or LocalBusiness markup that point to your other official profiles, such as your Google Business Profile, Facebook, Instagram, LinkedIn or HomeStars page. It tells search engines those profiles are the same business as your website. Our <a href=\"schema-markup-for-cleaning-companies.html\">schema markup guide</a> covers the basics."
+    ],
+    [
+      "Where should Organization schema go on my website?",
+      "Google recommends putting it on your home page or a single page that describes your organization, such as your About page. You do not need it on every page."
+    ],
+    [
+      "Will entity SEO get me a knowledge panel?",
+      "Nobody can promise that. Google says knowledge panels are created automatically when there is enough information on the web, and that businesses should use their Business Profile to manage their panel. Our <a href=\"google-business-profile-for-cleaning-companies.html\">Google Business Profile service</a> can help with that part."
+    ],
+    [
+      "Should my legal name or my trading name go on the website?",
+      "Use the name customers see on your van, invoices and Google profile as the main name everywhere. You can mention the registered legal name once, on your About page or in the footer, so the two are clearly connected."
+    ],
+    [
+      "How do I check if AI tools know who my company is?",
+      "Ask ChatGPT, Perplexity, Copilot and Gemini to tell you about your company by name and city, then compare the answers with the facts on your website. Our <a href=\"check-if-ai-recommends-your-cleaning-company.html\">15-minute AI visibility test</a> shows how to do this each month."
+    ]
+  ],
+  "keep_reading": [
+    "nap-consistency-cleaning-company-ai-search.html",
+    "trust-signals-ai-recommend-cleaner-canada.html"
+  ],
+  "published": true
+}
