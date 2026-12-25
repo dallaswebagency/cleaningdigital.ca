@@ -1,0 +1,72 @@
+{
+  "slug": "reddit-forums-ai-recommendations-cleaning",
+  "title": "Do Reddit and Community Forums Affect AI Recommendations for Cleaners?",
+  "seo_title": "Reddit, AI Search and Local Cleaners: Do Forums Matter?",
+  "description": "Do Reddit threads and Facebook groups shape what ChatGPT and Perplexity say about your cleaning company? What the data shows and how to take part honestly.",
+  "card_text": "AI tools read public forum threads, and Reddit is one of their most-cited sources. Here is what that means for Canadian cleaning companies, and why faking recommendations backfires.",
+  "category": "AI Search",
+  "date": "2026-12-25",
+  "series": "geo",
+  "topic_no": 20,
+  "cover": {
+    "src": "assets/blog/reddit-forums-cover.webp",
+    "alt": "Reddit, forums and AI search for cleaning companies: AI tools read public discussions, private groups mostly stay private, and helpful answers beat promotional posts"
+  },
+  "seo": {
+    "primary_keyword": "Reddit AI search local business",
+    "secondary_keywords": [
+      "does ChatGPT use Reddit",
+      "Reddit marketing for cleaning business",
+      "Facebook group recommendations cleaning company",
+      "local subreddit business promotion rules",
+      "AI recommendations forums",
+      "Perplexity Reddit citations",
+      "community forums local SEO",
+      "how to promote a business on Reddit without spam",
+      "fake reviews Competition Bureau Canada"
+    ],
+    "search_intent": "Informational: Canadian cleaning company owners want to know whether Reddit threads, Facebook groups and other community forums influence what AI tools like ChatGPT, Perplexity and Google AI Mode say about local cleaners, and how to take part in those communities honestly without spamming or breaking rules",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://blog.google/inside-google/company-announcements/expanded-reddit-partnership/",
+      "https://www.semrush.com/blog/most-cited-domains-ai/",
+      "https://www.canada.ca/en/competition-bureau/news/2024/01/online-reviews-posted-by-employees-businesses-could-be-liable.html"
+    ],
+    "social_caption": "Someone in your city just asked Reddit for a cleaner, and an AI tool may quote that thread tomorrow. Here is how to show up there honestly, without posting as a fake happy customer."
+  },
+  "faqs": [
+    [
+      "Does ChatGPT use Reddit to recommend local businesses?",
+      "It can. OpenAI announced a partnership with Reddit in 2024 to bring Reddit content to ChatGPT, and studies of AI answers find Reddit among the most-cited sites. For local services, your Google Business Profile, reviews and website still carry a lot of weight, so see <a href=\"why-chatgpt-recommends-your-competitor-cleaning-company.html\">why ChatGPT recommends a competitor</a> for the full picture."
+    ],
+    [
+      "Can AI tools read posts in private Facebook groups?",
+      "Generally no. Meta says only members can see the content of a private group, and AI search tools read pages they can reach without logging in. Private groups still matter for word of mouth, but they are unlikely to show up as sources in AI answers."
+    ],
+    [
+      "Is it allowed to promote my cleaning company on Reddit?",
+      "It depends on the subreddit. Reddit bans spam and vote manipulation across the whole site, and many local subreddits only allow business posts in a set weekly thread or not at all. Read the rules, ask the moderators if unsure, and always say that you own the business."
+    ],
+    [
+      "Can my staff recommend our company in local groups?",
+      "Only if they clearly say they work for you. Canada's Competition Bureau has warned that businesses can be liable when employees post reviews or testimonials, including on social media, without disclosing the connection."
+    ],
+    [
+      "Should I reply to a negative Reddit post about my cleaning business?",
+      "Usually yes, once, calmly and as the owner. Acknowledge what happened, explain what you changed, and offer to sort it out privately. Do not argue, and never use other accounts to defend yourself."
+    ],
+    [
+      "How do I find Reddit threads that mention my company?",
+      "Search Google for site:reddit.com plus your business name in quotes, and try your city and service too. Then ask AI tools about cleaners in your city and check the sources they list, as in our <a href=\"check-if-ai-recommends-your-cleaning-company.html\">15-minute AI visibility test</a>."
+    ],
+    [
+      "Is Reddit more important than Google reviews for AI search?",
+      "No. Forums are one source among many, and citation patterns change quickly. For most cleaning companies, specific Google reviews, accurate listings and clear service pages still matter more, with forums as a useful extra."
+    ]
+  ],
+  "keep_reading": [
+    "local-mentions-citations-cleaning-company.html",
+    "google-reviews-ai-recommendations-cleaning.html"
+  ],
+  "published": true
+}
