@@ -1,0 +1,72 @@
+{
+  "slug": "youtube-videos-cleaning-company-ai-search",
+  "title": "Short Videos for Cleaning Companies: YouTube, Google and AI Search",
+  "seo_title": "YouTube for Cleaning Businesses: Short Videos for AI Search",
+  "description": "Simple YouTube video ideas for Canadian cleaning companies, and how to title, caption and embed them so Google and AI search tools can actually use them.",
+  "card_text": "You probably already have the footage on your phone. Here is what to film, how to title and caption it, and where to put it so Google and AI answers can use it.",
+  "category": "AI Search",
+  "date": "2026-12-26",
+  "series": "geo",
+  "topic_no": 21,
+  "cover": {
+    "src": "assets/blog/cleaning-videos-cover.webp",
+    "alt": "Short videos for cleaning companies on YouTube, Google and AI search: film the questions customers already ask, put each video on the matching service page, and write the words around it because AI tools read them"
+  },
+  "seo": {
+    "primary_keyword": "YouTube for cleaning business",
+    "secondary_keywords": [
+      "cleaning business video marketing",
+      "YouTube Shorts for cleaning companies",
+      "cleaning company video ideas",
+      "video SEO for local business",
+      "embed YouTube video on service page",
+      "Google Business Profile videos",
+      "videos in Google AI Overviews",
+      "YouTube title and description for local business",
+      "VideoObject structured data"
+    ],
+    "search_intent": "Informational and practical: Canadian cleaning company owners want to know whether short videos and a YouTube channel help them show up in Google and AI search tools, what to film without a big budget, and how to title, caption and place videos on their website and Google Business Profile",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search",
+      "https://developers.google.com/search/docs/appearance/video",
+      "https://searchengineland.com/youtube-ai-search-citations-data-462830"
+    ],
+    "social_caption": "That before-and-after oven clip in your camera roll could be answering customer questions on Google. Here is what to film, how to title it, and where to put it so AI search can use it too."
+  },
+  "faqs": [
+    [
+      "Do I need a YouTube channel to show up in AI search?",
+      "No. Plenty of cleaning companies get recommended without one, because clear service pages, reviews and accurate listings carry most of the weight. Video is a useful extra that answers questions in a way text cannot, so start with your <a href=\"service-pages-ai-can-quote-cleaning-company.html\">service pages</a> and add video to them."
+    ],
+    [
+      "How long should a cleaning company video be?",
+      "Short. A single before-and-after or tip works well under a minute, and YouTube now treats vertical or square videos up to three minutes as Shorts. A walk-through of what a deep clean includes rarely needs more than four or five minutes."
+    ],
+    [
+      "Should I upload videos to YouTube or to my own website?",
+      "Usually both: upload to YouTube, then embed the video on the matching page of your website. Google says it may index an embedded YouTube video both on your page and on YouTube, and your page keeps the written context around it."
+    ],
+    [
+      "Can I add videos to my Google Business Profile?",
+      "Yes, once your profile is verified. Google's current limits are up to 30 seconds, up to 75 MB and 720p or higher, so short clips of real jobs fit best. Our <a href=\"google-business-profile-for-cleaning-companies.html\">Google Business Profile service</a> covers the rest of the profile."
+    ],
+    [
+      "Do I need professional equipment to film cleaning videos?",
+      "No. A recent phone held steady, daylight or good indoor light, and a quiet room are enough for most cleaning videos. Clear sound and a clear point matter more than a fancy camera."
+    ],
+    [
+      "Is it okay to film inside a client's home or office?",
+      "Only with the client's permission, ideally in writing. Keep house numbers, mail, family photos, screens, documents and licence plates out of the frame, and ask your staff before they appear on camera."
+    ],
+    [
+      "Do AI tools watch my videos?",
+      "Treat the words as what counts. Titles, descriptions, captions and the text on the page around a video are the parts every search tool can read, so write them carefully and add a short summary under each embedded video."
+    ]
+  ],
+  "keep_reading": [
+    "service-pages-ai-can-quote-cleaning-company.html",
+    "google-ai-overviews-cleaning-company.html"
+  ],
+  "published": true
+}
