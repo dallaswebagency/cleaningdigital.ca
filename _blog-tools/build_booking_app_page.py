@@ -10,8 +10,8 @@ APP = 'https://cleaningdigitalbooking.vercel.app'
 SIGNUP = APP + '/admin/signup'
 LOGIN = APP + '/admin/login'
 EMAIL = 'nick@cleaningdigital.ca'
-TITLE = 'Booking App for Cleaning Business | Booking Software | CleaningDigital'
-DESC = ('Booking app and booking software for cleaning businesses. Customers book and pay online with instant prices, cleaners get every job on their phone. 14-day free trial.')
+TITLE = 'Cleaning Business Scheduling Software and Booking App'
+DESC = ('Scheduling software and booking app for cleaning businesses. Schedule cleaners and recurring visits, take online bookings and get paid. 14-day free trial.')
 
 def svg(p, s=24, w=2):
     return (f'<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="{w}" '
@@ -90,6 +90,10 @@ AGENCY = [('brand', 'Your brand everywhere', 'Login pages, dashboards, emails an
           ('help', 'Help them faster', 'Open any client dashboard to fix things for them.')]
 
 FAQ = [
+    ('What is scheduling software for a cleaning business?', 'It is one calendar for every job, cleaner and customer. New bookings land in it, you assign a cleaner, repeat visits are planned for you, and each cleaner sees their own jobs on their phone. Cleaning Digital does this and takes the online booking and the payment too.'),
+    ('Can I schedule recurring cleans?', 'Yes. Set a customer up on a weekly, biweekly or monthly plan and the visits go on the calendar. Customers can skip or reschedule a visit without calling you.'),
+    ('Is there a scheduling app my cleaners can use?', 'Yes. Cleaners get their own phone app with their jobs, addresses, home notes, checklists and clock-in. It works offline and sends a notification for new jobs.'),
+    ('Does the cleaning schedule sync with Google Calendar?', 'Yes. Google Calendar sync is included in every plan, so jobs show up in the calendar you already check.'),
     ('What is the best booking app for a cleaning business?', 'The best booking app for a cleaning business is one built for how cleaning works: prices by rooms, size and extras, weekly or biweekly visits, a phone app for cleaners and cards charged when the job is done. Cleaning Digital is made only for cleaning companies and does all of this, with a 14-day free trial.'),
     ('Does the booking app work on iPhone and Android?', 'Yes. The customer booking page, the cleaner app and the office dashboard all work on iPhone, Android and computers. They open in the phone browser and can be added to the home screen, so nobody has to download anything from an app store.'),
     ('How much does a booking app for a cleaning business cost?', 'Cleaning Digital plans are $24.50 USD a month for Starter and $49.50 a month for Pro, both 50% off. Paying for a year costs $260 for Starter or $500 for Pro. There is no setup fee and no cut of your customer payments.'),
@@ -241,12 +245,13 @@ CSS = """<style id="bk-page">
 .bk-why-h p{color:#4d4245;line-height:1.7;margin:0 0 14px}
 .bk-why-h h2{margin:10px 0 18px}
 .bk-why-h .btn{margin-top:8px}
+.bk-cal{max-width:980px;margin:0 auto 28px}.bk-chk.bk-chk2{grid-template-columns:1fr 1fr}
 .bk-chk{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .bk-chk li{display:grid;grid-template-columns:40px 1fr;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
 .bk-chk li>span{width:40px;height:40px;border-radius:12px;background:var(--tint);color:var(--accent);display:grid;place-items:center}
 .bk-chk h3{font-size:1.04rem;margin:0 0 4px}.bk-chk p{margin:0;color:#5c5254;font-size:.94rem;line-height:1.55}
 @media (max-width:1024px){.bk-why{grid-template-columns:1fr;gap:28px}}
-@media (max-width:640px){.bk-chk li{grid-template-columns:34px 1fr;gap:12px;padding:16px}.bk-chk li>span{width:34px;height:34px}.bk-why-h .btn{width:100%;justify-content:center}}
+@media (max-width:640px){.bk-chk.bk-chk2{grid-template-columns:1fr}.bk-cal img{width:190%;max-width:none}.bk-chk li{grid-template-columns:34px 1fr;gap:12px;padding:16px}.bk-chk li>span{width:34px;height:34px}.bk-why-h .btn{width:100%;justify-content:center}}
 </style>"""
 
 ck = svg(I['check'], 16, 3)
@@ -258,8 +263,8 @@ def build_main():
         '<main id="main"><section class="bk-hero"><div class="container"><div>'
         '<div class="crumbs"><a href="/">Home</a> / <a href="services">Services</a> / Booking app</div>'
         '<span class="bk-pill"><i></i>Made only for cleaning companies</span>'
-        '<h1>The booking app for your <span>cleaning business.</span></h1>'
-        '<p class="lead">Bookings, cleaners and payments in one calm place. Customers book and pay online while you sleep. Your team gets every job on their phone. '
+        '<h1>Scheduling and booking software for your <span>cleaning business.</span></h1>'
+        '<p class="lead">Your cleaning schedule, bookings and payments in one calm place. Customers book and pay online while you sleep. Your team gets every job on their phone. '
         'You stop chasing texts, schedules and invoices.</p>'
         f'<div class="bk-btns"><a class="btn btn-primary btn-pill" href="{SIGNUP}">Start your 14-day free trial</a>'
         '<a class="btn btn-ghost btn-pill" href="#pricing">See pricing</a></div>'
@@ -272,12 +277,25 @@ def build_main():
         f'<div class="bk-float bk-f2"><span class="bk-fi">{svg(I["card"], 18)}</span><div>Job done, card charged<small>Receipt sent in your colours</small></div></div>'
         f'</div></div><div class="container"><div class="bk-types"><b>Ready-made setup for</b>{types}</div></div></section>')
     p.append('<nav class="bk-subnav" aria-label="On this page"><div class="container">'
-             '<a href="#booking-app">Booking app</a><a href="#day">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a>'
+             '<a href="#scheduling">Scheduling</a><a href="#booking-app">Booking app</a><a href="#day">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a>'
              '<a href="#agencies">For agencies</a><a href="#faq">FAQ</a></div></nav>')
 
     tl = ''.join(f'<li class="rv"><span class="bk-dot">{svg(I[ic], 22)}</span><div class="bk-card">'
                  f'<span class="bk-time">{t} <em>Step {n}</em></span><h3>{h}</h3><p>{b}</p></div></li>'
                  for n, (t, ic, h, b) in enumerate(STEPS, 1))
+    sched = [('cal', 'See every cleaner in one calendar', 'Look at the schedule by cleaner, day, week or month, so gaps and double bookings are easy to spot.'),
+             ('flag', 'No job left without a cleaner', 'Unassigned jobs stay flagged until someone takes them, so nothing slips through on a busy week.'),
+             ('loop', 'Repeat visits plan themselves', 'Weekly, biweekly and monthly cleans go on the calendar. Customers can skip or reschedule without calling you.'),
+             ('phone', 'Cleaners always have the latest schedule', 'Jobs, addresses, home notes and checklists are on their phone, with a notification for each new job.')]
+    ic = {'cal': '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>', 'flag': '<path d="M5 21V4h13l-3 4.5L18 13H5"/>',
+          'loop': '<path d="M3 12a9 9 0 0115.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 01-15.5 6.2L3 16M3 21v-5h5"/>', 'phone': '<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>'}
+    rows = ''.join(f'<li class="rv"><span>{svg(ic[k], 18)}</span><div><h3>{t}</h3><p>{d}</p></div></li>' for k, t, d in sched)
+    p.append('<section id="scheduling"><div class="container"><div class="sec-head center"><span class="eyebrow rv">Cleaning business scheduling software</span>'
+             '<h2 class="rv">Your whole cleaning schedule on one screen</h2>'
+             '<p class="lead rv">Stop running the week from a whiteboard, a group chat and your memory. Online bookings land straight in the schedule, you assign a cleaner, and they see the job on their phone.</p></div>'
+             '<div class="bk-browser bk-cal rv"><div class="bk-bar"><i></i><i></i><i></i><b>Your cleaning schedule</b></div><img loading="lazy" src="assets/booking-app/cleaning-scheduling-calendar.webp" width="1048" height="294" alt="Cleaning business scheduling software showing a month calendar with jobs coloured by cleaner"></div>'
+             f'<ul class="bk-chk bk-chk2">{rows}</ul>'
+             '<p class="bk-fine rv">Comparing tools first? Read our guide to the <a class="link" href="best-booking-app-for-cleaning-business">best booking apps for a cleaning business</a>, with prices and limits side by side.</p></div></section>')
     p.append('<section id="day"><div class="container bk-day"><div class="bk-day-h"><span class="eyebrow rv">How it works</span>'
              '<h2 class="rv">One booking, start to finish, without you touching it</h2>'
              '<p class="lead rv">This is a normal day once Cleaning Digital is set up. Every step below happens on its own.</p>'
@@ -371,8 +389,8 @@ out = re.sub(r'<style id="crm-page">.*?</style>', '', out, flags=re.S)
 out = re.sub(r'<script>\(function\(\)\{var t=document\.querySelectorAll\(\'\.crm-tab\'\).*?</script>', '', out, flags=re.S)
 out = out.replace('</head>', CSS + '</head>', 1)
 out = out.replace(' aria-current="page">CRM and Automation</a>', '>CRM and Automation</a>')
-out = out.replace('<a href="booking-software-for-cleaning-companies">Booking app</a>',
-                  '<a href="booking-software-for-cleaning-companies" aria-current="page">Booking app</a>', 1)
+out = out.replace('<a href="booking-software-for-cleaning-companies">Booking and scheduling app</a>',
+                  '<a href="booking-software-for-cleaning-companies" aria-current="page">Booking and scheduling app</a>', 1)
 out = re.sub(r'<title>[^<]*</title>', f'<title>{TITLE}</title>', out, count=1)
 for attr in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
     out = re.sub(r'(<meta ' + re.escape(attr) + r' content=")[^"]*(")', lambda m: m.group(1) + html.escape(DESC, quote=True) + m.group(2), out, count=1)
@@ -381,7 +399,7 @@ for attr in ('property="og:title"', 'name="twitter:title"'):
 out = out.replace(SITE + 'crm-and-automation-for-cleaning-companies"', SITE + SLUG + '"')
 out = out.replace('assets/og/crm-and-automation-for-cleaning-companies.jpg', f'assets/og/{SLUG}.jpg')
 
-app = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cleaning Digital", "alternateName": "Cleaning Digital booking app for cleaning businesses",
+app = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cleaning Digital", "alternateName": "Cleaning Digital scheduling software and booking app for cleaning businesses",
        "applicationCategory": "BusinessApplication", "operatingSystem": "Web, iOS, Android",
        "description": DESC, "url": SITE + SLUG, "publisher": {"@id": SITE + "#organization"},
        "offers": [{"@type": "Offer", "name": n, "price": pr[1].strip('$'), "priceCurrency": "USD",

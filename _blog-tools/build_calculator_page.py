@@ -285,7 +285,7 @@ b = shell.find('<main'); e = shell.find('</main>')
 out = shell[:b] + build_main() + shell[e:]
 out = re.sub(r'<style id="bk-page">.*?</style>', '', out, flags=re.S)
 out = out.replace('</head>', CSS + '</head>', 1).replace('</body>', JS + '</body>', 1)
-out = out.replace(' aria-current="page">Booking app</a>', '>Booking app</a>')
+out = out.replace(' aria-current="page">Booking and scheduling app</a>', '>Booking and scheduling app</a>')
 out = out.replace('<a href="services" class="active" aria-current="page">', '<a href="services">')
 out = re.sub(r'<title>[^<]*</title>', f'<title>{TITLE}</title>', out, count=1)
 for attr in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
