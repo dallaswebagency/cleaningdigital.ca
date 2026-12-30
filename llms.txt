@@ -51,6 +51,7 @@
 - [Cleaning company marketing in Winnipeg](https://cleaningdigital.ca/cleaning-company-marketing-winnipeg)
 
 ## Blog
+- [How to Track Visits From ChatGPT, Perplexity and Copilot in GA4](https://cleaningdigital.ca/track-ai-traffic-ga4-cleaning-company)
 - [Short-Term Rental Cleaning and AI Search: Canmore, Banff and Beyond](https://cleaningdigital.ca/airbnb-turnover-cleaning-ai-search)
 - [How Renters and Landlords Ask AI for Move-Out Cleaning](https://cleaningdigital.ca/move-out-cleaning-ai-search)
 - [How Office Managers Use AI to Shortlist Janitorial Companies](https://cleaningdigital.ca/commercial-cleaning-ai-search-office-managers)

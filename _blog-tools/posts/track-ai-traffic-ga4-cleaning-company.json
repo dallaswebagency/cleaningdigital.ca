@@ -1,0 +1,72 @@
+{
+  "slug": "track-ai-traffic-ga4-cleaning-company",
+  "title": "How to Track Visits From ChatGPT, Perplexity and Copilot in GA4",
+  "seo_title": "ChatGPT Traffic in Google Analytics: Cleaning Company Guide",
+  "description": "Where ChatGPT, Perplexity and Copilot visits land in GA4, a simple saved report to find them, and how Canadian cleaners can tie them to quote requests.",
+  "card_text": "GA4 does not have a big button that says \"ChatGPT\". AI visits get split across AI Assistant, Referral, Direct and even Organic Search. Here is one report that finds them, and how to tie them to real quote requests.",
+  "category": "AI Search",
+  "date": "2026-12-30",
+  "series": "geo",
+  "topic_no": 25,
+  "cover": {
+    "src": "assets/blog/ai-ga4-cover.webp",
+    "alt": "Track visits from ChatGPT, Perplexity and Copilot in GA4: find the AI tools in your traffic sources, save one simple report for a monthly check, and tie those visits to quote requests and calls"
+  },
+  "seo": {
+    "primary_keyword": "ChatGPT traffic Google Analytics",
+    "secondary_keywords": [
+      "track AI traffic GA4",
+      "GA4 AI Assistant channel",
+      "Perplexity referral traffic",
+      "Copilot traffic Google Analytics",
+      "utm_source=chatgpt.com",
+      "GA4 custom channel group AI",
+      "AI referral traffic cleaning company",
+      "GA4 exploration AI sources",
+      "measure AI search Canada"
+    ],
+    "search_intent": "Practical how-to: Canadian cleaning company owners who have heard customers mention ChatGPT or other AI tools want to see those visits in Google Analytics 4, understand why the numbers look small or scattered, and connect them to quote requests and booked jobs",
+    "target_location": "Calgary, Alberta, and Canada",
+    "external_refs": [
+      "https://support.google.com/analytics/answer/9756891",
+      "https://support.google.com/analytics/answer/13051316",
+      "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq"
+    ],
+    "social_caption": "Customers say \"ChatGPT sent me\" but GA4 shows nothing called ChatGPT? AI visits get split across four or five channels. Here is one saved report that finds them and ties them to quote requests."
+  },
+  "faqs": [
+    [
+      "Does Google Analytics 4 show traffic from ChatGPT?",
+      "Yes, when a visitor clicks a link in ChatGPT and the browser passes that on. Google added an AI Assistant channel to GA4's default channel group, and ChatGPT links also carry utm_source=chatgpt.com, so you will usually see chatgpt.com as a session source. Some visits still land in Referral, Unassigned or Direct, so filter by source rather than trusting one channel."
+    ],
+    [
+      "Why does my ChatGPT traffic show up as Direct?",
+      "Clicks from inside apps and in-app browsers often arrive without referrer information, and GA4 files those as Direct. That is why a simple \"How did you hear about us?\" question on your quote form, and on every call, is worth adding alongside your reports. Our guide to <a href=\"track-calls-and-quote-requests-from-your-cleaning-website.html\">tracking calls and quote requests</a> covers the setup."
+    ],
+    [
+      "Are Google AI Overviews counted as AI traffic in GA4?",
+      "No. Google's help page for the default channel group says the AI Assistant channel excludes AI Overviews and AI Mode, so those clicks count as Google organic search. Use <a href=\"google-search-console-for-cleaning-companies.html\">Search Console</a> to see Google search performance, and read our post on <a href=\"google-ai-overviews-cleaning-company.html\">AI Overviews for cleaning companies</a>."
+    ],
+    [
+      "How much traffic should a local cleaning company expect from AI tools?",
+      "There is no fair benchmark for a small local business, and for most cleaning companies the numbers are small and change a lot from month to month. Watch the trend over three to six months and, above all, whether those visits turn into quote requests."
+    ],
+    [
+      "Do I need a custom channel group to track AI traffic?",
+      "No. A saved exploration filtered by session source is enough for most owners. A custom channel group is useful if you want AI to appear as its own line in your everyday reports, and it needs Editor access in GA4."
+    ],
+    [
+      "Which AI sources should I include in my GA4 filter?",
+      "Start with chatgpt, openai, perplexity, copilot, gemini, claude, deepseek and grok. Once a month, scan your full referral list for any new AI tool names and add them, because these products change their web addresses from time to time."
+    ],
+    [
+      "What should I do if I see no AI traffic at all?",
+      "First, check that AI tools can read your site and actually mention you. Run our <a href=\"check-if-ai-recommends-your-cleaning-company.html\">15-minute AI visibility test</a>, and make sure your robots.txt is not blocking OAI-SearchBot or PerplexityBot."
+    ]
+  ],
+  "keep_reading": [
+    "check-if-ai-recommends-your-cleaning-company.html",
+    "google-ai-overviews-cleaning-company.html"
+  ],
+  "published": true
+}

@@ -1,0 +1,88 @@
+<p class="bl-lead">Two partners run a seven-person cleaning company in Calgary. One handles the crews, the other handles the books and the website. At their year-end planning meeting, the crew partner says three new clients this fall told her they "found us on ChatGPT." The other partner opens Google Analytics 4 on her laptop, scrolls through the traffic report, and says what a lot of owners say at this point: "There is nothing in here called ChatGPT."</p>
+<p>There usually is. It is just scattered. A visit from ChatGPT might be filed under a newer channel called AI Assistant, under Referral, under Unassigned or under Direct, depending on how the person clicked. Perplexity and Copilot have their own quirks, and clicks from Google's AI Overviews are counted as ordinary Google search. This post shows you where those visits land, how to build one saved report that finds them, what numbers are realistic for a local cleaning business, and how to connect the visits to quote requests, which is the part that actually matters.</p>
+
+<div class="tldr"><p><strong>The short answer:</strong> filter GA4 by session source, not by channel, and judge AI traffic by the quote requests it brings.</p>
+<ul>
+<li><strong>Look for the source names</strong> chatgpt.com, perplexity.ai, copilot.microsoft.com, gemini.google.com and claude.ai in your traffic sources.</li>
+<li><strong>Save one exploration</strong> with a source filter that matches the AI tools, plus landing pages and key events.</li>
+<li><strong>Expect small, uneven numbers.</strong> Many AI-assisted customers still arrive as Direct, by phone or through a Google search for your name.</li>
+<li><strong>Count quote requests, calls and booked jobs,</strong> not just visits, and ask every new customer how they found you.</li>
+<li><strong>Check monthly,</strong> next to a quick test of what the AI tools actually say about you.</li>
+</ul></div>
+
+<h2>Where do ChatGPT, Perplexity and Copilot visits show up in GA4?</h2>
+<p>GA4 sorts every visit into a channel using rules about the source (the website or app the visitor came from) and the medium (the type of traffic). In 2026 Google added an AI Assistant channel to the default channel group. Google's <a href="https://support.google.com/analytics/answer/9756891" target="_blank" rel="noopener">help page on default channel groups</a> describes it as the channel for visitors who arrive "from sources like ChatGPT, Gemini, Deepseek, Copilot, or Grok," and says it excludes Google's AI Overviews and AI Mode.</p>
+<p>That is a useful start, but it does not catch everything. OpenAI's <a href="https://help.openai.com/en/articles/12627856-publishers-and-developers-faq" target="_blank" rel="noopener">publishers and developers FAQ</a> says ChatGPT automatically adds <code>utm_source=chatgpt.com</code> to referral links, so chatgpt.com usually appears as the source. Depending on how the visit was tagged, the same source can turn up in AI Assistant, Referral or Unassigned. Perplexity is not one of the tools Google's help page names, so check where your perplexity.ai visits are landing rather than assuming. And when someone taps a link inside a phone app that passes no referrer, GA4 has nothing to read and files the visit as Direct.</p>
+<figure class="post-fig bk-ill"><img alt="Comparison table infographic of where AI visits usually land in GA4: ChatGPT links can show as AI Assistant, Referral or Unassigned so filter by source, Perplexity and Claude often show as Referral so add them to your AI filter, AI Overviews and AI Mode show as Google organic search so check Search Console, apps with no referrer show as Direct so ask how customers found you, and people who saw your name and then searched show as organic, Maps or Direct so watch branded searches" title="Where AI visits usually land in GA4" src="assets/blog/ai-ga4-where-ai-visits-land.webp" width="1600" height="900" loading="lazy" decoding="async"><figcaption>One AI-assisted customer can end up under five different labels.</figcaption></figure>
+<p>The last row in that table is the one owners forget. Plenty of people read a ChatGPT or Copilot answer, see your company name, then open Google or Maps and search for you. That visit is real AI influence, but GA4 will call it organic search or a Google Business Profile click. No report will ever show it as AI. If you have not read it yet, our <a href="google-analytics-4-for-cleaning-company-owners.html">GA4 guide for cleaning company owners</a> explains channels, sessions and key events in plain terms.</p>
+
+<h2>What is the quickest way to check for AI visits?</h2>
+<p>If you just want a yes or no today, you can do it in two minutes without building anything.</p>
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">1</span><h3>Open the traffic acquisition report</h3></div>
+<p>In GA4, go to Reports, then Acquisition, then Traffic acquisition. Set the date range to the last 90 days so you have enough visits to see anything.</p></div>
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">2</span><h3>Look for the AI Assistant row</h3></div>
+<p>The table is grouped by session primary channel group by default. If you see an AI Assistant row, that is the traffic GA4 already recognises. If you do not see it, that may simply mean no visits matched yet.</p></div>
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">3</span><h3>Switch to session source / medium</h3></div>
+<p>Change the dimension above the table to Session source / medium, then type chatgpt, perplexity, copilot or gemini into the search box one at a time. This shows every visit from those sources, whichever channel they were filed under.</p></div>
+<p>That quick look answers "is anything there at all?" For a monthly habit, you want a saved report that does the filtering for you.</p>
+
+<h2>How do you build a saved AI traffic report in GA4?</h2>
+<p>An exploration is a custom report you build once and open again whenever you want. It takes about 15 minutes the first time.</p>
+<figure class="post-fig bk-ill"><img alt="Five step process infographic for building a saved AI traffic report in GA4: open Explore and start a blank free form, add the dimensions session source / medium and landing page, add the metrics sessions, engaged sessions and key events, filter the source to match AI tool names, then save the report and compare the same report every month" title="Build a saved AI traffic report" src="assets/blog/ai-ga4-exploration-steps.webp" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Build it once, then open the same report on the first of every month.</figcaption></figure>
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">1</span><h3>Start a blank free form exploration</h3></div>
+<p>Click Explore in the left menu, choose Free form, and rename it something obvious like "AI tool visits".</p></div>
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">2</span><h3>Add two dimensions</h3></div>
+<p>Import Session source / medium and Landing page + query string. Drag Session source / medium into Rows. Landing page tells you which of your pages the AI tools are sending people to, which is often more useful than the visit count.</p></div>
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">3</span><h3>Add three metrics</h3></div>
+<p>Import Sessions, Engaged sessions and Key events, and drag them into Values. If you have a key event for your quote form, such as a form submit or a generate_lead event, add that one on its own as well.</p></div>
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">4</span><h3>Filter to AI sources</h3></div>
+<p>Add a filter on Session source, choose the regex option, and paste this pattern. It works whether GA4 offers "matches regex" or "partially matches regex".</p>
+<p class="prompt"><code style="word-break:break-all;font-size:.85em">.*(chatgpt|openai|perplexity|copilot|gemini|claude|deepseek|grok).*</code></p>
+<p>The pattern simply means "the source contains any of these words". When a new AI tool shows up in your referral list, add its name inside the brackets with another bar.</p></div>
+<div class="bl-step"><div class="bl-step-h"><span class="bl-num">5</span><h3>Save it and set a date comparison</h3></div>
+<p>Explorations save automatically. Each month, set the range to last month and compare it with the month before. Write the numbers down in the same place every time.</p></div>
+<div class="bl-note"><p><strong>Want AI as its own line in every report?</strong> Google's <a href="https://support.google.com/analytics/answer/13051316" target="_blank" rel="noopener">custom channel groups help page</a> explains how: in Admin, under Data display, click Channel groups, create a new group, add an AI channel using a source rule like the pattern above, and move it above Referral, because GA4 puts each visit in the first channel it matches. You need Editor access, a standard property allows two custom groups, and Google says custom groups can be applied to your reports retroactively.</p></div>
+
+<h2>What numbers should a local cleaning company expect?</h2>
+<p>Honest answer: probably small ones. We are not going to quote an industry percentage here, because the published studies mostly look at large websites, and a cleaning company that serves one city is a very different case. Your AI visits depend on how often people in your area ask AI tools about cleaning, whether those tools mention you, and whether the answer includes a link they bother to tap.</p>
+<figure class="post-fig bk-ill"><img alt="Infographic on what to expect from AI traffic for a local cleaner: small, usually a thin slice of your visits; lumpy, some visits one month and none the next; partial, because apps, calls and AI Overviews hide some of it; judge it by quote requests and booked jobs, not visit counts" title="What to expect from AI traffic for a local cleaner" src="assets/blog/ai-ga4-what-to-expect.webp" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Small, lumpy and partial. Read it as a trend, not a scoreboard.</figcaption></figure>
+<p>So read it like this. A handful of AI visits that land on your move-out cleaning page and produce a quote request is worth more than a big number that bounces. One month with nothing does not mean AI tools forgot you. Three to six months of the same report tell you far more than any single week. And because so much AI influence arrives by phone, through Maps or as a search for your name, treat the GA4 number as the floor, not the total.</p>
+
+<h2>How do you tie AI visits to quote requests and booked jobs?</h2>
+<p>Visits only matter if they turn into work. These are the pieces that connect the two.</p>
+<figure class="post-fig bk-ill"><img alt="Checklist infographic for tying AI visits to real cleaning jobs: mark the quote form as a key event to count requests not just visits, track phone and email clicks, add a how-did-you-hear field with an AI tool option, ask on every call and note the answer in your CRM, check which landing pages AI sends people to, and compare with a monthly test of what AI says about you" title="Tie AI visits to real cleaning jobs" src="assets/blog/ai-ga4-tie-to-quotes.webp" width="1600" height="900" loading="lazy" decoding="async"><figcaption>GA4 shows the clue. Your forms, calls and CRM show the job.</figcaption></figure>
+<div class="bl-two">
+<div class="bl-card"><p class="bl-card-h"><strong>What GA4 can tell you</strong></p><p>Which AI tools sent visitors, which pages they landed on, whether they stayed, and whether they submitted your quote form or tapped your phone number. That only works if those actions are set up as key events. Our guide to <a href="track-calls-and-quote-requests-from-your-cleaning-website.html">tracking calls and quote requests</a> walks through it.</p></div>
+<div class="bl-card"><p class="bl-card-h"><strong>What only your customers can tell you</strong></p><p>Whether an AI tool played a part before they called, searched your name or walked over from Maps. Add a "How did you hear about us?" dropdown to your quote form with an option like "ChatGPT or another AI tool", and have whoever answers the phone ask the same question and note it in your CRM.</p></div>
+</div>
+<p>Once a month, put three things side by side: AI visits and key events from your exploration, the number of customers who said an AI tool sent them, and the jobs those customers actually booked. Then run our <a href="check-if-ai-recommends-your-cleaning-company.html">15-minute AI visibility test</a> to see what ChatGPT, Gemini, Copilot and Perplexity are saying about you this month. Together, those tell you whether your <a href="generative-engine-optimization-for-cleaning-companies.html">generative engine optimization</a> work is paying off.</p>
+
+<h2>What tracking mistakes hide AI traffic?</h2>
+<div class="bl-tips">
+<div class="bl-tip"><p><strong>Only watching the AI Assistant row</strong></p><p>Some ChatGPT visits land in Referral or Unassigned, and some tools are not in Google's list. Filter by source.</p></div>
+<div class="bl-tip"><p><strong>No key event on the quote form</strong></p><p>Without it, you can see AI visits but never whether they asked for a price.</p></div>
+<div class="bl-tip"><p><strong>Expecting AI Overviews in the AI report</strong></p><p>Clicks from AI Overviews and AI Mode count as Google organic search. Look in Search Console instead.</p></div>
+<div class="bl-tip"><p><strong>Blocking the crawlers</strong></p><p>If your robots.txt or firewall blocks OAI-SearchBot or PerplexityBot, there may be little to track. See our <a href="robots-txt-ai-crawlers-cleaning-website.html">AI crawler guide</a>.</p></div>
+<div class="bl-tip"><p><strong>Checking daily</strong></p><p>Small numbers jump around. Monthly is enough, and the same report every time.</p></div>
+<div class="bl-tip"><p><strong>Counting your own tests</strong></p><p>If you click your own site from ChatGPT while testing, you add fake AI visits. Exclude internal traffic where you can.</p></div>
+</div>
+
+<h2>What does this look like for a Canadian cleaning company?</h2>
+<div class="bl-example"><span class="bl-ex-tag">Example</span>
+<p>Juniper Lane Cleaning (an invented company) is a residential and move-out cleaner in south Calgary. The owner kept hearing "I asked ChatGPT" from new customers, but the AI Assistant row in GA4 looked almost empty.</p>
+<p>She built the exploration above. Most months showed only a few visits from chatgpt.com and perplexity.ai, some under Referral, and one month showed none. The useful part was the landing pages: nearly all of those visits went to her move-out cleaning page and her pricing page, not her homepage. She added a "How did you hear about us?" dropdown to the quote form and asked the same question on calls. Several customers who picked "ChatGPT or another AI tool" had arrived as Direct or called from her Google Business Profile, so GA4 alone would never have credited AI for them.</p>
+<p>The decision she made from it was simple: tighten the move-out and pricing pages, since those were the pages AI tools were sending people to, and keep the same report going for six months before judging anything.</p></div>
+<p>The same report works anywhere in Canada, though what it shows will differ. A Halifax company doing mostly office cleaning might find that its few AI visits land on the commercial page and come from Copilot, which many offices now have built into their work tools. A Winnipeg cleaner might find that almost all of its AI visits land on one popular pricing page. Our posts on <a href="perplexity-for-cleaning-companies.html">getting cited on Perplexity</a> and <a href="bing-places-copilot-cleaning-company.html">Bing Places and Copilot</a> cover how to earn those mentions in the first place, and our <a href="cleaning-company-marketing-calgary-alberta.html">Calgary and Alberta marketing</a> page shows how this fits with ads and local SEO.</p>
+
+<!--SERIES-->
+
+<!--FAQ-->
+
+<div class="bl-final"><h2>Final thoughts</h2>
+<p>You do not need a data analyst to see what ChatGPT, Perplexity and Copilot are doing for your cleaning company. You need one saved report filtered by source, key events on your quote form and phone number, and the habit of asking every new customer how they found you. GA4 will always undercount AI, because so much of it arrives as a phone call or a search for your name, so read the numbers as a trend and judge them by booked jobs.</p>
+<p>If the report shows nothing at all, the fix is usually upstream: pages AI tools can quote, matching listings and specific reviews. Start with our guide to <a href="service-pages-ai-can-quote-cleaning-company.html">service pages AI tools can quote</a>, and if you would rather someone else kept the tracking in good shape, our <a href="website-support-for-cleaning-companies.html">website support plans</a> include regular checks of forms, call buttons and analytics.</p></div>
+
+<div class="ai-cta bl-cta"><h2>Want to know if AI tools are sending you real jobs?</h2>
+<p>CleaningDigital helps Canadian cleaning companies show up in Google and AI answers, and measure it honestly. We set up the AI traffic report, the key events and the how-did-you-hear tracking, then show you what ChatGPT, Gemini, Copilot and Perplexity say about your company each month.</p>
+<p>Book a free call and we will look at your numbers with you.</p>
+<div class="row"><a class="btn btn-primary btn-pill" href="book-a-call.html">Book a free call</a><a class="btn btn-ghost" href="generative-engine-optimization-for-cleaning-companies.html">See the GEO service</a></div></div>
