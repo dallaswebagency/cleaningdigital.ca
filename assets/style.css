@@ -1373,3 +1373,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #DA
 html,body{overflow-x:clip}
 
 .team-cd{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:1px 12px;border-radius:99px;white-space:nowrap}
+
+/* text links on dark photo and video headers */
+.hero-video .lead a,.hero-video a.link,.page-hero.ph-photo .lead a,.page-hero.ph-photo a.link{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.65);text-underline-offset:4px}
+.hero-video .lead a:hover,.hero-video a.link:hover,.page-hero.ph-photo .lead a:hover,.page-hero.ph-photo a.link:hover{color:#FFB3C0;text-decoration-color:currentColor}
