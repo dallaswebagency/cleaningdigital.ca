@@ -1,0 +1,65 @@
+{
+  "slug": "apple-maps-vs-google-business-profile-cleaning-company",
+  "title": "Apple Maps vs Google Business Profile: Which Listing Does Your Cleaning Company Need?",
+  "seo_title": "Apple Maps vs Google Business Profile for Cleaning Companies",
+  "description": "Apple Maps vs Google Business Profile for Canadian cleaning companies: who qualifies for each, what customers see, and which listing to set up first.",
+  "card_text": "Google and Apple have different rules about who gets on the map. See which listing fits an office, a drop-off counter or a home-based cleaning company, and what to set up first.",
+  "category": "AI Search",
+  "date": "2026-12-30",
+  "series": "geo",
+  "topic_no": 39,
+  "cover": {
+    "src": "assets/blog/apple-vs-google-cover.webp",
+    "alt": "Apple Maps vs Google Business Profile for Canadian cleaning companies: start with Google, add Apple if customers can visit you, and keep both listings matched"
+  },
+  "seo": {
+    "primary_keyword": "Apple Maps vs Google Business Profile",
+    "secondary_keywords": [
+      "Apple Maps listing for cleaning company",
+      "Google Business Profile for cleaners",
+      "Apple Business location rules",
+      "service area business Apple Maps",
+      "home-based business Google Maps",
+      "Apple Maps business listing Canada"
+    ],
+    "search_intent": "Comparison: cleaning company owners want to know whether they need both listings, whether they qualify for each and which to set up first",
+    "target_location": "Calgary, Alberta and Canada",
+    "external_refs": [
+      "https://business.apple.com/docs/api/v1/guidance/location_eligibility",
+      "https://support.google.com/business/answer/9157481?hl=en",
+      "https://www.brightlocal.com/research/local-consumer-review-survey/"
+    ],
+    "social_caption": "Google lets a home-based cleaner hide the address and still show up. Apple usually will not. Here is which listing your cleaning company should set up first."
+  },
+  "faqs": [
+    [
+      "Should a cleaning company set up Google or Apple first?",
+      "Google, in almost every case. It is used by more people for local reviews and it accepts service area businesses. Add Apple next if customers can visit your location."
+    ],
+    [
+      "Can I be on Google Maps but not Apple Maps?",
+      "Yes, and many home-based cleaning companies are. Google supports service area businesses with a hidden address, while Apple's guidance rules out residential addresses and mobile businesses."
+    ],
+    [
+      "Does Apple Maps copy my Google Business Profile?",
+      "No. They are separate listings with separate accounts. Update both when your hours, phone number or address change, and use our <a href=\"nap-consistency-cleaning-company-ai-search.html\">name, address and phone guide</a> to check the rest."
+    ],
+    [
+      "Are both listings free?",
+      "Yes. Neither Google nor Apple charges you to claim and manage a basic listing. Ads are separate and optional."
+    ],
+    [
+      "Can I use a virtual office to get on Apple Maps?",
+      "No. Apple wants a place the public can visit, and a mailbox or virtual address does not give customers that. It can also cause trouble with Google."
+    ],
+    [
+      "Can someone set up my Apple listing for me?",
+      "Yes, although the account should belong to your company. Our <a href=\"apple-maps-listing-for-cleaning-companies.html\">Apple Maps listing service</a> starts with an eligibility check, so you know where you stand before paying for setup."
+    ]
+  ],
+  "keep_reading": [
+    "apple-business-connect-cleaning-company.html",
+    "bing-places-copilot-cleaning-company.html"
+  ],
+  "published": true
+}

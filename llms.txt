@@ -16,6 +16,8 @@
 - [AI SEO for cleaning companies](https://cleaningdigital.ca/ai-seo-for-cleaning-companies)
 - [Google Ads for cleaning companies](https://cleaningdigital.ca/google-ads-for-cleaning-companies)
 - [Google Business Profile for cleaning companies](https://cleaningdigital.ca/google-business-profile-for-cleaning-companies)
+- [Apple Maps listing setup for cleaning companies](https://cleaningdigital.ca/apple-maps-listing-for-cleaning-companies): eligibility check, claiming and completing a listing in Apple Business
+- [ChatGPT business listing for cleaning companies](https://cleaningdigital.ca/chatgpt-business-listing-for-cleaning-companies): checking, claiming where available and correcting business details
 - [Meta ads for cleaning companies](https://cleaningdigital.ca/meta-ads-for-cleaning-companies)
 - [Booking system for cleaning companies](https://cleaningdigital.ca/booking-system-for-cleaning-companies)
 - [Scheduling and booking software for cleaning companies](https://cleaningdigital.ca/booking-software-for-cleaning-companies): Cleaning Digital booking, scheduling and payments app with online booking, a cleaner app, card payments and reviews. Plans from $24.50 USD a month (50% off), or $260 (Starter) and $500 (Pro) USD for 1 year, 14-day free trial.
@@ -51,6 +53,7 @@
 - [Cleaning company marketing in Winnipeg](https://cleaningdigital.ca/cleaning-company-marketing-winnipeg)
 
 ## Blog
+- [Apple Maps vs Google Business Profile: Which Listing Does Your Cleaning Company Need?](https://cleaningdigital.ca/apple-maps-vs-google-business-profile-cleaning-company)
 - [How to Track Visits From ChatGPT, Perplexity and Copilot in GA4](https://cleaningdigital.ca/track-ai-traffic-ga4-cleaning-company)
 - [Short-Term Rental Cleaning and AI Search: Canmore, Banff and Beyond](https://cleaningdigital.ca/airbnb-turnover-cleaning-ai-search)
 - [How Renters and Landlords Ask AI for Move-Out Cleaning](https://cleaningdigital.ca/move-out-cleaning-ai-search)
