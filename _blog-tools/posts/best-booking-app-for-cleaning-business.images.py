@@ -18,7 +18,7 @@ I.save(P+'compare', I.compare('Cleaning booking apps at a glance', ['App', 'Star
     ['BookingKoala', 'US$27', '~5 providers on Starter', '+Yes'],
     ['Launch27', '$75', '~Cleaner apps on Plus, $299', '~Top plan'],
     ['Maidily', 'Free, then $29', '~10 jobs free, 50 on Start', '+Yes'],
-    ['Cleaning Digital', 'US$24.50 (50% off)', '+Unlimited cleaners', '+Yes']],
+    ['Cleaning Digital', '$35 CAD (50% off)', '+Unlimited cleaners', '+Yes']],
     kicker='Pricing pages checked December 20, 2026'))
 I.save(P+'real-cost', I.checklist('Work out the real monthly cost', [
     ('The plan you need', 'Texts and branding included?'),

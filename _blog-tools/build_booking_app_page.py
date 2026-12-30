@@ -75,9 +75,9 @@ FEATURES = [
 ]
 
 PLANS = [
-    ('Starter', 'Everything you need to take bookings and run your team.', ('$49', '$24.50', ('$260', '$21.67', '$34')),
+    ('Starter', 'Everything you need to take bookings and run your team.', ('$70', '$35', ('$375', '$31.25', '$45')),
      ['Unlimited cleaners and bookings', 'Booking form, calendar and cleaner app', 'Card payments and invoices', 'Reviews, referrals and gift cards'], False),
-    ('Pro', 'Texting and your own branding, for growing companies.', ('$99', '$49.50', ('$500', '$41.67', '$94')),
+    ('Pro', 'Texting and your own branding, for growing companies.', ('$140', '$70', ('$720', '$60', '$120')),
      ['Everything in Starter', 'Text messages and two-way inbox', 'Remove "Booking by Cleaning Digital"'], True),
 ]
 INCLUDED = ['Unlimited cleaners and bookings', 'Unlimited locations', 'Booking form for your website', 'Calendar and dispatch',
@@ -91,7 +91,7 @@ FAQ = [
     ('Does the cleaning schedule sync with Google Calendar?', 'Yes. Google Calendar sync is included in every plan, so jobs show up in the calendar you already check.'),
     ('What is the best booking app for a cleaning business?', 'The best booking app for a cleaning business is one built for how cleaning works: prices by rooms, size and extras, weekly or biweekly visits, a phone app for cleaners and cards charged when the job is done. Cleaning Digital is made only for cleaning companies and does all of this, with a 14-day free trial.'),
     ('Does the booking app work on iPhone and Android?', 'Yes. The customer booking page, the cleaner app and the office dashboard all work on iPhone, Android and computers. They open in the phone browser and can be added to the home screen, so nobody has to download anything from an app store.'),
-    ('How much does a booking app for a cleaning business cost?', 'Cleaning Digital plans are $24.50 USD a month for Starter and $49.50 a month for Pro, both 50% off. Paying for a year costs $260 for Starter or $500 for Pro. There is no setup fee and no cut of your customer payments.'),
+    ('How much does a booking app for a cleaning business cost?', 'Cleaning Digital plans are $35 CAD a month for Starter and $70 CAD a month for Pro, both 50% off. Paying for a year costs $375 CAD for Starter or $720 CAD for Pro. There is no setup fee and no cut of your customer payments.'),
     ('What types of cleaning business can use it?', 'House cleaning and maid services, carpet and upholstery cleaning, window cleaning, commercial and janitorial cleaning, and move-out and rental turnover cleaning all have a ready-made setup you can edit.'),
     ('Do I need a card to start the free trial?', 'No. You get 14 days with every Pro feature, no card needed. Pick a plan whenever you are ready.'),
     ('What happens when the 14 days are up?', "Choose a plan and nothing changes. If you don't, you get 7 extra days, then the account pauses. Your data stays safe and comes back as soon as you pick a plan."),
@@ -331,11 +331,11 @@ def build_main():
 
     plans = ''
     for name, d, (was, now, yearly), items, pop in PLANS:
-        yr = (f'<div class="bk-year"><b>Or pay for 1 year: {yearly[0]}</b><span>That is about {yearly[1]} a month, saving {yearly[2]} on monthly billing.</span></div>'
+        yr = (f'<div class="bk-year"><b>Or pay for 1 year: {yearly[0]} CAD</b><span>That is about {yearly[1]} a month, saving {yearly[2]} on monthly billing.</span></div>'
               if yearly else '')
         plans += (f'<article class="bk-plan{" pop" if pop else ""} rv">' + ('<span class="bk-tag">Most popular</span>' if pop else '') +
                   f'<h3>{name}</h3><p>{d}</p><div class="bk-was"><s>{was} / month</s><span class="bk-off">50% off</span></div>'
-                  f'<div class="bk-amt">{now} <small>/ month</small></div>{yr}<ul>'
+                  f'<div class="bk-amt">{now} <small>CAD / month</small></div>{yr}<ul>'
                   + ''.join(f'<li>{ck}<span>{html.escape(x, quote=False)}</span></li>' for x in items) +
                   f'</ul><a class="btn {"btn-invert" if pop else "btn-primary"} btn-pill" href="{SIGNUP}">Start free trial</a></article>')
     inc = ''.join(f'<li>{svg(I["check"], 16, 3)}{x}</li>' for x in INCLUDED)
@@ -343,7 +343,7 @@ def build_main():
              '<h2 class="rv">Simple monthly plans</h2>'
              '<p class="lead rv">Two plans, now 50% off, with no limits on cleaners, bookings or locations. Start with 14 days free.</p></div>'
              f'<div class="bk-plans">{plans}</div><div class="bk-inc rv"><b>Included in every plan</b><ul>{inc}</ul></div>'
-             '<p class="bk-fine">Prices in USD. Billed monthly, or once a year on a 1-year plan. No setup fee, no contract on monthly plans, and no cut of your customer payments.</p></div></section>')
+             '<p class="bk-fine">All prices in Canadian dollars (CAD). Billed monthly, or once a year on a 1-year plan. No setup fee, no contract on monthly plans, and no cut of your customer payments.</p></div></section>')
 
     faq = ''.join(f'\n<details class="rv"><summary><span class="fq-q">{html.escape(q, quote=False)}</span></summary>\n<p>{html.escape(a, quote=False)}</p></details>' for q, a in FAQ)
     p.append('<section id="faq" class="faq-sec"><div class="container faq-grid"><div class="faq-side"><span class="eyebrow rv">FAQ</span>'
@@ -381,10 +381,10 @@ out = out.replace('assets/og/crm-and-automation-for-cleaning-companies.jpg', f'a
 app = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cleaning Digital", "alternateName": "Cleaning Digital scheduling software and booking app for cleaning businesses",
        "applicationCategory": "BusinessApplication", "operatingSystem": "Web, iOS, Android",
        "description": DESC, "url": SITE + SLUG, "publisher": {"@id": SITE + "#organization"},
-       "offers": [{"@type": "Offer", "name": n, "price": pr[1].strip('$'), "priceCurrency": "USD",
-                   "priceSpecification": {"@type": "UnitPriceSpecification", "price": pr[1].strip('$'), "priceCurrency": "USD", "unitText": "MONTH"}}
-                  for n, _, pr, _, _ in PLANS] + [{"@type": "Offer", "name": n + ", 1 year", "price": pr[2][0].strip('$'), "priceCurrency": "USD",
-                   "priceSpecification": {"@type": "UnitPriceSpecification", "price": pr[2][0].strip('$'), "priceCurrency": "USD", "unitText": "YEAR"}}
+       "offers": [{"@type": "Offer", "name": n, "price": pr[1].strip('$'), "priceCurrency": "CAD",
+                   "priceSpecification": {"@type": "UnitPriceSpecification", "price": pr[1].strip('$'), "priceCurrency": "CAD", "unitText": "MONTH"}}
+                  for n, _, pr, _, _ in PLANS] + [{"@type": "Offer", "name": n + ", 1 year", "price": pr[2][0].strip('$'), "priceCurrency": "CAD",
+                   "priceSpecification": {"@type": "UnitPriceSpecification", "price": pr[2][0].strip('$'), "priceCurrency": "CAD", "unitText": "YEAR"}}
                   for n, _, pr, _, _ in PLANS]}
 faq = {"@context": "https://schema.org", "@type": "FAQPage",
        "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
