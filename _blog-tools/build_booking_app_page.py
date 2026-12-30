@@ -84,11 +84,6 @@ INCLUDED = ['Unlimited cleaners and bookings', 'Unlimited locations', 'Booking f
             'Cleaner phone app', 'Customer portal', 'Card payments and invoices', 'Recurring plans', 'Checklists for every job',
             'Emails in your brand', 'Reviews and referrals', 'Gift cards and discount codes', 'Google Calendar sync', 'Full data export']
 
-AGENCY = [('brand', 'Your brand everywhere', 'Login pages, dashboards, emails and the booking form.'),
-          ('globe', 'Your own domain', 'Clients sign up and log in at book.youragency.com.'),
-          ('grid', 'One console', 'See every client, their plan, usage and support tickets.'),
-          ('help', 'Help them faster', 'Open any client dashboard to fix things for them.')]
-
 FAQ = [
     ('What is scheduling software for a cleaning business?', 'It is one calendar for every job, cleaner and customer. New bookings land in it, you assign a cleaner, repeat visits are planned for you, and each cleaner sees their own jobs on their phone. Cleaning Digital does this and takes the online booking and the payment too.'),
     ('Can I schedule recurring cleans?', 'Yes. Set a customer up on a weekly, biweekly or monthly plan and the visits go on the calendar. Customers can skip or reschedule a visit without calling you.'),
@@ -201,13 +196,6 @@ CSS = """<style id="bk-page">
 .bk-inc ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px 18px}
 .bk-inc li{display:flex;gap:8px;align-items:center;font-size:.94rem;color:#3d3436}.bk-inc li svg{flex:none;color:var(--accent)}
 .bk-fine{text-align:center;color:#7a6a6d;font-size:.92rem;margin-top:16px}
-.bk-agency{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;background:linear-gradient(140deg,var(--accent),var(--accent-dk));color:#fff;border-radius:28px;padding:48px;box-shadow:0 40px 80px -48px rgba(142,11,33,.9)}
-.bk-agency .eyebrow{color:#FFD6DD}.bk-agency h2{color:#fff;margin:10px 0 12px}.bk-agency p{color:#FBE3E7;line-height:1.6}
-.bk-agency .btn{margin-top:20px}
-.bk-ag{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.bk-ag>div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:18px}
-.bk-ag span{width:38px;height:38px;border-radius:10px;background:#fff;color:var(--accent);display:grid;place-items:center;margin-bottom:10px}
-.bk-ag h3{color:#fff;font-size:1.02rem;margin:0 0 4px}.bk-ag p{margin:0;font-size:.9rem;color:#FBE3E7}
 .bk-final{background:var(--navy);color:#fff;overflow:hidden}
 .bk-final .container{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 .bk-final h2{color:#fff;font-size:clamp(2rem,4vw,3rem)}.bk-final p{color:#E3D0D3;font-size:1.1rem;margin:14px 0 24px;max-width:32em}
@@ -221,7 +209,6 @@ CSS = """<style id="bk-page">
  .bk-day{grid-template-columns:1fr;gap:28px}.bk-day-h{position:static}
  .bk-apps{grid-template-columns:1fr 1fr}.bk-app-office{grid-column:1/-1}
  .bk-feat{grid-template-columns:1fr 1fr}
- .bk-agency{grid-template-columns:1fr;padding:36px}
  .bk-final .container{grid-template-columns:1fr}.bk-final-art{display:none}
 }
 @media (max-width:640px){
@@ -238,8 +225,7 @@ CSS = """<style id="bk-page">
  .bk-feat{grid-template-columns:1fr}
  .bk-plans{grid-template-columns:1fr;gap:28px}.bk-plan{padding:26px}
  .bk-inc{padding:22px}.bk-inc ul{grid-template-columns:1fr}
- .bk-agency{padding:28px 22px;border-radius:22px}.bk-ag{grid-template-columns:1fr}
- .bk-agency .btn,.bk-final .btn{width:100%;justify-content:center}
+ .bk-final .btn{width:100%;justify-content:center}
 }
 .bk-why{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .bk-why-h p{color:#4d4245;line-height:1.7;margin:0 0 14px}
@@ -278,7 +264,7 @@ def build_main():
         f'</div></div><div class="container"><div class="bk-types"><b>Ready-made setup for</b>{types}</div></div></section>')
     p.append('<nav class="bk-subnav" aria-label="On this page"><div class="container">'
              '<a href="#scheduling">Scheduling</a><a href="#booking-app">Booking app</a><a href="#day">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a>'
-             '<a href="#agencies">For agencies</a><a href="#faq">FAQ</a></div></nav>')
+             '<a href="#faq">FAQ</a></div></nav>')
 
     tl = ''.join(f'<li class="rv"><span class="bk-dot">{svg(I[ic], 22)}</span><div class="bk-card">'
                  f'<span class="bk-time">{t} <em>Step {n}</em></span><h3>{h}</h3><p>{b}</p></div></li>'
@@ -358,13 +344,6 @@ def build_main():
              '<p class="lead rv">Two plans, now 50% off, with no limits on cleaners, bookings or locations. Start with 14 days free.</p></div>'
              f'<div class="bk-plans">{plans}</div><div class="bk-inc rv"><b>Included in every plan</b><ul>{inc}</ul></div>'
              '<p class="bk-fine">Prices in USD. Billed monthly, or once a year on a 1-year plan. No setup fee, no contract on monthly plans, and no cut of your customer payments.</p></div></section>')
-
-    ag = ''.join(f'<div><span>{svg(I[i], 20)}</span><h3>{t}</h3><p>{d}</p></div>' for i, t, d in AGENCY)
-    p.append('<section id="agencies" class="alt"><div class="container"><div class="bk-agency rv"><div>'
-             '<span class="eyebrow">For marketing and web agencies</span><h2>Offer it to your clients under your own brand</h2>'
-             '<p>Run Cleaning Digital on your own domain, with your name, logo and colours. Your cleaning clients never see ours.</p>'
-             f'<a class="btn btn-invert btn-pill" href="mailto:{EMAIL}?subject=Cleaning%20Digital%20for%20agencies">Talk to us about white label</a></div>'
-             f'<div class="bk-ag">{ag}</div></div></div></section>')
 
     faq = ''.join(f'\n<details class="rv"><summary><span class="fq-q">{html.escape(q, quote=False)}</span></summary>\n<p>{html.escape(a, quote=False)}</p></details>' for q, a in FAQ)
     p.append('<section id="faq" class="faq-sec"><div class="container faq-grid"><div class="faq-side"><span class="eyebrow rv">FAQ</span>'
