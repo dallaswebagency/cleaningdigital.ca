@@ -1,0 +1,71 @@
+{
+  "slug": "ai-visibility-tracking-sheet-cleaning",
+  "title": "A Simple Monthly AI Visibility Log for Cleaning Companies",
+  "seo_title": "Track AI Visibility: A Monthly Log for Cleaning Companies",
+  "description": "A simple monthly log to track AI visibility for your cleaning company: the spreadsheet columns, a 0 to 3 score, reading trends and sharing it with your team.",
+  "card_text": "One AI test tells you about one day. A simple monthly log tells you whether ChatGPT, Gemini and Copilot are naming you more often. Here are the columns, a 0 to 3 score and how to read the trend.",
+  "category": "AI Search",
+  "date": "2026-12-31",
+  "series": "geo",
+  "topic_no": 26,
+  "cover": {
+    "src": "assets/blog/ai-log-cover.webp",
+    "alt": "A simple monthly AI visibility log for cleaning companies: ask the same questions every month, score each answer from 0 to 3, and watch how often you are named over three to six months"
+  },
+  "seo": {
+    "primary_keyword": "track AI visibility",
+    "secondary_keywords": [
+      "AI visibility tracking spreadsheet",
+      "AI visibility log",
+      "track brand mentions in ChatGPT",
+      "AI mention rate",
+      "AI share of voice local business",
+      "monitor AI search results",
+      "ChatGPT visibility tracking small business",
+      "AI search reporting cleaning company",
+      "GEO tracking Canada"
+    ],
+    "search_intent": "Practical how-to: Canadian cleaning company owners who have tried checking what ChatGPT, Gemini, Copilot and Perplexity say about them want a simple, free way to record the results every month, score them consistently, see whether things are improving over several months and share the results with staff",
+    "target_location": "Calgary, Alberta, and Canada",
+    "external_refs": [
+      "https://searchengineland.com/ai-recommendation-lists-rarely-repeat-study-468076",
+      "https://www.searchenginejournal.com/ai-recommendations-change-with-nearly-every-query-sparktoro/566242"
+    ],
+    "social_caption": "AI tools rarely give the same list twice, so one test proves very little. A free monthly log with a 0 to 3 score shows whether your cleaning company is being named more often over time."
+  },
+  "faqs": [
+    [
+      "What is an AI visibility log?",
+      "It is a simple spreadsheet where you record, once a month, what AI tools like ChatGPT, Gemini, Copilot and Perplexity say when you ask them the questions your customers ask. Over a few months it shows whether your cleaning company is being named more often, and which sources the tools rely on."
+    ],
+    [
+      "How often should a cleaning company check its AI visibility?",
+      "Once a month is enough for most local cleaning businesses. Answers change from day to day, so checking more often mostly adds noise. Use the same questions and tools each time, as in our <a href=\"check-if-ai-recommends-your-cleaning-company.html\">15-minute AI visibility test</a>."
+    ],
+    [
+      "Why not just track my position in the AI answer?",
+      "Because AI tools rarely give the same list in the same order twice, so a position number does not mean much. Counting how often you are named across many answers is a steadier measure, which is why this log uses a mention rate and a 0 to 3 score instead."
+    ],
+    [
+      "Do I need a paid AI visibility tool?",
+      "Not to start. A free Google Sheet or Excel file covers what a small cleaning company needs. Paid tools can run far more questions for you, but ask any provider to explain how often it repeats each question and how it calculates its numbers."
+    ],
+    [
+      "How long before I see a trend in my AI visibility?",
+      "Give it at least three months to see a pattern and around six months before you judge whether a change you made is working. One good or bad month on its own tells you very little."
+    ],
+    [
+      "Should my AI visibility log include website traffic?",
+      "Yes, add one line for it on the summary tab. Put your AI referral visits from Google Analytics next to the number of customers who said an AI tool sent them. Our guide to <a href=\"track-ai-traffic-ga4-cleaning-company.html\">tracking ChatGPT and Perplexity visits in GA4</a> shows how to find that number."
+    ],
+    [
+      "Who on my team should run the monthly AI check?",
+      "Pick one person, often the owner or office manager, so the questions and scoring stay the same every month. Share a view-only copy with everyone else, and spend ten minutes on it at a team meeting."
+    ]
+  ],
+  "keep_reading": [
+    "check-if-ai-recommends-your-cleaning-company.html",
+    "track-ai-traffic-ga4-cleaning-company.html"
+  ],
+  "published": true
+}
