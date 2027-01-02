@@ -1,0 +1,71 @@
+{
+  "slug": "comparison-content-cleaning-company-ai",
+  "title": "Comparison Pages AI Tools Love: Deep Clean vs Standard, Flat Rate vs Hourly",
+  "seo_title": "Deep Clean vs Regular Clean: Comparison Pages for AI Search",
+  "description": "Deep clean vs regular clean, flat rate vs hourly: how Canadian cleaning companies write fair comparisons that customers and AI search tools can use.",
+  "card_text": "Customers ask AI tools to compare a deep clean with a regular clean, or flat rate with hourly. If your website never explains the difference in your own words, the answer comes from someone else's. Here is how to write fair, simple comparisons.",
+  "category": "AI Search",
+  "date": "2027-01-02",
+  "series": "geo",
+  "topic_no": 28,
+  "cover": {
+    "src": "assets/blog/cmp-cover.webp",
+    "alt": "Comparison content for AI search: compare your own cleaning services in your own words, say who each option is for, and keep the same answer on every page"
+  },
+  "seo": {
+    "primary_keyword": "deep clean vs regular clean",
+    "secondary_keywords": [
+      "deep cleaning vs standard cleaning",
+      "flat rate vs hourly cleaning",
+      "comparison content AI search",
+      "what is included in a deep clean",
+      "move out clean vs deep clean",
+      "cleaning service comparison page",
+      "query fan-out local business",
+      "cleaning company website content Canada",
+      "AI search cleaning business Canada"
+    ],
+    "search_intent": "Informational and practical: Canadian cleaning company owners want to know why customers ask AI tools comparison questions such as deep clean vs regular clean or flat rate vs hourly, and how to write fair, clear comparisons of their own services and pricing on their website so customers and AI tools get the right answer",
+    "target_location": "Calgary, Alberta, and Canada",
+    "external_refs": [
+      "https://developers.google.com/search/docs/appearance/ai-features",
+      "https://competition-bureau.canada.ca/en/deceptive-marketing-practices/types-deceptive-marketing-practices/false-or-misleading-representations-and-deceptive-marketing-practices"
+    ],
+    "social_caption": "Deep clean or regular clean? Flat rate or hourly? Your customers are asking AI to compare. Write the difference down in your own words, or the answer comes from someone else's website."
+  },
+  "faqs": [
+    [
+      "What is the difference between a deep clean and a regular clean?",
+      "It depends on the company, because there is no official definition. Usually a regular or standard clean keeps a home that is cleaned often in good shape, and a deep clean adds detail work like baseboards, cabinet fronts, door frames and bathroom scale. Each cleaning company should publish its own list so customers know exactly what they are booking."
+    ],
+    [
+      "Should a cleaning company charge a flat rate or by the hour?",
+      "Both are common. A flat rate gives customers a set total and suits regular visits where you know the home; hourly suits heavy or unpredictable jobs like post-renovation cleans. Many companies use both, and what matters most is saying clearly which one applies, as our guide to <a href=\"explain-cleaning-prices-for-ai-search.html\">explaining cleaning prices</a> shows."
+    ],
+    [
+      "Do comparison pages help a cleaning company show up in AI search?",
+      "They can help, but nobody can promise a result. AI tools build comparison answers from pages that explain the difference clearly, so a fair comparison of your own services gives them accurate material about your company instead of a generic answer from elsewhere."
+    ],
+    [
+      "Should I compare my cleaning company to competitors by name?",
+      "It is safer to compare your own services. In Canada, advertising claims are judged by the general impression they give as well as their literal meaning, and performance claims need proof. This is general information, not legal advice."
+    ],
+    [
+      "Where should a deep clean vs standard clean comparison go on my website?",
+      "Put a short version on both service pages, a one-to-three sentence answer in your FAQ, and a line under each option on your booking or quote form. Our guide to <a href=\"service-pages-ai-can-quote-cleaning-company.html\">service pages AI tools can quote</a> shows where it fits."
+    ],
+    [
+      "Is an infographic enough, or do I need a table in text?",
+      "Use text. An image is a nice extra, but AI tools and screen readers use the words on the page much more easily than words inside a picture. A simple HTML table or list with the same details works well."
+    ],
+    [
+      "How many comparison pages does a cleaning company need?",
+      "Usually two or three good comparisons are enough, placed on pages you already have. Google warns against making pages just to catch related searches, so focus on the questions customers really ask. Our <a href=\"generative-engine-optimization-for-cleaning-companies.html\">GEO service</a> can help you choose which ones matter."
+    ]
+  ],
+  "keep_reading": [
+    "explain-cleaning-prices-for-ai-search.html",
+    "service-pages-ai-can-quote-cleaning-company.html"
+  ],
+  "published": true
+}
